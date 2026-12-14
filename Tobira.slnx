@@ -1,0 +1,15 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Release" />
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/src/">
+    <Project Path="src/Tobira.App/Tobira.App.csproj" />
+    <Project Path="src/Tobira.Core/Tobira.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Tobira.Core.Tests/Tobira.Core.Tests.csproj" />
+  </Folder>
+</Solution>
