@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Platforms>AnyCPU;x64</Platforms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Kawazu" Version="1.1.4" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="11.0.1" />
+  </ItemGroup>
+
+  <!-- D-023: IPADIC for furigana. Copied explicitly because NuGet contentFiles of a class library do not flow to the app or the tests. -->
+  <ItemGroup>
+    <KawazuDic Include="$(NuGetPackageRoot)kawazu/1.1.4/content/*" />
+    <None Include="@(KawazuDic)" Link="dic\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+  </ItemGroup>
+
+</Project>
