@@ -1,0 +1,12 @@
+* text=auto
+
+*.cs      text diff=csharp
+*.xaml    text
+*.resw    text
+*.csproj  text
+*.slnx    text
+*.ps1     text
+
+*.png     binary
+*.ico     binary
+*.jpg     binary
