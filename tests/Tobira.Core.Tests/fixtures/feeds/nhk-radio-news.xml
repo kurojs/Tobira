@@ -1,0 +1,1422 @@
+<?xml version='1.0' encoding="UTF-8"?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>NHKラジオニュース</title>
+    <link>https://www.nhk.or.jp/radionews/</link>
+    <language>ja</language>
+    <copyright>NHK (Japan Broadcasting Corporation)</copyright>
+    <itunes:author>NHK (Japan Broadcasting Corporation)</itunes:author>
+    <description>こちらのポッドキャストは、NHKラジオニュースを、いつでもどこでもお聞きになれるサービスです。
+放送時と内容を一部変更して配信することがあります。変更履歴ページをご参照ください。
+変更履歴 https://www.nhk.or.jp/radio/revision/</description>
+    <itunes:category text="News &amp; Politics" />
+    <itunes:image href="https://www.nhk.or.jp/s-media/img/18439M2W42_thumbnail_acbf5093e07af38c.jpg" />
+    <lastBuildDate>Tue, 15 Dec 2026 07:57:38 +0900</lastBuildDate>
+    <itunes:keywords>news, radio, nhk</itunes:keywords>
+    <itunes:owner>
+      <itunes:email>radio-podcast@nhk.jp</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:new-feed-url>https://www.nhk.or.jp/s-media/news/podcast/list/v1/all.xml</itunes:new-feed-url>
+    <item>
+      <title>マイあさ! 午前7時のNHKニュース 2026年12月15日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/9d2ec06af9e6c361bc57029c8dc5aaf1_64k.mp3" length="9360720" type="audio/mp3" />
+      <pubDate>Tue, 15 Dec 2026 07:20:00 +0900</pubDate>
+      <guid isPermaLink="false">9d2ec06af9e6c361bc57029c8dc5aaf1</guid>
+      <description></description>
+      <itunes:duration>00:19:30</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前6時のNHKニュース 2026年12月15日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/fea02cd82a22519cb09a5739239a6101_64k.mp3" length="6240720" type="audio/mp3" />
+      <pubDate>Tue, 15 Dec 2026 06:14:00 +0900</pubDate>
+      <guid isPermaLink="false">fea02cd82a22519cb09a5739239a6101</guid>
+      <description></description>
+      <itunes:duration>00:13:00</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前5時のNHKニュース 2026年12月15日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/c583b9ea0f229c2270ece733d2bc1864_64k.mp3" length="6960528" type="audio/mp3" />
+      <pubDate>Tue, 15 Dec 2026 05:17:00 +0900</pubDate>
+      <guid isPermaLink="false">c583b9ea0f229c2270ece733d2bc1864</guid>
+      <description></description>
+      <itunes:duration>00:14:30</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月15日午前04時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/8bb9a86f5102259a1abb2b787deda964_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Tue, 15 Dec 2026 04:05:00 +0900</pubDate>
+      <guid isPermaLink="false">8bb9a86f5102259a1abb2b787deda964</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月15日午前03時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/9539a331fb09e2f3d8d4df8939db9455_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Tue, 15 Dec 2026 03:05:00 +0900</pubDate>
+      <guid isPermaLink="false">9539a331fb09e2f3d8d4df8939db9455</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月15日午前02時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/43e0da7a832125b3a6524b1ffe496080_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Tue, 15 Dec 2026 02:05:00 +0900</pubDate>
+      <guid isPermaLink="false">43e0da7a832125b3a6524b1ffe496080</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月15日午前01時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/f9c18e48557faa516f0c25fa07a62f80_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Tue, 15 Dec 2026 01:05:00 +0900</pubDate>
+      <guid isPermaLink="false">f9c18e48557faa516f0c25fa07a62f80</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月15日午前00時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/1ff2b6c7b13911dded6e6e2b57e119f5_64k.mp3" length="4776528" type="audio/mp3" />
+      <pubDate>Tue, 15 Dec 2026 00:10:00 +0900</pubDate>
+      <guid isPermaLink="false">1ff2b6c7b13911dded6e6e2b57e119f5</guid>
+      <description></description>
+      <itunes:duration>00:09:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月14日午後11時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/e065609dc058a34263df94394c8e643f_64k.mp3" length="2376528" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 23:05:00 +0900</pubDate>
+      <guid isPermaLink="false">e065609dc058a34263df94394c8e643f</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>NHKジャーナル 2026年12月14日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/3450d0a1fe8c17eeb9b0facdd77adc6a_64k.mp3" length="26376720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 22:55:00 +0900</pubDate>
+      <guid isPermaLink="false">3450d0a1fe8c17eeb9b0facdd77adc6a</guid>
+      <description>◇食料品消費税率 4月から1％
+◇「ルフィ」事件 トップに死刑判決
+◇G20首脳会議
+◇政治資金から見るネット動画の広がり
+政策や選挙の公約の訴えなどでネット動画が活用されるケースが増えています。ＳＮＳ・ネット動画が与える影響と注意するべき点について、担当記者の解説でお伝えします。</description>
+      <itunes:duration>00:54:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月14日午後09時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/a1f4a6f475eb81964d36ee7e5047004e_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 21:05:00 +0900</pubDate>
+      <guid isPermaLink="false">a1f4a6f475eb81964d36ee7e5047004e</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月14日午後08時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/6cd85bedf0ffb55ce8535f800624b429_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 20:05:00 +0900</pubDate>
+      <guid isPermaLink="false">6cd85bedf0ffb55ce8535f800624b429</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>NHKやさしいことばニュース 2026年12月14日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/cc059e57cdac3605b9958f1568b4e8d8_64k.mp3" length="2352528" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 19:35:00 +0900</pubDate>
+      <guid isPermaLink="false">cc059e57cdac3605b9958f1568b4e8d8</guid>
+      <description></description>
+      <itunes:duration>00:04:54</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース NHKきょうのニュース 2026年12月14日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/07c931828355020950dc4666918d88ab_64k.mp3" length="14376528" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 19:30:00 +0900</pubDate>
+      <guid isPermaLink="false">07c931828355020950dc4666918d88ab</guid>
+      <description>【主なニュース】 
+▽消費税減税関連法 参議院本会議で可決・成立 ▽“ルフィ”事件で詐欺グループトップに死刑判決 東京地裁 ▽常陸宮さま 脳梗塞で入院 ▽今年の漢字は「嵐」 </description>
+      <itunes:duration>00:29:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月14日午後06時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/be7ce772023ceed9159e96620f357617_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 18:05:00 +0900</pubDate>
+      <guid isPermaLink="false">be7ce772023ceed9159e96620f357617</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月14日午後05時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/debc2115de3e285450be314240e7b2cd_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 17:05:00 +0900</pubDate>
+      <guid isPermaLink="false">debc2115de3e285450be314240e7b2cd</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月14日午後04時05分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/fa2ffe5ecc0586f3f2ac6ea5d138f4b2_64k.mp3" length="2400720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 16:10:00 +0900</pubDate>
+      <guid isPermaLink="false">fa2ffe5ecc0586f3f2ac6ea5d138f4b2</guid>
+      <description></description>
+      <itunes:duration>00:05:00</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月14日午後03時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/f93a0a3cc6748756d65fdfe9f7e6a36e_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 15:05:00 +0900</pubDate>
+      <guid isPermaLink="false">f93a0a3cc6748756d65fdfe9f7e6a36e</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月14日午後02時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/b20e60b4188272d4d62ce991554e6822_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 14:05:00 +0900</pubDate>
+      <guid isPermaLink="false">b20e60b4188272d4d62ce991554e6822</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月14日午後01時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/0eb90cf2394ca0819a8c7d4bc37537de_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 13:05:00 +0900</pubDate>
+      <guid isPermaLink="false">0eb90cf2394ca0819a8c7d4bc37537de</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 正午のNHKニュース 2026年12月14日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/e442d910846490a211f2966e4cfec7d0_64k.mp3" length="7176720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 12:15:00 +0900</pubDate>
+      <guid isPermaLink="false">e442d910846490a211f2966e4cfec7d0</guid>
+      <description>【主なニュース】 ▽食料品の消費税減税法案 まもなく採決へ 審議はヤマ場に ▽日銀短観 大企業の製造業は7期連続の改善 ▽G20開幕へ トランプ氏「貿易や戦争と平和について話し合う」 ▽最新のニュースは「らじる★らじる」やポッドキャスト「ＮＨＫラジオニュース」からもお聴きいただけます</description>
+      <itunes:duration>00:14:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月14日午前11時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/2f50956c9b25e094e4423a6b6cf69cab_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 11:05:00 +0900</pubDate>
+      <guid isPermaLink="false">2f50956c9b25e094e4423a6b6cf69cab</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月14日午前10時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/d5118ad976dd31c4953cf0ba3bca7e8b_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 10:05:00 +0900</pubDate>
+      <guid isPermaLink="false">d5118ad976dd31c4953cf0ba3bca7e8b</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月14日午前09時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/a1388ffabf02186712b0d444894dc7fc_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 09:05:00 +0900</pubDate>
+      <guid isPermaLink="false">a1388ffabf02186712b0d444894dc7fc</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前8時のNHKニュース 2026年12月14日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/82b10ef6fc85f05957b57067c69335e5_64k.mp3" length="1416720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 08:03:00 +0900</pubDate>
+      <guid isPermaLink="false">82b10ef6fc85f05957b57067c69335e5</guid>
+      <description></description>
+      <itunes:duration>00:02:57</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前7時のNHKニュース 2026年12月14日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/b32bc3ceeb65d3f5a6a5c1a4998c64ea_64k.mp3" length="9360720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 07:20:00 +0900</pubDate>
+      <guid isPermaLink="false">b32bc3ceeb65d3f5a6a5c1a4998c64ea</guid>
+      <description></description>
+      <itunes:duration>00:19:30</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前6時のNHKニュース 2026年12月14日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/bd1aabb769edaf093fcdc808b9d56633_64k.mp3" length="6240528" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 06:14:00 +0900</pubDate>
+      <guid isPermaLink="false">bd1aabb769edaf093fcdc808b9d56633</guid>
+      <description></description>
+      <itunes:duration>00:13:00</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前5時のNHKニュース 2026年12月14日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/f3270851aca8a6264725010918237de3_64k.mp3" length="6960720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 05:17:00 +0900</pubDate>
+      <guid isPermaLink="false">f3270851aca8a6264725010918237de3</guid>
+      <description></description>
+      <itunes:duration>00:14:30</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月14日午前04時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/0a40d0e75f35410537adc08ab03cfa63_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 04:05:00 +0900</pubDate>
+      <guid isPermaLink="false">0a40d0e75f35410537adc08ab03cfa63</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月14日午前03時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/875ba35278929397b24aca271d2754f6_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 03:05:00 +0900</pubDate>
+      <guid isPermaLink="false">875ba35278929397b24aca271d2754f6</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月14日午前02時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/7b8feafddf3702168cd8ffdb4ed0c36c_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 02:05:00 +0900</pubDate>
+      <guid isPermaLink="false">7b8feafddf3702168cd8ffdb4ed0c36c</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月14日午前01時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/758fb857db5268a3db36766e12ec59c0_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 01:05:00 +0900</pubDate>
+      <guid isPermaLink="false">758fb857db5268a3db36766e12ec59c0</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月14日午前00時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/32067476f6515078104f1e145a315d94_64k.mp3" length="4776720" type="audio/mp3" />
+      <pubDate>Mon, 14 Dec 2026 00:10:00 +0900</pubDate>
+      <guid isPermaLink="false">32067476f6515078104f1e145a315d94</guid>
+      <description></description>
+      <itunes:duration>00:09:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月13日午後11時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/5437eeaa0ee22f2b0ff66d17a1e0e648_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 23:05:00 +0900</pubDate>
+      <guid isPermaLink="false">5437eeaa0ee22f2b0ff66d17a1e0e648</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月13日午後10時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/49bc019e9927ce76a338363f8a1b5d9d_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 22:05:00 +0900</pubDate>
+      <guid isPermaLink="false">49bc019e9927ce76a338363f8a1b5d9d</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月13日午後09時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/45ca6c4feb35d8976c891cc2697a26b4_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 21:05:00 +0900</pubDate>
+      <guid isPermaLink="false">45ca6c4feb35d8976c891cc2697a26b4</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月13日午後08時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/e645be17574b778491bffad62577c362_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 20:05:00 +0900</pubDate>
+      <guid isPermaLink="false">e645be17574b778491bffad62577c362</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース NHKきょうのニュース 2026年12月13日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/205ae8fea6a7bad9cdfae6c0065f1af2_64k.mp3" length="9576720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 19:20:00 +0900</pubDate>
+      <guid isPermaLink="false">205ae8fea6a7bad9cdfae6c0065f1af2</guid>
+      <description>【主なニュース】▽佐田岬沖 小型機墜落 水中カメラ調査「機内に人影らしきもの」　▽高市首相 G20出席でアメリカに出発 “日本の取り組みを発信&quot;　▽イスラエルで新政権への抗議集会 一部で混乱も　など</description>
+      <itunes:duration>00:19:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月13日午後06時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/13f8c58d9aacb42b2f4ea884fa56d43f_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 18:05:00 +0900</pubDate>
+      <guid isPermaLink="false">13f8c58d9aacb42b2f4ea884fa56d43f</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月13日午後05時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/fdeca6e01c5e630967fab686dd62d1c1_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 17:05:00 +0900</pubDate>
+      <guid isPermaLink="false">fdeca6e01c5e630967fab686dd62d1c1</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月13日午後04時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/e6e160eb76bc101470d4f3836f99a60b_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 16:05:00 +0900</pubDate>
+      <guid isPermaLink="false">e6e160eb76bc101470d4f3836f99a60b</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月13日午後03時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/2d42a11c5fd2ba019306bf2360877455_64k.mp3" length="2376528" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 15:05:00 +0900</pubDate>
+      <guid isPermaLink="false">2d42a11c5fd2ba019306bf2360877455</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月13日午後02時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/b324dc40eb0e229c7eeca747dc74c7ba_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 14:05:00 +0900</pubDate>
+      <guid isPermaLink="false">b324dc40eb0e229c7eeca747dc74c7ba</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月13日午後01時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/8725ae750520a4e6d39d597a139e2ec8_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 13:05:00 +0900</pubDate>
+      <guid isPermaLink="false">8725ae750520a4e6d39d597a139e2ec8</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 正午のNHKニュース 2026年12月13日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/8ce3c2e3d6fed89a4b432a07817fbfde_64k.mp3" length="4776720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 12:10:00 +0900</pubDate>
+      <guid isPermaLink="false">8ce3c2e3d6fed89a4b432a07817fbfde</guid>
+      <description>【主なニュース】▽愛媛 佐田岬沖 小型機墜落で3人の捜索続く 機体引き揚げ検討も　▽足立区女性殺害事件 傷は11か所 知人男性死亡との関連捜査　▽全日空 会員向けサービス不正アクセスで停止 情報流出は調査中　など
+▽最新のニュースは「らじる★らじる」やポッドキャスト「ＮＨＫラジオニュース」からもお聴きいただけます</description>
+      <itunes:duration>00:09:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月13日午前11時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/a4f57bf5a52dfa440146f83f598a1663_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 11:05:00 +0900</pubDate>
+      <guid isPermaLink="false">a4f57bf5a52dfa440146f83f598a1663</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月13日午前10時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/49a3e86e5076f195a009d7f6db80dd7b_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 10:05:00 +0900</pubDate>
+      <guid isPermaLink="false">49a3e86e5076f195a009d7f6db80dd7b</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月13日午前08時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/e5ab1c9841b1b531ffd882ef2b9139c3_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 08:05:00 +0900</pubDate>
+      <guid isPermaLink="false">e5ab1c9841b1b531ffd882ef2b9139c3</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前7時のNHKニュース 2026年12月13日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/151ab67689afafd4f4a7f5d279475393_64k.mp3" length="6960720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 07:15:00 +0900</pubDate>
+      <guid isPermaLink="false">151ab67689afafd4f4a7f5d279475393</guid>
+      <description></description>
+      <itunes:duration>00:14:30</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前6時のNHKニュース 2026年12月13日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/bceb7797c399a3085f8e038f32ef4d3d_64k.mp3" length="6240720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 06:14:00 +0900</pubDate>
+      <guid isPermaLink="false">bceb7797c399a3085f8e038f32ef4d3d</guid>
+      <description></description>
+      <itunes:duration>00:13:00</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前5時のNHKニュース 2026年12月13日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/67f62d6d51672405a8cdc910191ed952_64k.mp3" length="6480720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 05:16:00 +0900</pubDate>
+      <guid isPermaLink="false">67f62d6d51672405a8cdc910191ed952</guid>
+      <description></description>
+      <itunes:duration>00:13:30</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月13日午前04時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/a7b75a433afdcf0d82dda542edb7b4a8_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 04:05:00 +0900</pubDate>
+      <guid isPermaLink="false">a7b75a433afdcf0d82dda542edb7b4a8</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月13日午前03時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/3e2471a08ec26ec6b5ce7d86664f67e0_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 03:05:00 +0900</pubDate>
+      <guid isPermaLink="false">3e2471a08ec26ec6b5ce7d86664f67e0</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月13日午前02時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/07aeb16231ae984b73d648fda702c6b8_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 02:05:00 +0900</pubDate>
+      <guid isPermaLink="false">07aeb16231ae984b73d648fda702c6b8</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月13日午前01時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/735bade3045b081781e992abd178c495_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 01:05:00 +0900</pubDate>
+      <guid isPermaLink="false">735bade3045b081781e992abd178c495</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月13日午前00時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/a6c52fbeb37503eebf37313beb12b52b_64k.mp3" length="4776528" type="audio/mp3" />
+      <pubDate>Sun, 13 Dec 2026 00:10:00 +0900</pubDate>
+      <guid isPermaLink="false">a6c52fbeb37503eebf37313beb12b52b</guid>
+      <description></description>
+      <itunes:duration>00:09:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午後11時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/0b1111bbac06fe53dab651a2499ec723_64k.mp3" length="2376528" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 23:05:00 +0900</pubDate>
+      <guid isPermaLink="false">0b1111bbac06fe53dab651a2499ec723</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午後10時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/62704aa992de6c408adf2cd5421dc391_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 22:05:00 +0900</pubDate>
+      <guid isPermaLink="false">62704aa992de6c408adf2cd5421dc391</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午後09時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/a77361d3367ad8ac40544c0fed8a7e78_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 21:05:00 +0900</pubDate>
+      <guid isPermaLink="false">a77361d3367ad8ac40544c0fed8a7e78</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午後08時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/0ccff843c6564ea9bfc0a29dbdb19223_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 20:05:00 +0900</pubDate>
+      <guid isPermaLink="false">0ccff843c6564ea9bfc0a29dbdb19223</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース NHKきょうのニュース 2026年12月12日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/3ff3c740496e0633b2d47f9fc08cae73_64k.mp3" length="9576528" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 19:20:00 +0900</pubDate>
+      <guid isPermaLink="false">3ff3c740496e0633b2d47f9fc08cae73</guid>
+      <description></description>
+      <itunes:duration>00:19:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午後06時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/8d187199a6882cb1b6ba72bb4b9458ad_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 18:05:00 +0900</pubDate>
+      <guid isPermaLink="false">8d187199a6882cb1b6ba72bb4b9458ad</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午後05時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/68f3ce3df9d752f9259785d00bf117b9_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 17:05:00 +0900</pubDate>
+      <guid isPermaLink="false">68f3ce3df9d752f9259785d00bf117b9</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午後04時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/e0b6eb64db1005d8661b8b4fa71e1675_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 16:05:00 +0900</pubDate>
+      <guid isPermaLink="false">e0b6eb64db1005d8661b8b4fa71e1675</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午後03時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/58d5e0bf6a3856e8c58d04bf6aef7729_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 15:05:00 +0900</pubDate>
+      <guid isPermaLink="false">58d5e0bf6a3856e8c58d04bf6aef7729</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午後02時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/492b31715aeb4050894fd68eb85bfa6a_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 14:05:00 +0900</pubDate>
+      <guid isPermaLink="false">492b31715aeb4050894fd68eb85bfa6a</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午後01時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/6d3be9f4ce66dd0a052c71e9a2317cc9_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 13:05:00 +0900</pubDate>
+      <guid isPermaLink="false">6d3be9f4ce66dd0a052c71e9a2317cc9</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 正午のNHKニュース 2026年12月12日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/4f77b06a3d4306c3a0e72c352fd36052_64k.mp3" length="4776528" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 12:10:00 +0900</pubDate>
+      <guid isPermaLink="false">4f77b06a3d4306c3a0e72c352fd36052</guid>
+      <description>▽最新のニュースは「らじる★らじる」やポッドキャスト「ＮＨＫラジオニュース」からもお聴きいただけます</description>
+      <itunes:duration>00:09:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午前11時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/894b41d84d3cfbe205b86230877c4d79_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 11:05:00 +0900</pubDate>
+      <guid isPermaLink="false">894b41d84d3cfbe205b86230877c4d79</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午前10時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/b6c35632e5e6eab30d236136bd8502ee_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 10:05:00 +0900</pubDate>
+      <guid isPermaLink="false">b6c35632e5e6eab30d236136bd8502ee</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午前09時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/a3c4b52812e4e11d452d0b1a7f09f891_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 09:05:00 +0900</pubDate>
+      <guid isPermaLink="false">a3c4b52812e4e11d452d0b1a7f09f891</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午前08時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/46bfb779e8ff13b55c89dab850c0aaed_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 08:05:00 +0900</pubDate>
+      <guid isPermaLink="false">46bfb779e8ff13b55c89dab850c0aaed</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前7時のNHKニュース 2026年12月12日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/0c410ac12bde7ff588bb3f62fdd54cb9_64k.mp3" length="6960528" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 07:15:00 +0900</pubDate>
+      <guid isPermaLink="false">0c410ac12bde7ff588bb3f62fdd54cb9</guid>
+      <description></description>
+      <itunes:duration>00:14:30</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前6時のNHKニュース 2026年12月12日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/57ecfe09c0a0500984182d485327ed58_64k.mp3" length="6240528" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 06:14:00 +0900</pubDate>
+      <guid isPermaLink="false">57ecfe09c0a0500984182d485327ed58</guid>
+      <description></description>
+      <itunes:duration>00:13:00</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前5時のNHKニュース 2026年12月12日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/94af2179ea9b587c05cb5e46fad85325_64k.mp3" length="6480720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 05:16:00 +0900</pubDate>
+      <guid isPermaLink="false">94af2179ea9b587c05cb5e46fad85325</guid>
+      <description></description>
+      <itunes:duration>00:13:30</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午前04時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/cd4108184a03c70993a273e6e7443f2c_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 04:05:00 +0900</pubDate>
+      <guid isPermaLink="false">cd4108184a03c70993a273e6e7443f2c</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午前03時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/7c6794272b5a446097ab92de6576b9f2_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 03:05:00 +0900</pubDate>
+      <guid isPermaLink="false">7c6794272b5a446097ab92de6576b9f2</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午前02時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/56d2d7236a40192d37eece487741a1b7_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 02:05:00 +0900</pubDate>
+      <guid isPermaLink="false">56d2d7236a40192d37eece487741a1b7</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午前01時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/5a6bd2e8ff089a593554043b6de5e4b8_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 01:05:00 +0900</pubDate>
+      <guid isPermaLink="false">5a6bd2e8ff089a593554043b6de5e4b8</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月12日午前00時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/609ad07cf1ba22b3f891516b7d1cff82_64k.mp3" length="4776720" type="audio/mp3" />
+      <pubDate>Sat, 12 Dec 2026 00:10:00 +0900</pubDate>
+      <guid isPermaLink="false">609ad07cf1ba22b3f891516b7d1cff82</guid>
+      <description></description>
+      <itunes:duration>00:09:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月11日午後11時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/7891a8ec53982b3674c647e428cc8f9c_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 23:05:00 +0900</pubDate>
+      <guid isPermaLink="false">7891a8ec53982b3674c647e428cc8f9c</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>NHKジャーナル 2026年12月11日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/b6f0b317f677c15115bfc4e0e5334702_64k.mp3" length="26376720" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 22:55:00 +0900</pubDate>
+      <guid isPermaLink="false">b6f0b317f677c15115bfc4e0e5334702</guid>
+      <description>▽日本の安全保障の行方
+▽消費税減税　今後の審議は
+▽陸自隊員死亡　統合幕僚長「痛恨の極み」
+▽センバツ高校野球「２１世紀枠」候補　９校発表
+▽バレーボールの日本一は・全日本選手権
+特集は「スポーツ」。バレーボールの日本一を決める全日本選手権のファイナルラウンドが９日にスタート。見どころを元バレーボール女子日本代表の江畑幸子さんに聞きます。</description>
+      <itunes:duration>00:54:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月11日午後09時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/08b8a4d02168a939a66e4e766e30245f_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 21:05:00 +0900</pubDate>
+      <guid isPermaLink="false">08b8a4d02168a939a66e4e766e30245f</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月11日午後08時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/8d6499a0bed1f2c088d620791e198f17_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 20:05:00 +0900</pubDate>
+      <guid isPermaLink="false">8d6499a0bed1f2c088d620791e198f17</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>NHKやさしいことばニュース 2026年12月11日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/777d732c040a09fb6a725b57471f6dfd_64k.mp3" length="2352528" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 19:35:00 +0900</pubDate>
+      <guid isPermaLink="false">777d732c040a09fb6a725b57471f6dfd</guid>
+      <description></description>
+      <itunes:duration>00:04:54</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース NHKきょうのニュース 2026年12月11日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/b58cdba1ee7d3158213ebc6dd57168b2_64k.mp3" length="14376720" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 19:30:00 +0900</pubDate>
+      <guid isPermaLink="false">b58cdba1ee7d3158213ebc6dd57168b2</guid>
+      <description>【主なニュース】
+▽愛媛県沖で不明の小型機の機体の一部か 複数の部品見つかる 
+▽宮城 山中で女性2人遺体 もう1人は19歳大学生 9月から行方不明 
+▽楽天証券が会見 資産情報漏えい対象に1人2000円相当支払い </description>
+      <itunes:duration>00:29:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月11日午後06時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/4f234db85c8a05998dccc357e2a82957_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 18:05:00 +0900</pubDate>
+      <guid isPermaLink="false">4f234db85c8a05998dccc357e2a82957</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月11日午後05時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/f45553e3236b1a409bd419e7e9fa1d0e_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 17:05:00 +0900</pubDate>
+      <guid isPermaLink="false">f45553e3236b1a409bd419e7e9fa1d0e</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 「楽天証券 情報漏洩問題で会見」関連 2026年12月11日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/62b33e90f879c6baf1ef6d881582b77e_64k.mp3" length="7200720" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 16:20:00 +0900</pubDate>
+      <guid isPermaLink="false">62b33e90f879c6baf1ef6d881582b77e</guid>
+      <description></description>
+      <itunes:duration>00:15:00</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月11日午後03時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/49f8e6b0022b0364e357c0b0852adac5_64k.mp3" length="2376528" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 15:05:00 +0900</pubDate>
+      <guid isPermaLink="false">49f8e6b0022b0364e357c0b0852adac5</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月11日午後02時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/839d5f5b0ad981af7ba8ff8e0f943697_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 14:05:00 +0900</pubDate>
+      <guid isPermaLink="false">839d5f5b0ad981af7ba8ff8e0f943697</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 正午のNHKニュース 2026年12月11日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/0a206fb8caa8cbf689bdc5d25a967952_64k.mp3" length="7176720" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 12:15:00 +0900</pubDate>
+      <guid isPermaLink="false">0a206fb8caa8cbf689bdc5d25a967952</guid>
+      <description>【主なニュース】
+▽大分発の3人乗り小型機 九州四国沖で連絡取れず 
+▽宮城 山中で女性2人遺体 身元不明の1人は静岡県の大学生と判明 
+▽食料品の消費税減税法案 午後の採決でぎりぎりの調整続く 
+▽最新のニュースは「らじる★らじる」やポッドキャスト「ＮＨＫラジオニュース」からもお聴きいただけます</description>
+      <itunes:duration>00:14:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月11日午前09時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/525a8c663c1260d6a31c65fd85ed9297_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 09:05:00 +0900</pubDate>
+      <guid isPermaLink="false">525a8c663c1260d6a31c65fd85ed9297</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前8時のNHKニュース 2026年12月11日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/4d6454df04c74def6db0ca6018773f99_64k.mp3" length="1416720" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 08:03:00 +0900</pubDate>
+      <guid isPermaLink="false">4d6454df04c74def6db0ca6018773f99</guid>
+      <description></description>
+      <itunes:duration>00:02:57</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前7時のNHKニュース 2026年12月11日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/b09ce745c18d0d235581c0cd0a16e5a8_64k.mp3" length="9360720" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 07:20:00 +0900</pubDate>
+      <guid isPermaLink="false">b09ce745c18d0d235581c0cd0a16e5a8</guid>
+      <description></description>
+      <itunes:duration>00:19:30</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前6時のNHKニュース 2026年12月11日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/32fdf6656f13ce4a398d0211b225ee88_64k.mp3" length="6240720" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 06:14:00 +0900</pubDate>
+      <guid isPermaLink="false">32fdf6656f13ce4a398d0211b225ee88</guid>
+      <description></description>
+      <itunes:duration>00:13:00</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前5時のNHKニュース 2026年12月11日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/68cc745c7f93c3fa73352eef3092fe52_64k.mp3" length="6960528" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 05:17:00 +0900</pubDate>
+      <guid isPermaLink="false">68cc745c7f93c3fa73352eef3092fe52</guid>
+      <description></description>
+      <itunes:duration>00:14:30</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月11日午前04時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/6e82888ac8131466e389cbd8729f749a_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 04:05:00 +0900</pubDate>
+      <guid isPermaLink="false">6e82888ac8131466e389cbd8729f749a</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月11日午前03時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/0a7d2593ee2d95e5140362b3a9f52b78_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 03:05:00 +0900</pubDate>
+      <guid isPermaLink="false">0a7d2593ee2d95e5140362b3a9f52b78</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月11日午前02時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/4e6fbc22fff039f0430982646617984f_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 02:05:00 +0900</pubDate>
+      <guid isPermaLink="false">4e6fbc22fff039f0430982646617984f</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月11日午前01時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/548d56ffb735e32097f0627e9572fb35_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 01:05:00 +0900</pubDate>
+      <guid isPermaLink="false">548d56ffb735e32097f0627e9572fb35</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月11日午前00時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/377c146aa4f6eea9a82ed7029144b6d3_64k.mp3" length="4776528" type="audio/mp3" />
+      <pubDate>Fri, 11 Dec 2026 00:10:00 +0900</pubDate>
+      <guid isPermaLink="false">377c146aa4f6eea9a82ed7029144b6d3</guid>
+      <description></description>
+      <itunes:duration>00:09:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月10日午後11時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/08686faa6171adce57ddcec32649101e_64k.mp3" length="2376528" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 23:05:00 +0900</pubDate>
+      <guid isPermaLink="false">08686faa6171adce57ddcec32649101e</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>NHKジャーナル 2026年12月10日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/6d6f334fe923caf3f3cc22d19c27b70a_64k.mp3" length="26376720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 22:55:00 +0900</pubDate>
+      <guid isPermaLink="false">6d6f334fe923caf3f3cc22d19c27b70a</guid>
+      <description>◇安保関連３文書　改定へ大詰め
+◇ロシア拘束の記者　勾留延長決定
+◇ノーベル賞授賞式
+◇エルニーニョ現象　過去最大の強さ更新
+◇特集「らい予防法」廃止から30年
+特集は、らい予防法廃止から３０年について。岡山のハンセン病療養所の看護師・上岡節子さんの半生から、差別を乗り越える鍵を考えます。野村優夫キャスターの報告です。</description>
+      <itunes:duration>00:54:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月10日午後09時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/7ed908526325d18ab24f120e9f9ee221_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 21:05:00 +0900</pubDate>
+      <guid isPermaLink="false">7ed908526325d18ab24f120e9f9ee221</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月10日午後08時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/cafa49a692159715b4e3607056559352_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 20:05:00 +0900</pubDate>
+      <guid isPermaLink="false">cafa49a692159715b4e3607056559352</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>NHKやさしいことばニュース 2026年12月10日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/dffec26f705bdbe5dd0de07e906715ce_64k.mp3" length="2352528" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 19:35:00 +0900</pubDate>
+      <guid isPermaLink="false">dffec26f705bdbe5dd0de07e906715ce</guid>
+      <description></description>
+      <itunes:duration>00:04:54</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース NHKきょうのニュース 2026年12月10日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/296b8c6c16fa8890fa8d7c84932f8a91_64k.mp3" length="14376528" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 19:30:00 +0900</pubDate>
+      <guid isPermaLink="false">296b8c6c16fa8890fa8d7c84932f8a91</guid>
+      <description>【主なニュース】
+▽安全保障3文書の有識者会議 11日に報告書とりまとめへ
+▽ノーベル賞 まもなく授賞式 化学賞受賞の硤合憲三さんが出席
+▽100歳 要介護5の母親殺害 80歳息子に拘禁刑5年求刑</description>
+      <itunes:duration>00:29:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月10日午後06時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/013be995afd57ab84e8c0d429a90fd06_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 18:05:00 +0900</pubDate>
+      <guid isPermaLink="false">013be995afd57ab84e8c0d429a90fd06</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月10日午後05時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/ac18bf679f37baffd0100eeaec66ae31_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 17:05:00 +0900</pubDate>
+      <guid isPermaLink="false">ac18bf679f37baffd0100eeaec66ae31</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月10日午後04時05分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/214124be113a0637be02b9965d9e6302_64k.mp3" length="2400720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 16:10:00 +0900</pubDate>
+      <guid isPermaLink="false">214124be113a0637be02b9965d9e6302</guid>
+      <description></description>
+      <itunes:duration>00:05:00</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月10日午後03時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/4a3a4438fe340313035fbe8a3a8b0b02_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 15:05:00 +0900</pubDate>
+      <guid isPermaLink="false">4a3a4438fe340313035fbe8a3a8b0b02</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月10日午後02時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/18b17485162dc77e0f83cf4f8458089d_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 14:05:00 +0900</pubDate>
+      <guid isPermaLink="false">18b17485162dc77e0f83cf4f8458089d</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月10日午後01時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/7217e61eb9c542a053613bbd47a6e767_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 13:05:00 +0900</pubDate>
+      <guid isPermaLink="false">7217e61eb9c542a053613bbd47a6e767</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 正午のNHKニュース 2026年12月10日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/e083dddb5334d4d542ff80d717a156b8_64k.mp3" length="7176720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 12:15:00 +0900</pubDate>
+      <guid isPermaLink="false">e083dddb5334d4d542ff80d717a156b8</guid>
+      <description>【主なニュース】
+▽ロシア拘束の北海道新聞記者「元気です」 来年3月まで勾留延長
+▽FRB利上げ決定 来年さらに2回の利上げ想定 円相場への影響焦点
+▽陸自隊員死亡“病院に行きたくないと言われた”と参加者が説明
+▽最新のニュースは「らじる★らじる」やポッドキャスト「ＮＨＫラジオニュース」からもお聴きいただけます</description>
+      <itunes:duration>00:14:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月10日午前11時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/dd68f699f4156f87c69620cb30983e61_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 11:05:00 +0900</pubDate>
+      <guid isPermaLink="false">dd68f699f4156f87c69620cb30983e61</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月10日午前10時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/1c83c33715f5772960dbb10368100974_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 10:05:00 +0900</pubDate>
+      <guid isPermaLink="false">1c83c33715f5772960dbb10368100974</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月10日午前09時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/5f708ae7685db3c98a13212ba273e0ea_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 09:05:00 +0900</pubDate>
+      <guid isPermaLink="false">5f708ae7685db3c98a13212ba273e0ea</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前8時のNHKニュース 2026年12月10日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/17d6e752a90faaa7f61e9cf3131f6d2c_64k.mp3" length="1416720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 08:03:00 +0900</pubDate>
+      <guid isPermaLink="false">17d6e752a90faaa7f61e9cf3131f6d2c</guid>
+      <description></description>
+      <itunes:duration>00:02:57</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前7時のNHKニュース 2026年12月10日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/23d5bdac20c1b17908f8dd6135bb3368_64k.mp3" length="9360720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 07:20:00 +0900</pubDate>
+      <guid isPermaLink="false">23d5bdac20c1b17908f8dd6135bb3368</guid>
+      <description></description>
+      <itunes:duration>00:19:30</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前6時のNHKニュース 2026年12月10日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/235d70195c689571be658c46261c6c23_64k.mp3" length="6240528" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 06:14:00 +0900</pubDate>
+      <guid isPermaLink="false">235d70195c689571be658c46261c6c23</guid>
+      <description></description>
+      <itunes:duration>00:13:00</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前5時のNHKニュース 2026年12月10日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/445a878b95e3d02ace8aa0bb36d80c79_64k.mp3" length="6960720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 05:17:00 +0900</pubDate>
+      <guid isPermaLink="false">445a878b95e3d02ace8aa0bb36d80c79</guid>
+      <description></description>
+      <itunes:duration>00:14:30</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月10日午前04時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/85efbaadc3d1d304dc89bf2cfbdb739f_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 04:05:00 +0900</pubDate>
+      <guid isPermaLink="false">85efbaadc3d1d304dc89bf2cfbdb739f</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月10日午前03時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/bc80352009e640042e5764faefe2d838_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 03:05:00 +0900</pubDate>
+      <guid isPermaLink="false">bc80352009e640042e5764faefe2d838</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月10日午前02時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/317a592cb2f2a3dc5c7686b02e75454d_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 02:05:00 +0900</pubDate>
+      <guid isPermaLink="false">317a592cb2f2a3dc5c7686b02e75454d</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月10日午前01時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/941e3345bfb064855a018db810ed59b1_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 01:05:00 +0900</pubDate>
+      <guid isPermaLink="false">941e3345bfb064855a018db810ed59b1</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月10日午前00時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/288079b13b2cc5a775eb5548904faf17_64k.mp3" length="4776720" type="audio/mp3" />
+      <pubDate>Thu, 10 Dec 2026 00:10:00 +0900</pubDate>
+      <guid isPermaLink="false">288079b13b2cc5a775eb5548904faf17</guid>
+      <description></description>
+      <itunes:duration>00:09:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月09日午後11時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/c98b3151af8173f1a422f4ab25fff04a_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 23:05:00 +0900</pubDate>
+      <guid isPermaLink="false">c98b3151af8173f1a422f4ab25fff04a</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>NHKジャーナル 2026年12月9日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/82f6f88537c6187ed1f9aad835cc566f_64k.mp3" length="26376720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 22:55:00 +0900</pubDate>
+      <guid isPermaLink="false">82f6f88537c6187ed1f9aad835cc566f</guid>
+      <description>◇航空会社のシステムに障害
+◇陸自衛隊員死亡　遺族が会見
+◇国会　会期末にらみ与野党攻防激化
+◇自転車飛び出しで都営バスの対応増
+特集▽神戸市のマンション空室税について神戸放送局の勝海光太朗記者の報告▽胆石症について東京医科大学消化器内科学分野主任教授の糸井隆夫さんに聞きます。</description>
+      <itunes:duration>00:54:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月09日午後09時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/372e12134a504e557696479948aa0d70_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 21:05:00 +0900</pubDate>
+      <guid isPermaLink="false">372e12134a504e557696479948aa0d70</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月09日午後08時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/04de4853accb596932916eabbb68b544_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 20:05:00 +0900</pubDate>
+      <guid isPermaLink="false">04de4853accb596932916eabbb68b544</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>NHKやさしいことばニュース 2026年12月9日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/216912ccd284f7a398c24c6a4e8c51d7_64k.mp3" length="2352528" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 19:35:00 +0900</pubDate>
+      <guid isPermaLink="false">216912ccd284f7a398c24c6a4e8c51d7</guid>
+      <description></description>
+      <itunes:duration>00:04:54</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース NHKきょうのニュース 2026年12月9日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/83af64982721ceef90855e3063ce45cf_64k.mp3" length="14376720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 19:30:00 +0900</pubDate>
+      <guid isPermaLink="false">83af64982721ceef90855e3063ce45cf</guid>
+      <description>【主なニュース】▽日本航空・全日空 システム障害復旧 最新情報の確認を　▽広島 歯科医院で2人死亡 患者が院長を拳銃で殺害後に自殺か　▽太平洋クロマグロ漁獲枠増 公平な配分に向け漁業者に意見聞く　など</description>
+      <itunes:duration>00:29:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月09日午後06時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/98107d5d6679ebf2c998c4eb5e250b41_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 18:05:00 +0900</pubDate>
+      <guid isPermaLink="false">98107d5d6679ebf2c998c4eb5e250b41</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月09日午後05時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/f4bc8174e1fc09133a3bf7c081ff90a6_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 17:05:00 +0900</pubDate>
+      <guid isPermaLink="false">f4bc8174e1fc09133a3bf7c081ff90a6</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月09日午後04時05分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/6e01ce6bd73e40adc1b67607b8f6c172_64k.mp3" length="2400720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 16:10:00 +0900</pubDate>
+      <guid isPermaLink="false">6e01ce6bd73e40adc1b67607b8f6c172</guid>
+      <description></description>
+      <itunes:duration>00:05:00</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月09日午後03時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/73b83d674d53f869d74797b0f892f7b6_64k.mp3" length="2376528" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 15:05:00 +0900</pubDate>
+      <guid isPermaLink="false">73b83d674d53f869d74797b0f892f7b6</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月09日午後02時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/54786756d23a549eafe61a023360f033_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 14:05:00 +0900</pubDate>
+      <guid isPermaLink="false">54786756d23a549eafe61a023360f033</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月09日午後01時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/d0392c1be1f2572eff1363c9194adfb2_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 13:05:00 +0900</pubDate>
+      <guid isPermaLink="false">d0392c1be1f2572eff1363c9194adfb2</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 正午のNHKニュース 2026年12月9日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/975eb77166e813d582bd29b9f77079da_64k.mp3" length="7176720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 12:15:00 +0900</pubDate>
+      <guid isPermaLink="false">975eb77166e813d582bd29b9f77079da</guid>
+      <description>【主なニュース】▽広島 安佐南区 歯科医院で「拳銃で撃たれた」と通報 2人死亡　▽陸自隊員「私的な訓練」後に死亡 “血圧安定で病院搬送せず”　▽宮城 山中で2人遺体 防犯カメラに容疑者の車が山に向かう様子　など
+▽最新のニュースは「らじる★らじる」やポッドキャスト「ＮＨＫラジオニュース」からもお聴きいただけます</description>
+      <itunes:duration>00:14:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月09日午前11時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/a9bc89b43fa3d20e7e82614c6b67015a_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 11:05:00 +0900</pubDate>
+      <guid isPermaLink="false">a9bc89b43fa3d20e7e82614c6b67015a</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月09日午前10時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/66ae30f58bc65432a08926c88587f9f3_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 10:05:00 +0900</pubDate>
+      <guid isPermaLink="false">66ae30f58bc65432a08926c88587f9f3</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月09日午前09時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/843c282807fcd1072fcbf81906c384bd_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 09:05:00 +0900</pubDate>
+      <guid isPermaLink="false">843c282807fcd1072fcbf81906c384bd</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前8時のNHKニュース 2026年12月9日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/38853920009edf456ab0b251f3af40e5_64k.mp3" length="1416720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 08:03:00 +0900</pubDate>
+      <guid isPermaLink="false">38853920009edf456ab0b251f3af40e5</guid>
+      <description></description>
+      <itunes:duration>00:02:57</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前7時のNHKニュース 2026年12月9日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/09aa39adfdbc9fe7a47bfc6e23188235_64k.mp3" length="9360720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 07:20:00 +0900</pubDate>
+      <guid isPermaLink="false">09aa39adfdbc9fe7a47bfc6e23188235</guid>
+      <description></description>
+      <itunes:duration>00:19:30</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前6時のNHKニュース 2026年12月9日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/7ff68169bb561ff7152624f47509188f_64k.mp3" length="6240720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 06:14:00 +0900</pubDate>
+      <guid isPermaLink="false">7ff68169bb561ff7152624f47509188f</guid>
+      <description></description>
+      <itunes:duration>00:13:00</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前5時のNHKニュース 2026年12月9日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/0b4a7db908a46b8ea6293b07cfb2c7fb_64k.mp3" length="6960528" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 05:17:00 +0900</pubDate>
+      <guid isPermaLink="false">0b4a7db908a46b8ea6293b07cfb2c7fb</guid>
+      <description></description>
+      <itunes:duration>00:14:30</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月09日午前04時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/bdbca01bf7ab4f3fbf998cc402fd7b44_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 04:05:00 +0900</pubDate>
+      <guid isPermaLink="false">bdbca01bf7ab4f3fbf998cc402fd7b44</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月09日午前03時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/8b15e94f07b453e8f3373962b903b1e3_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 03:05:00 +0900</pubDate>
+      <guid isPermaLink="false">8b15e94f07b453e8f3373962b903b1e3</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月09日午前02時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/95791d20a6757294996e2b133d3a7f04_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 02:05:00 +0900</pubDate>
+      <guid isPermaLink="false">95791d20a6757294996e2b133d3a7f04</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月09日午前01時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/cce64488506e464811b6863ffbeb950b_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 01:05:00 +0900</pubDate>
+      <guid isPermaLink="false">cce64488506e464811b6863ffbeb950b</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月09日午前00時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/2e6c5e8fcfa1b76bcb3da0aec819f950_64k.mp3" length="4776528" type="audio/mp3" />
+      <pubDate>Wed, 09 Dec 2026 00:10:00 +0900</pubDate>
+      <guid isPermaLink="false">2e6c5e8fcfa1b76bcb3da0aec819f950</guid>
+      <description></description>
+      <itunes:duration>00:09:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月08日午後11時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/976c8f631f63f34284e1a70cddc723a6_64k.mp3" length="2376528" type="audio/mp3" />
+      <pubDate>Tue, 08 Dec 2026 23:05:00 +0900</pubDate>
+      <guid isPermaLink="false">976c8f631f63f34284e1a70cddc723a6</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>NHKジャーナル 2026年12月8日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/1a017d57b54a0efc898b44e33b4f91da_64k.mp3" length="26376720" type="audio/mp3" />
+      <pubDate>Tue, 08 Dec 2026 22:55:00 +0900</pubDate>
+      <guid isPermaLink="false">1a017d57b54a0efc898b44e33b4f91da</guid>
+      <description>▽陸上自衛隊３等陸尉「私的な訓練」参加後に死亡
+▽真珠湾攻撃から８５年・各地で戦争の記憶受け継ぐ取り組み
+▽富山の交番襲撃で元自衛官に死刑判決
+▽スポーツ・阪神に移籍の中川選手　背番号８に
+▽地域発・宮崎・土呂久公害　記録を未来に
+ジャーナル地域発は宮崎から。慢性ヒ素中毒症で国の公害病の指定地域となった高千穂町土呂久地区。公害を後世に伝える取り組みを熊谷秀人アナウンサーがリポートします。</description>
+      <itunes:duration>00:54:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月08日午後09時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/2b5563306f852b2992b098687ea3bd3e_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Tue, 08 Dec 2026 21:05:00 +0900</pubDate>
+      <guid isPermaLink="false">2b5563306f852b2992b098687ea3bd3e</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月08日午後08時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/013809db072754fa69f55e4515a2b226_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Tue, 08 Dec 2026 20:05:00 +0900</pubDate>
+      <guid isPermaLink="false">013809db072754fa69f55e4515a2b226</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>NHKやさしいことばニュース 2026年12月8日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/8a33a214741c9edac514eb6bc19c9f22_64k.mp3" length="2352528" type="audio/mp3" />
+      <pubDate>Tue, 08 Dec 2026 19:35:00 +0900</pubDate>
+      <guid isPermaLink="false">8a33a214741c9edac514eb6bc19c9f22</guid>
+      <description></description>
+      <itunes:duration>00:04:54</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース NHKきょうのニュース 2026年12月8日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/38729d6f828814655e51bac29902fcd2_64k.mp3" length="14376528" type="audio/mp3" />
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0900</pubDate>
+      <guid isPermaLink="false">38729d6f828814655e51bac29902fcd2</guid>
+      <description>【主なニュース】
+▽自衛隊 20代3等陸尉「私的な訓練」参加後に死亡 体に多数の傷
+▽8年前の富山の交番襲撃2人殺害事件で死刑判決 30歳元自衛官に
+▽10月家計調査 消費支出減少 正月向け食材は 年末年始の旅行は</description>
+      <itunes:duration>00:29:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月08日午後06時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/4f2545248999e646d9e001067953865d_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Tue, 08 Dec 2026 18:05:00 +0900</pubDate>
+      <guid isPermaLink="false">4f2545248999e646d9e001067953865d</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月08日午後05時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/f476fc20feba60c9b3517434013b14df_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Tue, 08 Dec 2026 17:05:00 +0900</pubDate>
+      <guid isPermaLink="false">f476fc20feba60c9b3517434013b14df</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月08日午後04時05分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/426ef2a7762ef3d6691cfd4742094e8a_64k.mp3" length="2400720" type="audio/mp3" />
+      <pubDate>Tue, 08 Dec 2026 16:10:00 +0900</pubDate>
+      <guid isPermaLink="false">426ef2a7762ef3d6691cfd4742094e8a</guid>
+      <description></description>
+      <itunes:duration>00:05:00</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月08日午後03時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/25de63e6b611a471ee43cdbe8ee3c753_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Tue, 08 Dec 2026 15:05:00 +0900</pubDate>
+      <guid isPermaLink="false">25de63e6b611a471ee43cdbe8ee3c753</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月08日午後02時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/21cc30a93de603dd3beb18a795825e57_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Tue, 08 Dec 2026 14:05:00 +0900</pubDate>
+      <guid isPermaLink="false">21cc30a93de603dd3beb18a795825e57</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月08日午後01時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/2e330e9ec8e49a2693e697ba7e7ea556_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Tue, 08 Dec 2026 13:05:00 +0900</pubDate>
+      <guid isPermaLink="false">2e330e9ec8e49a2693e697ba7e7ea556</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 正午のNHKニュース 2026年12月8日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/ec96d71aba16d5ff3204b1f9c2850d40_64k.mp3" length="7176720" type="audio/mp3" />
+      <pubDate>Tue, 08 Dec 2026 12:15:00 +0900</pubDate>
+      <guid isPermaLink="false">ec96d71aba16d5ff3204b1f9c2850d40</guid>
+      <description>【主なニュース】
+▽陸自隊員「私的な訓練」参加後に死亡 体に多数の傷 警察が捜査 
+▽宮城 山中で2人の遺体 女子高生の遺体遺棄疑いで容疑者再逮捕 
+▽福岡 駐輪場刺殺事件 奪った現金で逃走時にカーディガン購入か 
+▽最新のニュースは「らじる★らじる」やポッドキャスト「ＮＨＫラジオニュース」からもお聴きいただけます</description>
+      <itunes:duration>00:14:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月08日午前11時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/3267c2e543868bf829dc9cdf9cc76c12_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Tue, 08 Dec 2026 11:05:00 +0900</pubDate>
+      <guid isPermaLink="false">3267c2e543868bf829dc9cdf9cc76c12</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月08日午前10時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/79168a0268b20c6073543e2af3708d3b_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Tue, 08 Dec 2026 10:05:00 +0900</pubDate>
+      <guid isPermaLink="false">79168a0268b20c6073543e2af3708d3b</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>ニュース 2026年12月08日午前09時00分</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/fba032647c8e04d224c7e3792589eba7_64k.mp3" length="2376720" type="audio/mp3" />
+      <pubDate>Tue, 08 Dec 2026 09:05:00 +0900</pubDate>
+      <guid isPermaLink="false">fba032647c8e04d224c7e3792589eba7</guid>
+      <description></description>
+      <itunes:duration>00:04:57</itunes:duration>
+    </item>
+    <item>
+      <title>マイあさ! 午前8時のNHKニュース 2026年12月8日</title>
+      <enclosure url="https://www.nhk.or.jp/s-media/news/podcast/audio/5fdad624e24370a73400e5e378c01870_64k.mp3" length="1416720" type="audio/mp3" />
+      <pubDate>Tue, 08 Dec 2026 08:03:00 +0900</pubDate>
+      <guid isPermaLink="false">5fdad624e24370a73400e5e378c01870</guid>
+      <description></description>
+      <itunes:duration>00:02:57</itunes:duration>
+    </item>
+  </channel>
+</rss>
+

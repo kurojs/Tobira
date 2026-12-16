@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Tobira Podcasting 2.0 Sample</title>
+    <link>https://example.com/tobira</link>
+    <description>Hand-authored fixture covering the Podcasting 2.0 tags Tobira reads.</description>
+    <language>ja</language>
+    <itunes:author>Tobira Test</itunes:author>
+    <itunes:image href="https://example.com/cover-1400.jpg" />
+    <podcast:guid>917393e3-1b1e-5cef-ace4-edaa54e1f810</podcast:guid>
+    <item>
+      <title>第1回 日本語のリスニング</title>
+      <guid isPermaLink="false">tobira-ep-001</guid>
+      <pubDate>Mon, 01 Dec 2025 09:00:00 +0900</pubDate>
+      <enclosure url="https://example.com/audio/001.mp3" length="12345678" type="audio/mpeg" />
+      <content:encoded><![CDATA[<p>最初のエピソードです。</p>]]></content:encoded>
+      <itunes:duration>31:07</itunes:duration>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://example.com/chapters/001.json" type="application/json+chapters" />
+      <podcast:transcript url="https://example.com/transcripts/001.vtt" type="text/vtt" language="ja" rel="captions" />
+      <podcast:transcript url="https://example.com/transcripts/001.srt" type="application/srt" language="ja" />
+    </item>
+    <item>
+      <title>第2回 語彙を増やす</title>
+      <guid isPermaLink="false">tobira-ep-002</guid>
+      <pubDate>Mon, 08 Dec 2025 09:00:00 +0900</pubDate>
+      <enclosure url="https://example.com/audio/002.m4a" length="9876543" type="audio/x-m4a" />
+      <description>語彙の話。</description>
+      <itunes:duration>1800</itunes:duration>
+      <itunes:explicit>yes</itunes:explicit>
+    </item>
+    <item>
+      <title>予告編</title>
+      <guid isPermaLink="false">tobira-ep-000</guid>
+      <pubDate>Mon, 24 Nov 2025 09:00:00 +0900</pubDate>
+      <itunes:episodeType>trailer</itunes:episodeType>
+      <itunes:duration>bad-duration</itunes:duration>
+    </item>
+  </channel>
+</rss>
