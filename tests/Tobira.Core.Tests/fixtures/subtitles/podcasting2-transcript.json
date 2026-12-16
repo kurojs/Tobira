@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "segments": [
+    {
+      "startTime": 1.0,
+      "endTime": 3.5,
+      "speaker": "host",
+      "body": "こんにちは、Tobiraへようこそ。"
+    },
+    {
+      "startTime": 4.0,
+      "endTime": 7.25,
+      "speaker": "host",
+      "body": "今日は日本語のポッドキャストで勉強しましょう。"
+    },
+    {
+      "startTime": "8.0",
+      "endTime": "10.0",
+      "body": "まずはニュースからです。"
+    },
+    {
+      "startTime": 12.0,
+      "endTime": 11.0,
+      "body": "壊れたセグメントは無視される。"
+    }
+  ]
+}
