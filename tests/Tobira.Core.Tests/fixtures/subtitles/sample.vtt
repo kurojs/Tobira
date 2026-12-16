@@ -1,0 +1,15 @@
+WEBVTT
+
+NOTE
+This is a comment block that must be skipped.
+
+intro
+00:01.000 --> 00:03.500 align:start position:0%
+こんにちは、Tobiraへようこそ。
+
+00:00:04.000 --> 00:00:07.250
+<v 先生>今日は日本語のポッドキャストで
+勉強しましょう。
+
+00:00:08.000 --> 00:00:10.000
+まずは<c.yellow>ニュース</c>からです。
