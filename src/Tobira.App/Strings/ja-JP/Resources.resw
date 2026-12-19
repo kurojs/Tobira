@@ -1,0 +1,1401 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="NavSearch" xml:space="preserve">
+    <value>探す</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>ポッドキャストを検索</value>
+  </data>
+  <data name="SearchResults" xml:space="preserve">
+    <value>検索結果</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>再生</value>
+  </data>
+  <data name="ViewShow" xml:space="preserve">
+    <value>番組を見る</value>
+  </data>
+  <data name="Library" xml:space="preserve">
+    <value>ライブラリ</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="Subscriptions" xml:space="preserve">
+    <value>購読中</value>
+  </data>
+  <data name="NoSubscriptions" xml:space="preserve">
+    <value>まだ購読している番組はありません。「探す」で検索して「購読する」を押してください。</value>
+  </data>
+  <data name="Favorites" xml:space="preserve">
+    <value>お気に入り</value>
+  </data>
+  <data name="NoFavorites" xml:space="preserve">
+    <value>星マークを付けたエピソードがここに表示されます。</value>
+  </data>
+  <data name="History" xml:space="preserve">
+    <value>履歴</value>
+  </data>
+  <data name="NoHistory" xml:space="preserve">
+    <value>再生したエピソードがここに表示されます。</value>
+  </data>
+  <data name="Saved" xml:space="preserve">
+    <value>保存済み</value>
+  </data>
+  <data name="Shows" xml:space="preserve">
+    <value>番組</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>戻る</value>
+  </data>
+  <data name="PreviousEpisode" xml:space="preserve">
+    <value>前のエピソード</value>
+  </data>
+  <data name="Back15" xml:space="preserve">
+    <value>{0}秒戻る</value>
+  </data>
+  <data name="PlayPause" xml:space="preserve">
+    <value>再生 / 一時停止</value>
+  </data>
+  <data name="Forward15" xml:space="preserve">
+    <value>{0}秒進む</value>
+  </data>
+  <data name="NextEpisode" xml:space="preserve">
+    <value>次のエピソード</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>再生速度</value>
+  </data>
+  <data name="SleepTimer" xml:space="preserve">
+    <value>スリープタイマー</value>
+  </data>
+  <data name="Minutes5" xml:space="preserve">
+    <value>5分</value>
+  </data>
+  <data name="Minutes10" xml:space="preserve">
+    <value>10分</value>
+  </data>
+  <data name="Minutes15" xml:space="preserve">
+    <value>15分</value>
+  </data>
+  <data name="Minutes20" xml:space="preserve">
+    <value>20分</value>
+  </data>
+  <data name="Minutes30" xml:space="preserve">
+    <value>30分</value>
+  </data>
+  <data name="Minutes45" xml:space="preserve">
+    <value>45分</value>
+  </data>
+  <data name="Minutes60" xml:space="preserve">
+    <value>60分</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="Chapters" xml:space="preserve">
+    <value>チャプター</value>
+  </data>
+  <data name="Transcript" xml:space="preserve">
+    <value>文字起こし</value>
+  </data>
+  <data name="Follow" xml:space="preserve">
+    <value>追従</value>
+  </data>
+  <data name="Import" xml:space="preserve">
+    <value>インポート</value>
+  </data>
+  <data name="Shadowing" xml:space="preserve">
+    <value>シャドーイング</value>
+  </data>
+  <data name="Again" xml:space="preserve">
+    <value>もう一度</value>
+  </data>
+  <data name="Furigana" xml:space="preserve">
+    <value>ふりがな</value>
+  </data>
+  <data name="NoSubtitlesHere" xml:space="preserve">
+    <value>このエピソードには字幕がありません。</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="MarkPlayed" xml:space="preserve">
+    <value>再生済みにする</value>
+  </data>
+  <data name="NoFeedTranscript" xml:space="preserve">
+    <value>この番組は文字起こしを公開していません。</value>
+  </data>
+  <data name="BadFeedTranscript" xml:space="preserve">
+    <value>番組の文字起こしが空か、読み込めませんでした。</value>
+  </data>
+  <data name="TranscriptDownloadFailed" xml:space="preserve">
+    <value>番組の文字起こしをダウンロードできませんでした。</value>
+  </data>
+  <data name="TranscriptBroken" xml:space="preserve">
+    <value>番組の文字起こしが壊れています。</value>
+  </data>
+  <data name="TranscriptTimeout" xml:space="preserve">
+    <value>文字起こしのダウンロードがタイムアウトしました。</value>
+  </data>
+  <data name="UnsupportedSubtitle" xml:space="preserve">
+    <value>対応していない形式です。SRT・VTT・LRCを使ってください。</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>音声を再生できませんでした。接続を確認するか、エピソードをダウンロードしてください。</value>
+  </data>
+  <data name="SuggestNews" xml:space="preserve">
+    <value>ニュース</value>
+  </data>
+  <data name="SuggestHistory" xml:space="preserve">
+    <value>歴史</value>
+  </data>
+  <data name="SuggestLanguage" xml:space="preserve">
+    <value>日本語 ポッドキャスト</value>
+  </data>
+  <data name="SuggestRadio" xml:space="preserve">
+    <value>NHKラジオニュース</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>検索に失敗しました。接続を確認してもう一度お試しください。</value>
+  </data>
+  <data name="NoDate" xml:space="preserve">
+    <value>日付なし</value>
+  </data>
+  <data name="LibraryLoadFailed" xml:space="preserve">
+    <value>ローカルのライブラリを読み込めませんでした。</value>
+  </data>
+  <data name="Sleep" xml:space="preserve">
+    <value>スリープ</value>
+  </data>
+  <data name="EpisodeNotInLibrary" xml:space="preserve">
+    <value>このエピソードはライブラリにありません。番組を更新してもう一度お試しください。</value>
+  </data>
+  <data name="FeedTranscript" xml:space="preserve">
+    <value>番組の文字起こし</value>
+  </data>
+  <data name="NoSubtitles" xml:space="preserve">
+    <value>字幕なし</value>
+  </data>
+  <data name="DownloadFailed" xml:space="preserve">
+    <value>エピソードをダウンロードできませんでした。接続を確認してください。</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>購読する</value>
+  </data>
+  <data name="Subscribed" xml:space="preserve">
+    <value>購読中</value>
+  </data>
+  <data name="NoPublicFeed" xml:space="preserve">
+    <value>Appleはこの番組のフィードを公開していません。</value>
+  </data>
+  <data name="FeedFailed" xml:space="preserve">
+    <value>フィードを読み込めませんでした。保存済みのエピソードを表示します。</value>
+  </data>
+  <data name="CatalogFailed" xml:space="preserve">
+    <value>カタログに接続できませんでした。保存済みのエピソードを表示します。</value>
+  </data>
+  <data name="ExportFailed" xml:space="preserve">
+    <value>ファイルを書き出せませんでした。</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>上へ</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>下へ</value>
+  </data>
+  <data name="RemoveFromQueue" xml:space="preserve">
+    <value>キューから削除</value>
+  </data>
+  <data name="OpenPlayer" xml:space="preserve">
+    <value>プレーヤーを開く</value>
+  </data>
+  <data name="DownloadOffline" xml:space="preserve">
+    <value>オフライン再生用にダウンロード</value>
+  </data>
+  <data name="UpNext" xml:space="preserve">
+    <value>次に再生</value>
+  </data>
+  <data name="SpeedUnsupported" xml:space="preserve">
+    <value>この音声は{0:0.##}倍速に対応していません。</value>
+  </data>
+  <data name="NoResults" xml:space="preserve">
+    <value>「{0}」の検索結果はありません。</value>
+  </data>
+  <data name="DateFormat" xml:space="preserve">
+    <value>yyyy年M月d日</value>
+  </data>
+  <data name="CultureName" xml:space="preserve">
+    <value>ja-JP</value>
+  </data>
+  <data name="LanguageAndRegion" xml:space="preserve">
+    <value>地域と言語</value>
+  </data>
+  <data name="AppLanguage" xml:space="preserve">
+    <value>アプリの言語</value>
+  </data>
+  <data name="SystemLanguage" xml:space="preserve">
+    <value>システム</value>
+  </data>
+  <data name="RestartNeeded" xml:space="preserve">
+    <value>言語の変更は再起動後に反映されます。</value>
+  </data>
+  <data name="RestartAppearance" xml:space="preserve">
+    <value>一部の変更はアプリを再起動すると適用されます。</value>
+  </data>
+  <data name="RestartNow" xml:space="preserve">
+    <value>再起動</value>
+  </data>
+  <data name="RegionHeader" xml:space="preserve">
+    <value>Apple Podcastsの地域</value>
+  </data>
+  <data name="RegionHelp" xml:space="preserve">
+    <value>検索とランキングに使われます</value>
+  </data>
+  <data name="SettingsSaveFailed" xml:space="preserve">
+    <value>設定を保存できませんでした。</value>
+  </data>
+  <data name="Region_global" xml:space="preserve">
+    <value>グローバル</value>
+  </data>
+  <data name="Region_jp" xml:space="preserve">
+    <value>日本</value>
+  </data>
+  <data name="Region_us" xml:space="preserve">
+    <value>アメリカ</value>
+  </data>
+  <data name="Region_mx" xml:space="preserve">
+    <value>メキシコ</value>
+  </data>
+  <data name="Region_es" xml:space="preserve">
+    <value>スペイン</value>
+  </data>
+  <data name="Region_ar" xml:space="preserve">
+    <value>アルゼンチン</value>
+  </data>
+  <data name="Region_co" xml:space="preserve">
+    <value>コロンビア</value>
+  </data>
+  <data name="Region_cl" xml:space="preserve">
+    <value>チリ</value>
+  </data>
+  <data name="Region_pe" xml:space="preserve">
+    <value>ペルー</value>
+  </data>
+  <data name="Region_br" xml:space="preserve">
+    <value>ブラジル</value>
+  </data>
+  <data name="Region_gb" xml:space="preserve">
+    <value>イギリス</value>
+  </data>
+  <data name="Region_fr" xml:space="preserve">
+    <value>フランス</value>
+  </data>
+  <data name="Region_de" xml:space="preserve">
+    <value>ドイツ</value>
+  </data>
+  <data name="Region_it" xml:space="preserve">
+    <value>イタリア</value>
+  </data>
+  <data name="Region_kr" xml:space="preserve">
+    <value>韓国</value>
+  </data>
+  <data name="Region_tw" xml:space="preserve">
+    <value>台湾</value>
+  </data>
+  <data name="Queue" xml:space="preserve">
+    <value>キュー</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>詳細</value>
+  </data>
+  <data name="MoreActions" xml:space="preserve">
+    <value>その他の操作</value>
+  </data>
+  <data name="NavHome" xml:space="preserve">
+    <value>ホーム</value>
+  </data>
+  <data name="NavNew" xml:space="preserve">
+    <value>新着</value>
+  </data>
+  <data name="NavRankings" xml:space="preserve">
+    <value>ランキング</value>
+  </data>
+  <data name="Updates" xml:space="preserve">
+    <value>最近の更新</value>
+  </data>
+  <data name="Downloads" xml:space="preserve">
+    <value>ダウンロード</value>
+  </data>
+  <data name="LatestEpisodes" xml:space="preserve">
+    <value>最新エピソード</value>
+  </data>
+  <data name="ContinueListening" xml:space="preserve">
+    <value>続きを聴く</value>
+  </data>
+  <data name="NewFromShows" xml:space="preserve">
+    <value>フォロー中の新着</value>
+  </data>
+  <data name="PopularInRegion" xml:space="preserve">
+    <value>人気の番組</value>
+  </data>
+  <data name="RecentlyPlayed" xml:space="preserve">
+    <value>最近再生した項目</value>
+  </data>
+  <data name="SeeAll" xml:space="preserve">
+    <value>すべて表示</value>
+  </data>
+  <data name="Categories" xml:space="preserve">
+    <value>カテゴリ</value>
+  </data>
+  <data name="TrendingEpisodes" xml:space="preserve">
+    <value>話題のエピソード</value>
+  </data>
+  <data name="TopShows" xml:space="preserve">
+    <value>トップ番組</value>
+  </data>
+  <data name="AllCategories" xml:space="preserve">
+    <value>すべてのカテゴリ</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve">
+    <value>読み込めませんでした。接続を確認してください。</value>
+  </data>
+  <data name="NoUpdates" xml:space="preserve">
+    <value>過去30日間の新しいエピソードはありません。</value>
+  </data>
+  <data name="NoLatest" xml:space="preserve">
+    <value>番組をフォローすると最新エピソードがここに表示されます。</value>
+  </data>
+  <data name="NoDownloads" xml:space="preserve">
+    <value>ダウンロードしたエピソードがここに表示されます。</value>
+  </data>
+  <data name="NoMatches" xml:space="preserve">
+    <value>一致する項目がありません。</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>絞り込み</value>
+  </data>
+  <data name="SortDefault" xml:space="preserve">
+    <value>標準の順</value>
+  </data>
+  <data name="SortOldest" xml:space="preserve">
+    <value>古い順</value>
+  </data>
+  <data name="SortTitle" xml:space="preserve">
+    <value>タイトル順</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>一時停止</value>
+  </data>
+  <data name="Resume" xml:space="preserve">
+    <value>再開</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="Downloading" xml:space="preserve">
+    <value>ダウンロード中</value>
+  </data>
+  <data name="DownloadQueued" xml:space="preserve">
+    <value>待機中</value>
+  </data>
+  <data name="DownloadPaused" xml:space="preserve">
+    <value>一時停止中</value>
+  </data>
+  <data name="DownloadStopped" xml:space="preserve">
+    <value>ダウンロードに失敗しました</value>
+  </data>
+  <data name="FeedsFailed" xml:space="preserve">
+    <value>{0}件のフィードを更新できませんでした。</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>外観</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>テーマ</value>
+  </data>
+  <data name="Theme_system" xml:space="preserve">
+    <value>システム</value>
+  </data>
+  <data name="Theme_light" xml:space="preserve">
+    <value>ライト</value>
+  </data>
+  <data name="Theme_dark" xml:space="preserve">
+    <value>ダーク</value>
+  </data>
+  <data name="Backdrop" xml:space="preserve">
+    <value>ウィンドウの素材</value>
+  </data>
+  <data name="Backdrop_mica" xml:space="preserve">
+    <value>Mica</value>
+  </data>
+  <data name="Backdrop_acrylic" xml:space="preserve">
+    <value>アクリル</value>
+  </data>
+  <data name="Backdrop_solid" xml:space="preserve">
+    <value>単色</value>
+  </data>
+  <data name="Seconds" xml:space="preserve">
+    <value>{0}秒</value>
+  </data>
+  <data name="AutoDownload" xml:space="preserve">
+    <value>新しいエピソードを自動ダウンロード</value>
+  </data>
+  <data name="DeleteAfterPlayed" xml:space="preserve">
+    <value>再生後にダウンロードを削除</value>
+  </data>
+  <data name="ChooseFolder" xml:space="preserve">
+    <value>フォルダーを選択</value>
+  </data>
+  <data name="DefaultFolder" xml:space="preserve">
+    <value>既定のフォルダーに戻す</value>
+  </data>
+  <data name="DiskUsage" xml:space="preserve">
+    <value>使用容量: {0} MB</value>
+  </data>
+  <data name="DeleteAllDownloads" xml:space="preserve">
+    <value>すべてのダウンロードを削除</value>
+  </data>
+  <data name="DeleteAllConfirm" xml:space="preserve">
+    <value>音声ファイルを削除します。ライブラリは残ります。</value>
+  </data>
+  <data name="ImportOpml" xml:space="preserve">
+    <value>OPMLを読み込む</value>
+  </data>
+  <data name="ExportOpml" xml:space="preserve">
+    <value>OPMLを書き出す</value>
+  </data>
+  <data name="OpmlExported" xml:space="preserve">
+    <value>購読リストを書き出しました。</value>
+  </data>
+  <data name="OpmlFailed" xml:space="preserve">
+    <value>OPMLファイルを読み込めませんでした。</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>このアプリについて</value>
+  </data>
+  <data name="ListeningStats" xml:space="preserve">
+    <value>リスニング</value>
+  </data>
+  <data name="ListeningSummary" xml:space="preserve">
+    <value>今日: {0} ・ 過去7日間: {1} ・ 連続: {2}日</value>
+  </data>
+  <data name="DictionarySection" xml:space="preserve">
+    <value>辞書</value>
+  </data>
+  <data name="OpmlSummary" xml:space="preserve">
+    <value>{0}件の番組を追加しました。購読済み：{1}件。読み込めなかった項目：{2}件。</value>
+  </data>
+  <data name="GenerateSubtitles" xml:space="preserve">
+    <value>字幕を生成</value>
+  </data>
+  <data name="GeneratedSubtitles" xml:space="preserve">
+    <value>このPCで生成</value>
+  </data>
+  <data name="Generating" xml:space="preserve">
+    <value>字幕を生成中…</value>
+  </data>
+  <data name="GenerateFailed" xml:space="preserve">
+    <value>字幕を生成できませんでした：{0}</value>
+  </data>
+  <data name="GenerateNeedsDownload" xml:space="preserve">
+    <value>先にこのエピソードをダウンロードしてください（ライブラリまたは番組ページ）。その後で字幕を生成できます。</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="SubtitlesReady" xml:space="preserve">
+    <value>字幕を追加しました。</value>
+  </data>
+  <data name="ImportSubtitleFile" xml:space="preserve">
+    <value>字幕ファイルを読み込む</value>
+  </data>
+  <data name="SubtitlesMenu" xml:space="preserve">
+    <value>字幕</value>
+  </data>
+  <data name="ManageDataSection" xml:space="preserve">
+    <value>データの管理</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>再生履歴を削除</value>
+  </data>
+  <data name="ClearHistoryConfirm" xml:space="preserve">
+    <value>履歴リストを空にします。保存したエピソード、登録、ダウンロードには影響しません。</value>
+  </data>
+  <data name="ClearHistoryDone" xml:space="preserve">
+    <value>履歴を削除しました（{0} 件）。</value>
+  </data>
+  <data name="ClearFavorites" xml:space="preserve">
+    <value>保存済みをすべて解除</value>
+  </data>
+  <data name="ClearFavoritesConfirm" xml:space="preserve">
+    <value>すべてのエピソードを保存済みから外します。エピソード自体はライブラリに残ります。</value>
+  </data>
+  <data name="ClearFavoritesDone" xml:space="preserve">
+    <value>保存済みを解除しました（{0} 件）。</value>
+  </data>
+  <data name="RemoveFromHistory" xml:space="preserve">
+    <value>履歴から削除</value>
+  </data>
+  <data name="ShowRename" xml:space="preserve">
+    <value>名前を変更</value>
+  </data>
+  <data name="ShowRenameHint" xml:space="preserve">
+    <value>ライブラリでの名前</value>
+  </data>
+  <data name="RenameSave" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="ShowUnfollow" xml:space="preserve">
+    <value>登録を解除</value>
+  </data>
+  <data name="ShowUnfollowConfirm" xml:space="preserve">
+    <value>「{0}」の登録を解除しますか？このデバイスから、エピソード、保存済み、再生位置、ダウンロードが削除されます。</value>
+  </data>
+  <data name="RemoveDownload" xml:space="preserve">
+    <value>ダウンロードを削除</value>
+  </data>
+  <data name="RemoveDownloadConfirm" xml:space="preserve">
+    <value>「{0}」のダウンロード済み音声をこのデバイスから削除しますか？あとで再ダウンロードできます。</value>
+  </data>
+  <data name="ShowClearData" xml:space="preserve">
+    <value>データを消去</value>
+  </data>
+  <data name="ShowClearDataConfirm" xml:space="preserve">
+    <value>「{0}」の再生位置、再生済み、保存済み、履歴、ダウンロードを消去しますか？登録は解除されません。</value>
+  </data>
+  <data name="Backdrop_transparent" xml:space="preserve">
+    <value>透明</value>
+  </data>
+  <data name="BackdropOpacity" xml:space="preserve">
+    <value>ウィンドウの不透明度</value>
+  </data>
+  <data name="UiScale" xml:space="preserve">
+    <value>インターフェイスの倍率</value>
+  </data>
+  <data name="Today" xml:space="preserve">
+    <value>今日</value>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>昨日</value>
+  </data>
+  <data name="NoToday" xml:space="preserve">
+    <value>ここ1週間、フォロー中の番組に新しいエピソードはありません。番組をフォローすると、新着が日ごとにここに表示されます。</value>
+  </data>
+  <data name="NothingToday" xml:space="preserve">
+    <value>今日はまだ新しいエピソードがありません。</value>
+  </data>
+  <data name="ViewCover" xml:space="preserve"><value>カバー</value></data>
+  <data name="VisualizerColor" xml:space="preserve"><value>ビジュアライザーの色</value></data>
+  <data name="BtnVolume" xml:space="preserve"><value>音量</value></data>
+  <data name="Opt_off" xml:space="preserve"><value>オフ</value></data>
+  <data name="Opt_on" xml:space="preserve"><value>オン</value></data>
+  <data name="Opt_accent" xml:space="preserve"><value>アクセントカラー</value></data>
+  <data name="Opt_custom" xml:space="preserve"><value>カスタム</value></data>
+  <data name="BackgroundColor" xml:space="preserve"><value>背景色</value></data>
+  <data name="VisualizerTitle" xml:space="preserve"><value>ビジュアライザー</value></data>
+  <data name="BtnFavorite" xml:space="preserve"><value>お気に入り</value></data>
+  <data name="ColorOpacity" xml:space="preserve"><value>色の不透明度</value></data>
+  <data name="Opt_icons" xml:space="preserve"><value>アイコンのみ</value></data>
+  <data name="BtnRepeat" xml:space="preserve"><value>リピート</value></data>
+  <data name="SidebarTitle" xml:space="preserve"><value>サイドバー</value></data>
+  <data name="Opt_text" xml:space="preserve"><value>アイコンとテキスト</value></data>
+  <data name="BtnShuffle" xml:space="preserve"><value>シャッフル</value></data>
+  <data name="QueueHistory" xml:space="preserve">
+    <value>履歴</value>
+  </data>
+  <data name="QueueNow" xml:space="preserve">
+    <value>再生中</value>
+  </data>
+  <data name="QueueNext" xml:space="preserve">
+    <value>次に再生</value>
+  </data>
+  <data name="BackdropTint" xml:space="preserve">
+    <value>色合い</value>
+  </data>
+  <data name="CloudKeySave" xml:space="preserve">
+    <value>キーを保存</value>
+  </data>
+  <data name="CloudKeyRemove" xml:space="preserve">
+    <value>キーを削除</value>
+  </data>
+  <data name="CloudKeySaved" xml:space="preserve">
+    <value>キーは保存済みです。</value>
+  </data>
+  <data name="CloudKeyMissing" xml:space="preserve">
+    <value>キーは保存されていません。</value>
+  </data>
+  <data name="AccentTitle" xml:space="preserve">
+    <value>アクセントカラー</value>
+  </data>
+  <data name="AppFontLabel" xml:space="preserve">
+    <value>アプリのフォント（再起動後に反映）</value>
+  </data>
+  <data name="TranscriptFontLabel" xml:space="preserve">
+    <value>文字起こしのフォント</value>
+  </data>
+  <data name="TranscriptSizeLabel" xml:space="preserve">
+    <value>文字起こしの文字サイズ</value>
+  </data>
+  <data name="DefaultChoice" xml:space="preserve">
+    <value>既定</value>
+  </data>
+  <data name="TranscriptionSection" xml:space="preserve">
+    <value>文字起こし</value>
+  </data>
+  <data name="TranscriptionToggle" xml:space="preserve">
+    <value>文字起こしを有効にする</value>
+  </data>
+  <data name="TranscriptionOffHelp" xml:space="preserve">
+    <value>再生画面、サイドパネル、エピソード一覧の文字起こしは非表示です。</value>
+  </data>
+  <data name="TranscriptionModelHeader" xml:space="preserve">
+    <value>文字起こしモデル（無料枠）</value>
+  </data>
+  <data name="ModelRecommended" xml:space="preserve">
+    <value>おすすめ</value>
+  </data>
+  <data name="ModelPrevious" xml:space="preserve">
+    <value>旧バージョン</value>
+  </data>
+  <data name="ModelGeneral" xml:space="preserve">
+    <value>汎用モデル（時刻はおおよそ）</value>
+  </data>
+  <data name="AutoTranscribeToggle" xml:space="preserve">
+    <value>自動で文字起こし</value>
+  </data>
+  <data name="AutoTranscribeHelp" xml:space="preserve">
+    <value>字幕がないエピソードは自動で生成します</value>
+  </data>
+  <data name="TranscriptionNoKey" xml:space="preserve">
+    <value>設定 &gt; 文字起こしで、文字起こしサービスの API キーを追加してください。</value>
+  </data>
+  <data name="TranscriptionBadKey" xml:space="preserve">
+    <value>サービスが API キーを拒否しました。</value>
+  </data>
+  <data name="TranscriptionQuota" xml:space="preserve">
+    <value>このモデルの無料枠を使い切りました。時間をおくか、別のモデルを選んでください。</value>
+  </data>
+  <data name="TranscriptionModelGone" xml:space="preserve">
+    <value>このキーではこのモデルを利用できません。設定で別のモデルを選んでください。</value>
+  </data>
+  <data name="TranscriptionEmpty" xml:space="preserve">
+    <value>テキストが返されませんでした。別のモデルを試してください。</value>
+  </data>
+  <data name="NpBackground" xml:space="preserve">
+    <value>背景</value>
+  </data>
+  <data name="Opt_cover" xml:space="preserve">
+    <value>アートワークの色</value>
+  </data>
+  <data name="EpisodesN" xml:space="preserve">
+    <value>{0}エピソード</value>
+  </data>
+  <data name="HoursMinutes" xml:space="preserve">
+    <value>{0}時間{1}分</value>
+  </data>
+  <data name="MinutesShort" xml:space="preserve">
+    <value>{0}分</value>
+  </data>
+  <data name="QueueNowPlaying" xml:space="preserve">
+    <value>再生中</value>
+  </data>
+  <data name="QueuePrevious" xml:space="preserve">
+    <value>再生済み</value>
+  </data>
+  <data name="QueueClear" xml:space="preserve">
+    <value>クリア</value>
+  </data>
+  <data name="QueueEmpty" xml:space="preserve">
+    <value>キューはまだ空です。</value>
+  </data>
+  <data name="ShowsN" xml:space="preserve">
+    <value>{0} 番組</value>
+  </data>
+  <data name="SettingsGeneral" xml:space="preserve">
+    <value>一般</value>
+  </data>
+  <data name="SettingsStorage" xml:space="preserve">
+    <value>ダウンロードとデータ</value>
+  </data>
+  <data name="SettingsStudy" xml:space="preserve">
+    <value>学習</value>
+  </data>
+  <data name="AboutTagline" xml:space="preserve">
+    <value>あらゆる言語のポッドキャスト</value>
+  </data>
+  <data name="UpdateAvailable" xml:space="preserve">
+    <value>Tobira {0} を利用できます</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="UpdateLater" xml:space="preserve">
+    <value>後で</value>
+  </data>
+  <data name="UpdateNotes" xml:space="preserve">
+    <value>新機能</value>
+  </data>
+  <data name="UpdateDownloading" xml:space="preserve">
+    <value>ダウンロード中… {0}%</value>
+  </data>
+  <data name="UpdateInstalling" xml:space="preserve">
+    <value>インストール中です。Tobira は自動的に再起動します。</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>更新をインストールできませんでした。後でもう一度お試しください。</value>
+  </data>
+  <data name="UpdateCorrupt" xml:space="preserve">
+    <value>ダウンロードの整合性チェックに失敗したため破棄しました。</value>
+  </data>
+  <data name="AutoCheckUpdates" xml:space="preserve">
+    <value>更新を自動的に確認する</value>
+  </data>
+  <data name="AutoCheckUpdatesHelp" xml:space="preserve">
+    <value>アプリの起動時に GitHub へ問い合わせます（1日2回まで）。他の情報は送信しません。</value>
+  </data>
+  <data name="CheckUpdates" xml:space="preserve">
+    <value>アップデートを確認</value>
+  </data>
+  <data name="UpdatesNone" xml:space="preserve">
+    <value>Tobira は最新です。</value>
+  </data>
+  <data name="UpdatesUnknown" xml:space="preserve">
+    <value>このインストールには更新元がないため、ここでは確認できません。</value>
+  </data>
+  <data name="ShortDateFormat" xml:space="preserve">
+    <value>M月d日</value>
+  </data>
+  <data name="NavBack" xml:space="preserve"><value>&#x623B;&#x308B;</value></data>
+  <data name="NavForward" xml:space="preserve"><value>&#x9032;&#x3080;</value></data>
+  <data name="Reload" xml:space="preserve"><value>&#x518D;&#x8AAD;&#x307F;&#x8FBC;&#x307F;</value></data>
+  <data name="ColTitle" xml:space="preserve"><value>&#x30BF;&#x30A4;&#x30C8;&#x30EB;</value></data>
+  <data name="ColShow" xml:space="preserve"><value>&#x756A;&#x7D44;</value></data>
+  <data name="ColDate" xml:space="preserve"><value>&#x65E5;&#x4ED8;</value></data>
+  <data name="PanelToggle" xml:space="preserve"><value>&#x30D1;&#x30CD;&#x30EB;&#x3092;&#x8868;&#x793A;/&#x975E;&#x8868;&#x793A;</value></data>
+  <data name="DownloadingPercent" xml:space="preserve"><value>&#x97F3;&#x58F0;&#x3092;&#x30C0;&#x30A6;&#x30F3;&#x30ED;&#x30FC;&#x30C9;&#x4E2D;... {0}%</value></data>
+  <data name="Transcribing" xml:space="preserve"><value>&#x6587;&#x5B57;&#x8D77;&#x3053;&#x3057;&#x4E2D;...&#xFF08;&#x6570;&#x5206;&#x304B;&#x304B;&#x308B;&#x3053;&#x3068;&#x304C;&#x3042;&#x308A;&#x307E;&#x3059;&#xFF09;</value></data>
+  <data name="TranscribingPercent" xml:space="preserve"><value>&#x6587;&#x5B57;&#x8D77;&#x3053;&#x3057;&#x4E2D;... {0}%</value></data>
+  <data name="TranslateToggle" xml:space="preserve">
+    <value>文字起こしを翻訳する</value>
+  </data>
+  <data name="TranslateHelp" xml:space="preserve">
+    <value>テキストは選択したサービスに送信されます</value>
+  </data>
+  <data name="TranslateLanguage" xml:space="preserve">
+    <value>翻訳先</value>
+  </data>
+  <data name="TranslateLanguageAuto" xml:space="preserve">
+    <value>アプリの言語</value>
+  </data>
+  <data name="TranslationDefaultCode" xml:space="preserve">
+    <value>ja</value>
+  </data>
+  <data name="TranslationFailed" xml:space="preserve">
+    <value>翻訳できませんでした。接続を確認するか、後でもう一度お試しください。</value>
+  </data>
+  <data name="PopupOpen" xml:space="preserve">
+    <value>フローティング文字起こし</value>
+  </data>
+  <data name="PopupCopyLine" xml:space="preserve">
+    <value>現在の行をコピー</value>
+  </data>
+  <data name="PopupTranslate" xml:space="preserve">
+    <value>翻訳</value>
+  </data>
+  <data name="YomitanInstall" xml:space="preserve">
+    <value>Yomitan をインストール</value>
+  </data>
+  <data name="YomitanInstalling" xml:space="preserve">
+    <value>Yomitan をダウンロード中...</value>
+  </data>
+  <data name="YomitanFailed" xml:space="preserve">
+    <value>Yomitan をインストールできませんでした。接続を確認して再試行してください。</value>
+  </data>
+  <data name="YomitanInstalled" xml:space="preserve">
+    <value>バージョン {0}</value>
+  </data>
+  <data name="YomitanOpenSettings" xml:space="preserve">
+    <value>Yomitan</value>
+  </data>
+  <data name="RubyColor" xml:space="preserve">
+    <value>ふりがなの色</value>
+  </data>
+  <data name="RubyOpacity" xml:space="preserve">
+    <value>ふりがなの不透明度</value>
+  </data>
+  <data name="RubySizeLabel" xml:space="preserve"><value>ふりがなの大きさ</value></data>
+  <data name="SubtitleBold" xml:space="preserve"><value>字幕を太字にする</value></data>
+  <data name="PopupThemeTitle" xml:space="preserve"><value>ポップアップのテーマ</value></data>
+  <data name="PopupTheme_cover" xml:space="preserve"><value>カバーの色</value></data>
+  <data name="PopupTheme_app" xml:space="preserve"><value>アプリと同じ</value></data>
+  <data name="PopupTheme_glow" xml:space="preserve"><value>動く光</value></data>
+  <data name="PopupTheme_minimal" xml:space="preserve"><value>ミニマル</value></data>
+  <data name="SubColor" xml:space="preserve"><value>文字色</value></data>
+  <data name="SubFurigana" xml:space="preserve"><value>ふりがな</value></data>
+  <data name="SubTransFont" xml:space="preserve"><value>翻訳のフォント</value></data>
+  <data name="SubTransSize" xml:space="preserve"><value>翻訳の大きさ</value></data>
+  <data name="SubTransBold" xml:space="preserve"><value>翻訳を太字</value></data>
+  <data name="SubTransColor" xml:space="preserve"><value>翻訳の色</value></data>
+  <data name="SubTransFirst" xml:space="preserve"><value>翻訳を上に表示</value></data>
+  <data name="SubHighlight" xml:space="preserve"><value>再生中の行の強調</value></data>
+  <data name="SubMarkColor" xml:space="preserve"><value>強調の色</value></data>
+  <data name="SubSpacing" xml:space="preserve"><value>行間</value></data>
+  <data name="SubPosition" xml:space="preserve"><value>再生中の行の位置</value></data>
+  <data name="SubStyle" xml:space="preserve"><value>字幕</value></data>
+  <data name="SubBackColor" xml:space="preserve"><value>背景色（カスタム）</value></data>
+  <data name="SubBackOpacity" xml:space="preserve"><value>背景の不透明度</value></data>
+  <data name="Sub_none" xml:space="preserve"><value>なし</value></data>
+  <data name="Sub_marker" xml:space="preserve"><value>マーカー</value></data>
+  <data name="Sub_underline" xml:space="preserve"><value>下線</value></data>
+  <data name="Sub_color" xml:space="preserve"><value>文字色</value></data>
+  <data name="Sub_10" xml:space="preserve"><value>上</value></data>
+  <data name="Sub_35" xml:space="preserve"><value>上寄り</value></data>
+  <data name="Sub_50" xml:space="preserve"><value>中央</value></data>
+  <data name="PopupTheme_mica" xml:space="preserve"><value>マイカ</value></data>
+  <data name="PopupTheme_acrylic" xml:space="preserve"><value>アクリル</value></data>
+  <data name="PopupTheme_solid" xml:space="preserve"><value>単色</value></data>
+  <data name="PopupTheme_transparent" xml:space="preserve"><value>透明</value></data>
+  <data name="PopupTheme_custom" xml:space="preserve"><value>カスタム</value></data>
+  <data name="SubReset" xml:space="preserve"><value>デフォルトに戻す</value></data>
+  <data name="SubBox" xml:space="preserve"><value>再生中の行の背景</value></data>
+  <data name="SubBoxColor" xml:space="preserve"><value>背景の色</value></data>
+  <data name="SubBoxOpacity" xml:space="preserve"><value>背景の濃さ</value></data>
+  <data name="St_Interface" xml:space="preserve">
+    <value>インターフェース</value>
+  </data>
+  <data name="St_SidePanel" xml:space="preserve">
+    <value>右パネル</value>
+  </data>
+  <data name="St_Navigation" xml:space="preserve">
+    <value>ナビゲーション</value>
+  </data>
+  <data name="St_Colors" xml:space="preserve">
+    <value>テーマと色</value>
+  </data>
+  <data name="St_Window" xml:space="preserve">
+    <value>ウィンドウ</value>
+  </data>
+  <data name="St_NowPlayingScreen" xml:space="preserve">
+    <value>再生画面</value>
+  </data>
+  <data name="St_PlayerButtons" xml:space="preserve">
+    <value>プレーヤーのボタン</value>
+  </data>
+  <data name="St_ViewPanel" xml:space="preserve">
+    <value>サイドパネル</value>
+  </data>
+  <data name="St_ViewNowPlaying" xml:space="preserve">
+    <value>再生画面</value>
+  </data>
+  <data name="St_ViewPopup" xml:space="preserve">
+    <value>フローティングウィンドウ</value>
+  </data>
+  <data name="St_GroupText" xml:space="preserve">
+    <value>テキスト</value>
+  </data>
+  <data name="St_GroupReading" xml:space="preserve">
+    <value>読み</value>
+  </data>
+  <data name="St_GroupTranslated" xml:space="preserve">
+    <value>翻訳行</value>
+  </data>
+  <data name="St_GroupActive" xml:space="preserve">
+    <value>現在の行</value>
+  </data>
+  <data name="St_ReadingHelp" xml:space="preserve">
+    <value>ふりがなは日本語のテキストにのみ表示されます</value>
+  </data>
+  <data name="St_OnlyHelp" xml:space="preserve">
+    <value>ボタンはポインターを重ねたときだけ表示します</value>
+  </data>
+  <data name="St_TranscriptsHelp" xml:space="preserve">
+    <value>文字起こしをアプリに表示します</value>
+  </data>
+  <data name="St_StudyOn" xml:space="preserve">
+    <value>学習ツール</value>
+  </data>
+  <data name="St_StudyOnHelp" xml:space="preserve">
+    <value>辞書と連続再生</value>
+  </data>
+  <data name="St_DownloadFolder" xml:space="preserve">
+    <value>ダウンロード先フォルダー</value>
+  </data>
+  <data name="St_Clear" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="VizStyle" xml:space="preserve">
+    <value>スタイル</value>
+  </data>
+  <data name="VizSoft" xml:space="preserve">
+    <value>ぼかし</value>
+  </data>
+  <data name="VizStyle_bars" xml:space="preserve">
+    <value>バー</value>
+  </data>
+  <data name="VizStyle_thin" xml:space="preserve">
+    <value>細線</value>
+  </data>
+  <data name="VizStyle_mirror" xml:space="preserve">
+    <value>ミラー</value>
+  </data>
+  <data name="VizStyle_wave" xml:space="preserve">
+    <value>波形</value>
+  </data>
+  <data name="VizOpacity" xml:space="preserve">
+    <value>ビジュアライザーの不透明度</value>
+  </data>
+  <data name="PanelListening" xml:space="preserve">
+    <value>再生中</value>
+  </data>
+  <data name="VideoShow" xml:space="preserve">
+    <value>ビデオに切り替える</value>
+  </data>
+  <data name="VideoFullScreen" xml:space="preserve">
+    <value>全画面表示</value>
+  </data>
+  <data name="St_ViewVideo" xml:space="preserve">
+    <value>ビデオ</value>
+  </data>
+  <data name="St_VideoBackground" xml:space="preserve">
+    <value>背景と位置</value>
+  </data>
+  <data name="St_VideoPlayer" xml:space="preserve">
+    <value>プレーヤー</value>
+  </data>
+  <data name="St_VideoGlass" xml:space="preserve">
+    <value>プレーヤーの不透明度</value>
+  </data>
+  <data name="St_VideoSubs" xml:space="preserve">
+    <value>ビデオに字幕を表示</value>
+  </data>
+  <data name="St_VideoBg" xml:space="preserve">
+    <value>背景</value>
+  </data>
+  <data name="St_VideoBg_glass" xml:space="preserve">
+    <value>ガラス</value>
+  </data>
+  <data name="St_VideoBg_dark" xml:space="preserve">
+    <value>ダーク</value>
+  </data>
+  <data name="St_VideoBg_color" xml:space="preserve">
+    <value>色</value>
+  </data>
+  <data name="St_VideoBg_none" xml:space="preserve">
+    <value>なし</value>
+  </data>
+  <data name="St_VideoBottom" xml:space="preserve">
+    <value>下からの位置</value>
+  </data>
+  <data name="St_VideoWidth" xml:space="preserve">
+    <value>最大幅</value>
+  </data>
+  <data name="VideoPip" xml:space="preserve">
+    <value>ピクチャインピクチャ</value>
+  </data>
+  <data name="VideoOpenPlayer" xml:space="preserve">
+    <value>プレーヤーを開く</value>
+  </data>
+  <data name="SkipBack" xml:space="preserve">
+    <value>戻る</value>
+  </data>
+  <data name="SkipForward" xml:space="preserve">
+    <value>進む</value>
+  </data>
+  <data name="St_VideoTheme" xml:space="preserve">
+    <value>プレーヤーのテーマ</value>
+  </data>
+  <data name="St_ViewPip" xml:space="preserve">
+    <value>PiP</value>
+  </data>
+  <data name="PopupTheme_neutral" xml:space="preserve">
+    <value>ニュートラル</value>
+  </data>
+  <data name="VideoCover" xml:space="preserve">
+    <value>カバーを表示</value>
+  </data>
+  <data name="VideoMoveSubs" xml:space="preserve">
+    <value>ドラッグで字幕を移動</value>
+  </data>
+  <data name="St_VideoControlsInside" xml:space="preserve">
+    <value>動画の上に操作ボタンを表示</value>
+  </data>
+  <data name="Sub_General" xml:space="preserve">
+    <value>全体</value>
+  </data>
+  <data name="Sub_PerView" xml:space="preserve">
+    <value>画面ごと</value>
+  </data>
+  <data name="Sub_Custom" xml:space="preserve">
+    <value>この画面だけ別の設定</value>
+  </data>
+  <data name="Sub_CustomHelp" xml:space="preserve">
+    <value>オフの場合は全体の設定を使います</value>
+  </data>
+  <data name="PopupControls" xml:space="preserve">
+    <value>操作ボタン</value>
+  </data>
+  <data name="PopupControls_always" xml:space="preserve">
+    <value>常に表示</value>
+  </data>
+  <data name="PopupControls_hover" xml:space="preserve">
+    <value>マウスを重ねたとき</value>
+  </data>
+  <data name="PopupControls_hidden" xml:space="preserve">
+    <value>非表示</value>
+  </data>
+  <data name="CultureTag" xml:space="preserve">
+    <value>ja-JP</value>
+  </data>
+  <data name="NavActivity" xml:space="preserve">
+    <value>アクティビティ</value>
+  </data>
+  <data name="Act_Show" xml:space="preserve">
+    <value>アクティビティを表示</value>
+  </data>
+  <data name="Act_ShowHelp" xml:space="preserve">
+    <value>サイドバーにアイコンを追加します</value>
+  </data>
+  <data name="Act_Color" xml:space="preserve">
+    <value>グリッドの色</value>
+  </data>
+  <data name="Act_CurrentStreak" xml:space="preserve">
+    <value>現在の連続日数</value>
+  </data>
+  <data name="Act_LongestStreak" xml:space="preserve">
+    <value>最長の連続日数</value>
+  </data>
+  <data name="Act_Today" xml:space="preserve">
+    <value>今日</value>
+  </data>
+  <data name="Act_Total" xml:space="preserve">
+    <value>合計再生時間</value>
+  </data>
+  <data name="Act_Listening" xml:space="preserve">
+    <value>リスニング</value>
+  </data>
+  <data name="Act_Week" xml:space="preserve">
+    <value>過去7日間</value>
+  </data>
+  <data name="Act_Month" xml:space="preserve">
+    <value>過去30日間</value>
+  </data>
+  <data name="Act_Year" xml:space="preserve">
+    <value>過去365日間</value>
+  </data>
+  <data name="Act_ActiveDays" xml:space="preserve">
+    <value>再生した日数</value>
+  </data>
+  <data name="Act_Average" xml:space="preserve">
+    <value>再生した日の平均</value>
+  </data>
+  <data name="Act_BestDay" xml:space="preserve">
+    <value>最も長く聴いた日</value>
+  </data>
+  <data name="Act_Shows" xml:space="preserve">
+    <value>登録中の番組</value>
+  </data>
+  <data name="Act_Started" xml:space="preserve">
+    <value>履歴のエピソード</value>
+  </data>
+  <data name="Act_Finished" xml:space="preserve">
+    <value>再生完了</value>
+  </data>
+  <data name="Act_Saved" xml:space="preserve">
+    <value>保存したエピソード</value>
+  </data>
+  <data name="Act_Downloads" xml:space="preserve">
+    <value>ダウンロード</value>
+  </data>
+  <data name="Act_Days" xml:space="preserve">
+    <value>{0}日</value>
+  </data>
+  <data name="Act_Minutes" xml:space="preserve">
+    <value>{0}分</value>
+  </data>
+  <data name="Act_Hours" xml:space="preserve">
+    <value>{0}時間{1}分</value>
+  </data>
+  <data name="Act_Empty" xml:space="preserve">
+    <value>エピソードを再生すると今日のマスに色が付きます。</value>
+  </data>
+  <data name="PanelNothingPlaying" xml:space="preserve">
+    <value>再生中のものはありません。</value>
+  </data>
+  <data name="PopupMediaPosition" xml:space="preserve">
+    <value>カバーと動画</value>
+  </data>
+  <data name="PopupTitlePosition" xml:space="preserve">
+    <value>エピソードのタイトル</value>
+  </data>
+  <data name="PopupPos_off" xml:space="preserve">
+    <value>非表示</value>
+  </data>
+  <data name="PopupPos_top" xml:space="preserve">
+    <value>上</value>
+  </data>
+  <data name="PopupPos_bottom" xml:space="preserve">
+    <value>下</value>
+  </data>
+  <data name="PopupPos_left" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="PopupPos_right" xml:space="preserve">
+    <value>右</value>
+  </data>
+  <data name="PopupViz" xml:space="preserve">
+    <value>フローティング窓の波形</value>
+  </data>
+  <data name="PopupVizHelp" xml:space="preserve">
+    <value>フローティング窓に波形を表示します</value>
+  </data>
+  <data name="PopupPos_side" xml:space="preserve">
+    <value>横</value>
+  </data>
+  <data name="PopupTitleSize" xml:space="preserve">
+    <value>タイトルの文字サイズ</value>
+  </data>
+  <data name="PopupTitleColor" xml:space="preserve">
+    <value>タイトルの色</value>
+  </data>
+  <data name="PopupTitleOpacity" xml:space="preserve">
+    <value>タイトルの不透明度</value>
+  </data>
+  <data name="PopupShowName" xml:space="preserve">
+    <value>番組名を表示</value>
+  </data>
+  <data name="PopupTitleScroll" xml:space="preserve">
+    <value>タイトルをスクロール</value>
+  </data>
+  <data name="PopupVizPos" xml:space="preserve">
+    <value>ビジュアルの位置</value>
+  </data>
+  <data name="PopupTitleFont" xml:space="preserve">
+    <value>タイトルのフォント</value>
+  </data>
+  <data name="PopupTitleBold" xml:space="preserve">
+    <value>タイトルを太字に</value>
+  </data>
+  <data name="PopupTitleItalic" xml:space="preserve">
+    <value>タイトルを斜体に</value>
+  </data>
+  <data name="PopupTitleAlign" xml:space="preserve">
+    <value>タイトルの配置</value>
+  </data>
+  <data name="PopupAlign_left" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="PopupAlign_center" xml:space="preserve">
+    <value>中央</value>
+  </data>
+  <data name="PopupAlign_right" xml:space="preserve">
+    <value>右</value>
+  </data>
+  <data name="CloseToTray" xml:space="preserve">
+    <value>閉じてもトレイに常駐</value>
+  </data>
+  <data name="CloseToTrayHelp" xml:space="preserve">
+    <value>ウィンドウを閉じても、タスクトレイで再生を続けます。</value>
+  </data>
+  <data name="TrayOpen" xml:space="preserve">
+    <value>Tobiraを開く</value>
+  </data>
+  <data name="TrayQuit" xml:space="preserve">
+    <value>終了</value>
+  </data>
+  <data name="PopupToggleCompact" xml:space="preserve">
+    <value>コンパクト表示の切り替え</value>
+  </data>
+  <data name="PopupVolumeHint" xml:space="preserve">
+    <value>音量：クリックでミュート、ホイールで調整、右クリックでスライダー</value>
+  </data>
+  <data name="PopupShowSize" xml:space="preserve">
+    <value>番組名の文字サイズ</value>
+  </data>
+  <data name="PopupShowFont" xml:space="preserve">
+    <value>番組名のフォント</value>
+  </data>
+  <data name="PopupShowBold" xml:space="preserve">
+    <value>番組名を太字に</value>
+  </data>
+  <data name="PopupShowItalic" xml:space="preserve">
+    <value>番組名を斜体に</value>
+  </data>
+  <data name="PopupShowColor" xml:space="preserve">
+    <value>番組名の色</value>
+  </data>
+  <data name="PopupShowOpacity" xml:space="preserve">
+    <value>番組名の不透明度</value>
+  </data>
+  <data name="PopupVizRotation" xml:space="preserve">
+    <value>ビジュアライザーの向き</value>
+  </data>
+  <data name="VizRot_up" xml:space="preserve">
+    <value>上向き</value>
+  </data>
+  <data name="VizRot_down" xml:space="preserve">
+    <value>下向き</value>
+  </data>
+  <data name="VizRot_left" xml:space="preserve">
+    <value>左向き</value>
+  </data>
+  <data name="VizRot_right" xml:space="preserve">
+    <value>右向き</value>
+  </data>
+  <data name="PopupControls_below" xml:space="preserve">
+    <value>カバーアートの下</value>
+  </data>
+  <data name="PopupFit" xml:space="preserve">
+    <value>タイトルとコントロールをカバーアートの幅に合わせる</value>
+  </data>
+  <data name="PopupFitHelp" xml:space="preserve">
+    <value>ウィンドウ全体ではなくカバーアートと同じ幅にします</value>
+  </data>
+  <data name="St_GroupSelection" xml:space="preserve">
+    <value>テキスト選択</value>
+  </data>
+  <data name="SelColor" xml:space="preserve">
+    <value>選択の色</value>
+  </data>
+  <data name="SelOpacity" xml:space="preserve">
+    <value>選択の不透明度</value>
+  </data>
+  <data name="PopupSubsOnly" xml:space="preserve">
+    <value>字幕のみ</value>
+  </data>
+  <data name="St_Transfer" xml:space="preserve">
+    <value>設定のエクスポートとインポート</value>
+  </data>
+  <data name="St_ExportSettings" xml:space="preserve">
+    <value>設定をエクスポート</value>
+  </data>
+  <data name="St_ExportSettingsNote" xml:space="preserve">
+    <value>外観・字幕・ウィンドウの設定をファイルに保存します。ダウンロード先フォルダーと Gemini キーは含まれません。</value>
+  </data>
+  <data name="St_ImportSettings" xml:space="preserve">
+    <value>設定をインポート</value>
+  </data>
+  <data name="St_ImportSettingsNote" xml:space="preserve">
+    <value>以前にエクスポートしたファイル（別の PC のものなど）から設定を適用します。</value>
+  </data>
+  <data name="St_ExportBtn" xml:space="preserve">
+    <value>エクスポート…</value>
+  </data>
+  <data name="St_ImportBtn" xml:space="preserve">
+    <value>インポート…</value>
+  </data>
+  <data name="St_SettingsFileType" xml:space="preserve">
+    <value>Tobira の設定</value>
+  </data>
+  <data name="St_ExportDone" xml:space="preserve">
+    <value>設定をエクスポートしました。</value>
+  </data>
+  <data name="St_FileFailed" xml:space="preserve">
+    <value>ファイルを読み書きできませんでした。</value>
+  </data>
+  <data name="St_ImportConfirm" xml:space="preserve">
+    <value>現在の設定はファイルの内容に置き換わります（ダウンロード先フォルダーはそのままです）。元に戻すことはできません。</value>
+  </data>
+  <data name="St_ImportDone" xml:space="preserve">
+    <value>{0} 件の設定を適用しました。言語など一部の設定はアプリの再起動後に反映されます。</value>
+  </data>
+  <data name="St_ImportInvalid" xml:space="preserve">
+    <value>このファイルは Tobira の設定ファイルではありません。</value>
+  </data>
+  <data name="VideoMinimize" xml:space="preserve">
+    <value>最小化</value>
+  </data>
+  <data name="VideoTimeHint" xml:space="preserve">
+    <value>合計時間と残り時間を切り替え</value>
+  </data>
+  <data name="St_VideoSubSize" xml:space="preserve">
+    <value>字幕のサイズ</value>
+  </data>
+  <data name="St_VideoSubSize_small" xml:space="preserve">
+    <value>小</value>
+  </data>
+  <data name="St_VideoSubSize_medium" xml:space="preserve">
+    <value>中</value>
+  </data>
+  <data name="St_VideoSubSize_large" xml:space="preserve">
+    <value>大</value>
+  </data>
+  <data name="St_VideoSubSize_custom" xml:space="preserve">
+    <value>カスタム</value>
+  </data>
+  <data name="St_VideoSubScale" xml:space="preserve">
+    <value>カスタムサイズ（%）</value>
+  </data>
+  <data name="St_VideoSubMore" xml:space="preserve">
+    <value>色・フォントなど…</value>
+  </data>
+  <data name="TranscriptionTooLarge" xml:space="preserve">
+    <value>この音声ファイルはサービスには大きすぎます。Gemini のモデルを選んでください。</value>
+  </data>
+  <data name="TranscriptionService" xml:space="preserve">
+    <value>文字起こしサービス</value>
+  </data>
+  <data name="TranslateService" xml:space="preserve">
+    <value>翻訳サービス</value>
+  </data>
+  <data name="TranslationNoKey" xml:space="preserve">
+    <value>設定で翻訳サービスの API キーを追加してください。</value>
+  </data>
+  <data name="TranslationBadKey" xml:space="preserve">
+    <value>翻訳サービスが API キーを拒否しました。</value>
+  </data>
+  <data name="TranslationRateLimited" xml:space="preserve">
+    <value>翻訳サービスの上限に達しました。後でもう一度試すか、設定で別のサービスを選んでください。</value>
+  </data>
+  <data name="ModelFast" xml:space="preserve">
+    <value>高速</value>
+  </data>
+  <data name="ModelAccurate" xml:space="preserve">
+    <value>高精度</value>
+  </data>
+  <data name="KeyName_gemini" xml:space="preserve">
+    <value>Google AI Studio の API キー</value>
+  </data>
+  <data name="KeyName_groq" xml:space="preserve">
+    <value>Groq の API キー</value>
+  </data>
+  <data name="KeyName_deepl" xml:space="preserve">
+    <value>DeepL の API キー</value>
+  </data>
+  <data name="KeyHelp_gemini" xml:space="preserve">
+    <value>Gemini は Google AI Studio のキーで動作します。文字起こしや翻訳の内容は Google に送信されます。</value>
+  </data>
+  <data name="KeyHelp_groq" xml:space="preserve">
+    <value>Groq には無料プランがあり、分単位と時間単位の上限があります。音声やテキストは Groq に送信されます。広告の除去は Gemini のキーも保存されている場合のみ行います。</value>
+  </data>
+  <data name="KeyHelp_deepl" xml:space="preserve">
+    <value>API の無料枠には上限があります。テキストは DeepL に送信されます。</value>
+  </data>
+  <data name="KeyGet" xml:space="preserve">
+    <value>キーを取得</value>
+  </data>
+  <data name="KeyChecking" xml:space="preserve">
+    <value>キーを確認しています…</value>
+  </data>
+  <data name="KeyUnchecked" xml:space="preserve">
+    <value>キーを保存しましたが、確認できませんでした（接続なし）。</value>
+  </data>
+</root>

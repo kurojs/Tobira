@@ -1,0 +1,1401 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="NavSearch" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Search podcasts</value>
+  </data>
+  <data name="SearchResults" xml:space="preserve">
+    <value>Results</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>Play</value>
+  </data>
+  <data name="ViewShow" xml:space="preserve">
+    <value>View show</value>
+  </data>
+  <data name="Library" xml:space="preserve">
+    <value>Library</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="Subscriptions" xml:space="preserve">
+    <value>Subscriptions</value>
+  </data>
+  <data name="NoSubscriptions" xml:space="preserve">
+    <value>You don't follow any shows yet. Search for one and select Subscribe.</value>
+  </data>
+  <data name="Favorites" xml:space="preserve">
+    <value>Favorites</value>
+  </data>
+  <data name="NoFavorites" xml:space="preserve">
+    <value>Episodes you star appear here.</value>
+  </data>
+  <data name="History" xml:space="preserve">
+    <value>History</value>
+  </data>
+  <data name="NoHistory" xml:space="preserve">
+    <value>Episodes you play appear here.</value>
+  </data>
+  <data name="Saved" xml:space="preserve">
+    <value>Saved</value>
+  </data>
+  <data name="Shows" xml:space="preserve">
+    <value>Shows</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="PreviousEpisode" xml:space="preserve">
+    <value>Previous episode</value>
+  </data>
+  <data name="Back15" xml:space="preserve">
+    <value>Back {0} s</value>
+  </data>
+  <data name="PlayPause" xml:space="preserve">
+    <value>Play / pause</value>
+  </data>
+  <data name="Forward15" xml:space="preserve">
+    <value>Forward {0} s</value>
+  </data>
+  <data name="NextEpisode" xml:space="preserve">
+    <value>Next episode</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>Playback speed</value>
+  </data>
+  <data name="SleepTimer" xml:space="preserve">
+    <value>Sleep timer</value>
+  </data>
+  <data name="Minutes5" xml:space="preserve">
+    <value>5 min</value>
+  </data>
+  <data name="Minutes10" xml:space="preserve">
+    <value>10 min</value>
+  </data>
+  <data name="Minutes15" xml:space="preserve">
+    <value>15 min</value>
+  </data>
+  <data name="Minutes20" xml:space="preserve">
+    <value>20 min</value>
+  </data>
+  <data name="Minutes30" xml:space="preserve">
+    <value>30 min</value>
+  </data>
+  <data name="Minutes45" xml:space="preserve">
+    <value>45 min</value>
+  </data>
+  <data name="Minutes60" xml:space="preserve">
+    <value>60 min</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="Chapters" xml:space="preserve">
+    <value>Chapters</value>
+  </data>
+  <data name="Transcript" xml:space="preserve">
+    <value>Transcript</value>
+  </data>
+  <data name="Follow" xml:space="preserve">
+    <value>Follow</value>
+  </data>
+  <data name="Import" xml:space="preserve">
+    <value>Import</value>
+  </data>
+  <data name="Shadowing" xml:space="preserve">
+    <value>Shadowing</value>
+  </data>
+  <data name="Again" xml:space="preserve">
+    <value>Again</value>
+  </data>
+  <data name="Furigana" xml:space="preserve">
+    <value>Furigana</value>
+  </data>
+  <data name="NoSubtitlesHere" xml:space="preserve">
+    <value>This episode has no subtitles.</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="MarkPlayed" xml:space="preserve">
+    <value>Mark as played</value>
+  </data>
+  <data name="NoFeedTranscript" xml:space="preserve">
+    <value>This show doesn't publish transcripts.</value>
+  </data>
+  <data name="BadFeedTranscript" xml:space="preserve">
+    <value>The show's transcript is empty or unreadable.</value>
+  </data>
+  <data name="TranscriptDownloadFailed" xml:space="preserve">
+    <value>Couldn't download the transcript.</value>
+  </data>
+  <data name="TranscriptBroken" xml:space="preserve">
+    <value>The transcript is damaged.</value>
+  </data>
+  <data name="TranscriptTimeout" xml:space="preserve">
+    <value>The transcript download timed out.</value>
+  </data>
+  <data name="UnsupportedSubtitle" xml:space="preserve">
+    <value>Unsupported format. Use SRT, VTT or LRC.</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>Couldn't play the audio. Check your connection or download the episode.</value>
+  </data>
+  <data name="SuggestNews" xml:space="preserve">
+    <value>news</value>
+  </data>
+  <data name="SuggestHistory" xml:space="preserve">
+    <value>history</value>
+  </data>
+  <data name="SuggestLanguage" xml:space="preserve">
+    <value>language learning</value>
+  </data>
+  <data name="SuggestRadio" xml:space="preserve">
+    <value>science</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>Search failed. Check your connection and try again.</value>
+  </data>
+  <data name="NoDate" xml:space="preserve">
+    <value>No date</value>
+  </data>
+  <data name="LibraryLoadFailed" xml:space="preserve">
+    <value>Couldn't load your library.</value>
+  </data>
+  <data name="Sleep" xml:space="preserve">
+    <value>Sleep</value>
+  </data>
+  <data name="EpisodeNotInLibrary" xml:space="preserve">
+    <value>This episode isn't in your library. Refresh the show and try again.</value>
+  </data>
+  <data name="FeedTranscript" xml:space="preserve">
+    <value>Show transcript</value>
+  </data>
+  <data name="NoSubtitles" xml:space="preserve">
+    <value>No subtitles</value>
+  </data>
+  <data name="DownloadFailed" xml:space="preserve">
+    <value>Couldn't download the episode. Check your connection.</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>Subscribe</value>
+  </data>
+  <data name="Subscribed" xml:space="preserve">
+    <value>Subscribed</value>
+  </data>
+  <data name="NoPublicFeed" xml:space="preserve">
+    <value>Apple doesn't publish a feed for this show.</value>
+  </data>
+  <data name="FeedFailed" xml:space="preserve">
+    <value>Couldn't read the feed. Showing saved episodes.</value>
+  </data>
+  <data name="CatalogFailed" xml:space="preserve">
+    <value>Couldn't reach the catalog. Showing saved episodes.</value>
+  </data>
+  <data name="ExportFailed" xml:space="preserve">
+    <value>Couldn't export the file.</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>Move up</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>Move down</value>
+  </data>
+  <data name="RemoveFromQueue" xml:space="preserve">
+    <value>Remove from queue</value>
+  </data>
+  <data name="OpenPlayer" xml:space="preserve">
+    <value>Open player</value>
+  </data>
+  <data name="DownloadOffline" xml:space="preserve">
+    <value>Download for offline listening</value>
+  </data>
+  <data name="UpNext" xml:space="preserve">
+    <value>Up next</value>
+  </data>
+  <data name="SpeedUnsupported" xml:space="preserve">
+    <value>This audio doesn't support {0:0.##}x speed.</value>
+  </data>
+  <data name="NoResults" xml:space="preserve">
+    <value>No results for “{0}”.</value>
+  </data>
+  <data name="DateFormat" xml:space="preserve">
+    <value>MMM d, yyyy</value>
+  </data>
+  <data name="CultureName" xml:space="preserve">
+    <value>en-US</value>
+  </data>
+  <data name="LanguageAndRegion" xml:space="preserve">
+    <value>Language and region</value>
+  </data>
+  <data name="AppLanguage" xml:space="preserve">
+    <value>App language</value>
+  </data>
+  <data name="SystemLanguage" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="RestartNeeded" xml:space="preserve">
+    <value>The language applies after restarting the app.</value>
+  </data>
+  <data name="RestartAppearance" xml:space="preserve">
+    <value>Some changes apply after restarting the app.</value>
+  </data>
+  <data name="RestartNow" xml:space="preserve">
+    <value>Restart</value>
+  </data>
+  <data name="RegionHeader" xml:space="preserve">
+    <value>Apple Podcasts region</value>
+  </data>
+  <data name="RegionHelp" xml:space="preserve">
+    <value>Used for search and rankings</value>
+  </data>
+  <data name="SettingsSaveFailed" xml:space="preserve">
+    <value>Couldn't save the setting.</value>
+  </data>
+  <data name="Region_global" xml:space="preserve">
+    <value>Global</value>
+  </data>
+  <data name="Region_jp" xml:space="preserve">
+    <value>Japan</value>
+  </data>
+  <data name="Region_us" xml:space="preserve">
+    <value>United States</value>
+  </data>
+  <data name="Region_mx" xml:space="preserve">
+    <value>Mexico</value>
+  </data>
+  <data name="Region_es" xml:space="preserve">
+    <value>Spain</value>
+  </data>
+  <data name="Region_ar" xml:space="preserve">
+    <value>Argentina</value>
+  </data>
+  <data name="Region_co" xml:space="preserve">
+    <value>Colombia</value>
+  </data>
+  <data name="Region_cl" xml:space="preserve">
+    <value>Chile</value>
+  </data>
+  <data name="Region_pe" xml:space="preserve">
+    <value>Peru</value>
+  </data>
+  <data name="Region_br" xml:space="preserve">
+    <value>Brazil</value>
+  </data>
+  <data name="Region_gb" xml:space="preserve">
+    <value>United Kingdom</value>
+  </data>
+  <data name="Region_fr" xml:space="preserve">
+    <value>France</value>
+  </data>
+  <data name="Region_de" xml:space="preserve">
+    <value>Germany</value>
+  </data>
+  <data name="Region_it" xml:space="preserve">
+    <value>Italy</value>
+  </data>
+  <data name="Region_kr" xml:space="preserve">
+    <value>South Korea</value>
+  </data>
+  <data name="Region_tw" xml:space="preserve">
+    <value>Taiwan</value>
+  </data>
+  <data name="Queue" xml:space="preserve">
+    <value>Queue</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="MoreActions" xml:space="preserve">
+    <value>More actions</value>
+  </data>
+  <data name="NavHome" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="NavNew" xml:space="preserve">
+    <value>New</value>
+  </data>
+  <data name="NavRankings" xml:space="preserve">
+    <value>Charts</value>
+  </data>
+  <data name="Updates" xml:space="preserve">
+    <value>Updates</value>
+  </data>
+  <data name="Downloads" xml:space="preserve">
+    <value>Downloads</value>
+  </data>
+  <data name="LatestEpisodes" xml:space="preserve">
+    <value>Latest episodes</value>
+  </data>
+  <data name="ContinueListening" xml:space="preserve">
+    <value>Continue listening</value>
+  </data>
+  <data name="NewFromShows" xml:space="preserve">
+    <value>New from your shows</value>
+  </data>
+  <data name="PopularInRegion" xml:space="preserve">
+    <value>Popular now</value>
+  </data>
+  <data name="RecentlyPlayed" xml:space="preserve">
+    <value>Recently played</value>
+  </data>
+  <data name="SeeAll" xml:space="preserve">
+    <value>See all</value>
+  </data>
+  <data name="Categories" xml:space="preserve">
+    <value>Categories</value>
+  </data>
+  <data name="TrendingEpisodes" xml:space="preserve">
+    <value>Trending episodes</value>
+  </data>
+  <data name="TopShows" xml:space="preserve">
+    <value>Top shows</value>
+  </data>
+  <data name="AllCategories" xml:space="preserve">
+    <value>All categories</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve">
+    <value>Couldn't load this content. Check your connection.</value>
+  </data>
+  <data name="NoUpdates" xml:space="preserve">
+    <value>No new episodes from your shows in the last 30 days.</value>
+  </data>
+  <data name="NoLatest" xml:space="preserve">
+    <value>Follow a show to see its latest episode here.</value>
+  </data>
+  <data name="NoDownloads" xml:space="preserve">
+    <value>Downloaded episodes appear here.</value>
+  </data>
+  <data name="NoMatches" xml:space="preserve">
+    <value>Nothing matches the filter.</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="SortDefault" xml:space="preserve">
+    <value>Default order</value>
+  </data>
+  <data name="SortOldest" xml:space="preserve">
+    <value>Oldest first</value>
+  </data>
+  <data name="SortTitle" xml:space="preserve">
+    <value>By title</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Pause</value>
+  </data>
+  <data name="Resume" xml:space="preserve">
+    <value>Resume</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="Downloading" xml:space="preserve">
+    <value>Downloading</value>
+  </data>
+  <data name="DownloadQueued" xml:space="preserve">
+    <value>Waiting</value>
+  </data>
+  <data name="DownloadPaused" xml:space="preserve">
+    <value>Paused</value>
+  </data>
+  <data name="DownloadStopped" xml:space="preserve">
+    <value>Download failed</value>
+  </data>
+  <data name="FeedsFailed" xml:space="preserve">
+    <value>Couldn't refresh {0} feeds.</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>Appearance</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>Theme</value>
+  </data>
+  <data name="Theme_system" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="Theme_light" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="Theme_dark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="Backdrop" xml:space="preserve">
+    <value>Window material</value>
+  </data>
+  <data name="Backdrop_mica" xml:space="preserve">
+    <value>Mica</value>
+  </data>
+  <data name="Backdrop_acrylic" xml:space="preserve">
+    <value>Acrylic</value>
+  </data>
+  <data name="Backdrop_solid" xml:space="preserve">
+    <value>Solid</value>
+  </data>
+  <data name="Seconds" xml:space="preserve">
+    <value>{0} seconds</value>
+  </data>
+  <data name="AutoDownload" xml:space="preserve">
+    <value>Download new episodes automatically</value>
+  </data>
+  <data name="DeleteAfterPlayed" xml:space="preserve">
+    <value>Delete downloads after playing</value>
+  </data>
+  <data name="ChooseFolder" xml:space="preserve">
+    <value>Choose folder</value>
+  </data>
+  <data name="DefaultFolder" xml:space="preserve">
+    <value>Use default folder</value>
+  </data>
+  <data name="DiskUsage" xml:space="preserve">
+    <value>Disk usage: {0} MB</value>
+  </data>
+  <data name="DeleteAllDownloads" xml:space="preserve">
+    <value>Delete all downloads</value>
+  </data>
+  <data name="DeleteAllConfirm" xml:space="preserve">
+    <value>The audio files will be deleted. Your library is kept.</value>
+  </data>
+  <data name="ImportOpml" xml:space="preserve">
+    <value>Import OPML</value>
+  </data>
+  <data name="ExportOpml" xml:space="preserve">
+    <value>Export OPML</value>
+  </data>
+  <data name="OpmlExported" xml:space="preserve">
+    <value>Subscriptions exported.</value>
+  </data>
+  <data name="OpmlFailed" xml:space="preserve">
+    <value>Couldn't read the OPML file.</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="ListeningStats" xml:space="preserve">
+    <value>Listening</value>
+  </data>
+  <data name="ListeningSummary" xml:space="preserve">
+    <value>Today: {0} · Last 7 days: {1} · Streak: {2} days</value>
+  </data>
+  <data name="DictionarySection" xml:space="preserve">
+    <value>Dictionary</value>
+  </data>
+  <data name="OpmlSummary" xml:space="preserve">
+    <value>Added {0} shows. Already followed: {1}. Entries that couldn't be read: {2}.</value>
+  </data>
+  <data name="GenerateSubtitles" xml:space="preserve">
+    <value>Generate subtitles</value>
+  </data>
+  <data name="GeneratedSubtitles" xml:space="preserve">
+    <value>Generated on this computer</value>
+  </data>
+  <data name="Generating" xml:space="preserve">
+    <value>Generating subtitles…</value>
+  </data>
+  <data name="GenerateFailed" xml:space="preserve">
+    <value>Couldn't generate subtitles: {0}</value>
+  </data>
+  <data name="GenerateNeedsDownload" xml:space="preserve">
+    <value>Download this episode first (Library or the show page), then generate its subtitles.</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="SubtitlesReady" xml:space="preserve">
+    <value>Subtitles are ready.</value>
+  </data>
+  <data name="ImportSubtitleFile" xml:space="preserve">
+    <value>Import subtitle file</value>
+  </data>
+  <data name="SubtitlesMenu" xml:space="preserve">
+    <value>Subtitles</value>
+  </data>
+  <data name="ManageDataSection" xml:space="preserve">
+    <value>Your data</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Clear listening history</value>
+  </data>
+  <data name="ClearHistoryConfirm" xml:space="preserve">
+    <value>The History list will be emptied. Your saved episodes, subscriptions and downloads are not touched.</value>
+  </data>
+  <data name="ClearHistoryDone" xml:space="preserve">
+    <value>History cleared ({0} episodes).</value>
+  </data>
+  <data name="ClearFavorites" xml:space="preserve">
+    <value>Remove all saved episodes</value>
+  </data>
+  <data name="ClearFavoritesConfirm" xml:space="preserve">
+    <value>Every episode will be removed from Saved. The episodes themselves stay in your library.</value>
+  </data>
+  <data name="ClearFavoritesDone" xml:space="preserve">
+    <value>Saved list cleared ({0} episodes).</value>
+  </data>
+  <data name="RemoveFromHistory" xml:space="preserve">
+    <value>Remove from history</value>
+  </data>
+  <data name="ShowRename" xml:space="preserve">
+    <value>Rename</value>
+  </data>
+  <data name="ShowRenameHint" xml:space="preserve">
+    <value>Name in your library</value>
+  </data>
+  <data name="RenameSave" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="ShowUnfollow" xml:space="preserve">
+    <value>Unfollow</value>
+  </data>
+  <data name="ShowUnfollowConfirm" xml:space="preserve">
+    <value>Unfollow "{0}"? Its episodes, saved items, progress and downloads will be deleted from this device.</value>
+  </data>
+  <data name="RemoveDownload" xml:space="preserve">
+    <value>Remove download</value>
+  </data>
+  <data name="RemoveDownloadConfirm" xml:space="preserve">
+    <value>Remove the downloaded audio of "{0}" from this device? You can download it again later.</value>
+  </data>
+  <data name="ShowClearData" xml:space="preserve">
+    <value>Clear data</value>
+  </data>
+  <data name="ShowClearDataConfirm" xml:space="preserve">
+    <value>Clear the progress, played marks, saved items, history and downloads of "{0}"? You will keep following it.</value>
+  </data>
+  <data name="Backdrop_transparent" xml:space="preserve">
+    <value>Transparent</value>
+  </data>
+  <data name="BackdropOpacity" xml:space="preserve">
+    <value>Window opacity</value>
+  </data>
+  <data name="UiScale" xml:space="preserve">
+    <value>Interface scale</value>
+  </data>
+  <data name="Today" xml:space="preserve">
+    <value>Today</value>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>Yesterday</value>
+  </data>
+  <data name="NoToday" xml:space="preserve">
+    <value>Nothing new from your shows in the last week. Follow a few shows and new episodes will appear here, day by day.</value>
+  </data>
+  <data name="NothingToday" xml:space="preserve">
+    <value>No new episodes today yet.</value>
+  </data>
+  <data name="ViewCover" xml:space="preserve"><value>Cover</value></data>
+  <data name="VisualizerColor" xml:space="preserve"><value>Visualizer color</value></data>
+  <data name="BtnVolume" xml:space="preserve"><value>Volume</value></data>
+  <data name="Opt_off" xml:space="preserve"><value>Off</value></data>
+  <data name="Opt_on" xml:space="preserve"><value>On</value></data>
+  <data name="Opt_accent" xml:space="preserve"><value>Accent color</value></data>
+  <data name="Opt_custom" xml:space="preserve"><value>Custom</value></data>
+  <data name="BackgroundColor" xml:space="preserve"><value>Background color</value></data>
+  <data name="VisualizerTitle" xml:space="preserve"><value>Visualizer</value></data>
+  <data name="BtnFavorite" xml:space="preserve"><value>Favorite</value></data>
+  <data name="ColorOpacity" xml:space="preserve"><value>Color opacity</value></data>
+  <data name="Opt_icons" xml:space="preserve"><value>Icons only</value></data>
+  <data name="BtnRepeat" xml:space="preserve"><value>Repeat</value></data>
+  <data name="SidebarTitle" xml:space="preserve"><value>Sidebar</value></data>
+  <data name="Opt_text" xml:space="preserve"><value>Icons and text</value></data>
+  <data name="BtnShuffle" xml:space="preserve"><value>Shuffle</value></data>
+  <data name="QueueHistory" xml:space="preserve">
+    <value>History</value>
+  </data>
+  <data name="QueueNow" xml:space="preserve">
+    <value>Now playing</value>
+  </data>
+  <data name="QueueNext" xml:space="preserve">
+    <value>Up next</value>
+  </data>
+  <data name="BackdropTint" xml:space="preserve">
+    <value>Tint color</value>
+  </data>
+  <data name="CloudKeySave" xml:space="preserve">
+    <value>Save key</value>
+  </data>
+  <data name="CloudKeyRemove" xml:space="preserve">
+    <value>Remove key</value>
+  </data>
+  <data name="CloudKeySaved" xml:space="preserve">
+    <value>A key is saved.</value>
+  </data>
+  <data name="CloudKeyMissing" xml:space="preserve">
+    <value>No key saved.</value>
+  </data>
+  <data name="AccentTitle" xml:space="preserve">
+    <value>Accent color</value>
+  </data>
+  <data name="AppFontLabel" xml:space="preserve">
+    <value>App font (applies after restart)</value>
+  </data>
+  <data name="TranscriptFontLabel" xml:space="preserve">
+    <value>Transcript font</value>
+  </data>
+  <data name="TranscriptSizeLabel" xml:space="preserve">
+    <value>Transcript text size</value>
+  </data>
+  <data name="DefaultChoice" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <data name="TranscriptionSection" xml:space="preserve">
+    <value>Transcripts</value>
+  </data>
+  <data name="TranscriptionToggle" xml:space="preserve">
+    <value>Turn on transcripts</value>
+  </data>
+  <data name="TranscriptionOffHelp" xml:space="preserve">
+    <value>Transcripts are hidden in the now playing view, the side panel and episode lists.</value>
+  </data>
+  <data name="TranscriptionModelHeader" xml:space="preserve">
+    <value>Transcription model (free tier)</value>
+  </data>
+  <data name="ModelRecommended" xml:space="preserve">
+    <value>recommended</value>
+  </data>
+  <data name="ModelPrevious" xml:space="preserve">
+    <value>previous version</value>
+  </data>
+  <data name="ModelGeneral" xml:space="preserve">
+    <value>general model, approximate timing</value>
+  </data>
+  <data name="AutoTranscribeToggle" xml:space="preserve">
+    <value>Transcribe automatically</value>
+  </data>
+  <data name="AutoTranscribeHelp" xml:space="preserve">
+    <value>Make subtitles by itself when an episode has none</value>
+  </data>
+  <data name="TranscriptionNoKey" xml:space="preserve">
+    <value>Add the API key of the transcription service in Settings &gt; Transcripts.</value>
+  </data>
+  <data name="TranscriptionBadKey" xml:space="preserve">
+    <value>The service rejected the API key.</value>
+  </data>
+  <data name="TranscriptionQuota" xml:space="preserve">
+    <value>The free quota for this model is used up. Try later or pick another model.</value>
+  </data>
+  <data name="TranscriptionModelGone" xml:space="preserve">
+    <value>This model is not available for your key. Pick another one in Settings.</value>
+  </data>
+  <data name="TranscriptionEmpty" xml:space="preserve">
+    <value>The model returned no text. Try another model.</value>
+  </data>
+  <data name="NpBackground" xml:space="preserve">
+    <value>Background</value>
+  </data>
+  <data name="Opt_cover" xml:space="preserve">
+    <value>Artwork color</value>
+  </data>
+  <data name="EpisodesN" xml:space="preserve">
+    <value>{0} episodes</value>
+  </data>
+  <data name="HoursMinutes" xml:space="preserve">
+    <value>{0} h {1} min</value>
+  </data>
+  <data name="MinutesShort" xml:space="preserve">
+    <value>{0} min</value>
+  </data>
+  <data name="QueueNowPlaying" xml:space="preserve">
+    <value>Now playing</value>
+  </data>
+  <data name="QueuePrevious" xml:space="preserve">
+    <value>Played</value>
+  </data>
+  <data name="QueueClear" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="QueueEmpty" xml:space="preserve">
+    <value>Nothing in the queue yet.</value>
+  </data>
+  <data name="ShowsN" xml:space="preserve">
+    <value>{0} shows</value>
+  </data>
+  <data name="SettingsGeneral" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="SettingsStorage" xml:space="preserve">
+    <value>Downloads and data</value>
+  </data>
+  <data name="SettingsStudy" xml:space="preserve">
+    <value>Study</value>
+  </data>
+  <data name="AboutTagline" xml:space="preserve">
+    <value>Podcasts in every language</value>
+  </data>
+  <data name="UpdateAvailable" xml:space="preserve">
+    <value>Tobira {0} is available</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>Update</value>
+  </data>
+  <data name="UpdateLater" xml:space="preserve">
+    <value>Not now</value>
+  </data>
+  <data name="UpdateNotes" xml:space="preserve">
+    <value>What's new</value>
+  </data>
+  <data name="UpdateDownloading" xml:space="preserve">
+    <value>Downloading… {0}%</value>
+  </data>
+  <data name="UpdateInstalling" xml:space="preserve">
+    <value>Installing. Tobira will reopen by itself.</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>The update could not be installed. Try again later.</value>
+  </data>
+  <data name="UpdateCorrupt" xml:space="preserve">
+    <value>The download did not pass the integrity check and was discarded.</value>
+  </data>
+  <data name="AutoCheckUpdates" xml:space="preserve">
+    <value>Check for updates automatically</value>
+  </data>
+  <data name="AutoCheckUpdatesHelp" xml:space="preserve">
+    <value>Asks GitHub once when the app starts, at most twice a day. Nothing else is sent.</value>
+  </data>
+  <data name="CheckUpdates" xml:space="preserve">
+    <value>Check for updates</value>
+  </data>
+  <data name="UpdatesNone" xml:space="preserve">
+    <value>Tobira is up to date.</value>
+  </data>
+  <data name="UpdatesUnknown" xml:space="preserve">
+    <value>This installation has no update source, so updates can't be checked here.</value>
+  </data>
+  <data name="ShortDateFormat" xml:space="preserve">
+    <value>MMM d</value>
+  </data>
+  <data name="NavBack" xml:space="preserve"><value>Back</value></data>
+  <data name="NavForward" xml:space="preserve"><value>Forward</value></data>
+  <data name="Reload" xml:space="preserve"><value>Reload</value></data>
+  <data name="ColTitle" xml:space="preserve"><value>Title</value></data>
+  <data name="ColShow" xml:space="preserve"><value>Show</value></data>
+  <data name="ColDate" xml:space="preserve"><value>Date</value></data>
+  <data name="PanelToggle" xml:space="preserve"><value>Show or hide panel</value></data>
+  <data name="DownloadingPercent" xml:space="preserve"><value>Downloading audio... {0}%</value></data>
+  <data name="Transcribing" xml:space="preserve"><value>Transcribing... this can take a few minutes</value></data>
+  <data name="TranscribingPercent" xml:space="preserve"><value>Transcribing... {0}%</value></data>
+  <data name="TranslateToggle" xml:space="preserve">
+    <value>Translate transcripts</value>
+  </data>
+  <data name="TranslateHelp" xml:space="preserve">
+    <value>The text is sent to the chosen service</value>
+  </data>
+  <data name="TranslateLanguage" xml:space="preserve">
+    <value>Translate to</value>
+  </data>
+  <data name="TranslateLanguageAuto" xml:space="preserve">
+    <value>App language</value>
+  </data>
+  <data name="TranslationDefaultCode" xml:space="preserve">
+    <value>en</value>
+  </data>
+  <data name="TranslationFailed" xml:space="preserve">
+    <value>Could not translate. Check your connection, or try again later.</value>
+  </data>
+  <data name="PopupOpen" xml:space="preserve">
+    <value>Floating transcript</value>
+  </data>
+  <data name="PopupCopyLine" xml:space="preserve">
+    <value>Copy current line</value>
+  </data>
+  <data name="PopupTranslate" xml:space="preserve">
+    <value>Translation</value>
+  </data>
+  <data name="YomitanInstall" xml:space="preserve">
+    <value>Install Yomitan</value>
+  </data>
+  <data name="YomitanInstalling" xml:space="preserve">
+    <value>Downloading Yomitan...</value>
+  </data>
+  <data name="YomitanFailed" xml:space="preserve">
+    <value>Could not install Yomitan. Check your connection and try again.</value>
+  </data>
+  <data name="YomitanInstalled" xml:space="preserve">
+    <value>Version {0}</value>
+  </data>
+  <data name="YomitanOpenSettings" xml:space="preserve">
+    <value>Yomitan</value>
+  </data>
+  <data name="RubyColor" xml:space="preserve">
+    <value>Furigana color</value>
+  </data>
+  <data name="RubyOpacity" xml:space="preserve">
+    <value>Furigana opacity</value>
+  </data>
+  <data name="RubySizeLabel" xml:space="preserve"><value>Furigana size</value></data>
+  <data name="SubtitleBold" xml:space="preserve"><value>Bold subtitles</value></data>
+  <data name="PopupThemeTitle" xml:space="preserve"><value>Popup theme</value></data>
+  <data name="PopupTheme_cover" xml:space="preserve"><value>Cover color</value></data>
+  <data name="PopupTheme_app" xml:space="preserve"><value>Same as the app</value></data>
+  <data name="PopupTheme_glow" xml:space="preserve"><value>Moving light</value></data>
+  <data name="PopupTheme_minimal" xml:space="preserve"><value>Minimal</value></data>
+  <data name="SubColor" xml:space="preserve"><value>Text color</value></data>
+  <data name="SubFurigana" xml:space="preserve"><value>Furigana</value></data>
+  <data name="SubTransFont" xml:space="preserve"><value>Translation font</value></data>
+  <data name="SubTransSize" xml:space="preserve"><value>Translation size</value></data>
+  <data name="SubTransBold" xml:space="preserve"><value>Bold translation</value></data>
+  <data name="SubTransColor" xml:space="preserve"><value>Translation color</value></data>
+  <data name="SubTransFirst" xml:space="preserve"><value>Translation first</value></data>
+  <data name="SubHighlight" xml:space="preserve"><value>Current line highlight</value></data>
+  <data name="SubMarkColor" xml:space="preserve"><value>Highlight color</value></data>
+  <data name="SubSpacing" xml:space="preserve"><value>Line spacing</value></data>
+  <data name="SubPosition" xml:space="preserve"><value>Current line position</value></data>
+  <data name="SubStyle" xml:space="preserve"><value>Subtitles</value></data>
+  <data name="SubBackColor" xml:space="preserve"><value>Background color (custom)</value></data>
+  <data name="SubBackOpacity" xml:space="preserve"><value>Background opacity</value></data>
+  <data name="Sub_none" xml:space="preserve"><value>None</value></data>
+  <data name="Sub_marker" xml:space="preserve"><value>Marker</value></data>
+  <data name="Sub_underline" xml:space="preserve"><value>Underline</value></data>
+  <data name="Sub_color" xml:space="preserve"><value>Text color</value></data>
+  <data name="Sub_10" xml:space="preserve"><value>Top</value></data>
+  <data name="Sub_35" xml:space="preserve"><value>Upper third</value></data>
+  <data name="Sub_50" xml:space="preserve"><value>Middle</value></data>
+  <data name="PopupTheme_mica" xml:space="preserve"><value>Mica</value></data>
+  <data name="PopupTheme_acrylic" xml:space="preserve"><value>Acrylic</value></data>
+  <data name="PopupTheme_solid" xml:space="preserve"><value>Solid</value></data>
+  <data name="PopupTheme_transparent" xml:space="preserve"><value>Transparent</value></data>
+  <data name="PopupTheme_custom" xml:space="preserve"><value>Custom</value></data>
+  <data name="SubReset" xml:space="preserve"><value>Reset to defaults</value></data>
+  <data name="SubBox" xml:space="preserve"><value>Current line background</value></data>
+  <data name="SubBoxColor" xml:space="preserve"><value>Line background color</value></data>
+  <data name="SubBoxOpacity" xml:space="preserve"><value>Line background opacity</value></data>
+  <data name="St_Interface" xml:space="preserve">
+    <value>Interface</value>
+  </data>
+  <data name="St_SidePanel" xml:space="preserve">
+    <value>Right panel</value>
+  </data>
+  <data name="St_Navigation" xml:space="preserve">
+    <value>Navigation</value>
+  </data>
+  <data name="St_Colors" xml:space="preserve">
+    <value>Theme and colors</value>
+  </data>
+  <data name="St_Window" xml:space="preserve">
+    <value>Window</value>
+  </data>
+  <data name="St_NowPlayingScreen" xml:space="preserve">
+    <value>Now playing screen</value>
+  </data>
+  <data name="St_PlayerButtons" xml:space="preserve">
+    <value>Player buttons</value>
+  </data>
+  <data name="St_ViewPanel" xml:space="preserve">
+    <value>Side panel</value>
+  </data>
+  <data name="St_ViewNowPlaying" xml:space="preserve">
+    <value>Now playing</value>
+  </data>
+  <data name="St_ViewPopup" xml:space="preserve">
+    <value>Floating window</value>
+  </data>
+  <data name="St_GroupText" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="St_GroupReading" xml:space="preserve">
+    <value>Reading</value>
+  </data>
+  <data name="St_GroupTranslated" xml:space="preserve">
+    <value>Translated line</value>
+  </data>
+  <data name="St_GroupActive" xml:space="preserve">
+    <value>Current line</value>
+  </data>
+  <data name="St_ReadingHelp" xml:space="preserve">
+    <value>Furigana appears over Japanese text only</value>
+  </data>
+  <data name="St_OnlyHelp" xml:space="preserve">
+    <value>Buttons appear only while the pointer is over the window</value>
+  </data>
+  <data name="St_TranscriptsHelp" xml:space="preserve">
+    <value>Show transcripts in the app</value>
+  </data>
+  <data name="St_StudyOn" xml:space="preserve">
+    <value>Study tools</value>
+  </data>
+  <data name="St_StudyOnHelp" xml:space="preserve">
+    <value>Dictionary and listening streak</value>
+  </data>
+  <data name="St_DownloadFolder" xml:space="preserve">
+    <value>Download folder</value>
+  </data>
+  <data name="St_Clear" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="VizStyle" xml:space="preserve">
+    <value>Style</value>
+  </data>
+  <data name="VizSoft" xml:space="preserve">
+    <value>Soft edges</value>
+  </data>
+  <data name="VizStyle_bars" xml:space="preserve">
+    <value>Bars</value>
+  </data>
+  <data name="VizStyle_thin" xml:space="preserve">
+    <value>Thin lines</value>
+  </data>
+  <data name="VizStyle_mirror" xml:space="preserve">
+    <value>Mirror</value>
+  </data>
+  <data name="VizStyle_wave" xml:space="preserve">
+    <value>Wave</value>
+  </data>
+  <data name="VizOpacity" xml:space="preserve">
+    <value>Visualizer opacity</value>
+  </data>
+  <data name="PanelListening" xml:space="preserve">
+    <value>Listening</value>
+  </data>
+  <data name="VideoShow" xml:space="preserve">
+    <value>Switch to video</value>
+  </data>
+  <data name="VideoFullScreen" xml:space="preserve">
+    <value>Full screen</value>
+  </data>
+  <data name="St_ViewVideo" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="St_VideoBackground" xml:space="preserve">
+    <value>Background and position</value>
+  </data>
+  <data name="St_VideoPlayer" xml:space="preserve">
+    <value>Player</value>
+  </data>
+  <data name="St_VideoGlass" xml:space="preserve">
+    <value>Player opacity</value>
+  </data>
+  <data name="St_VideoSubs" xml:space="preserve">
+    <value>Subtitles on video</value>
+  </data>
+  <data name="St_VideoBg" xml:space="preserve">
+    <value>Background</value>
+  </data>
+  <data name="St_VideoBg_glass" xml:space="preserve">
+    <value>Glass</value>
+  </data>
+  <data name="St_VideoBg_dark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="St_VideoBg_color" xml:space="preserve">
+    <value>Color</value>
+  </data>
+  <data name="St_VideoBg_none" xml:space="preserve">
+    <value>None</value>
+  </data>
+  <data name="St_VideoBottom" xml:space="preserve">
+    <value>Distance from bottom</value>
+  </data>
+  <data name="St_VideoWidth" xml:space="preserve">
+    <value>Maximum width</value>
+  </data>
+  <data name="VideoPip" xml:space="preserve">
+    <value>Picture in picture</value>
+  </data>
+  <data name="VideoOpenPlayer" xml:space="preserve">
+    <value>Open player</value>
+  </data>
+  <data name="SkipBack" xml:space="preserve">
+    <value>Skip back</value>
+  </data>
+  <data name="SkipForward" xml:space="preserve">
+    <value>Skip forward</value>
+  </data>
+  <data name="St_VideoTheme" xml:space="preserve">
+    <value>Player theme</value>
+  </data>
+  <data name="St_ViewPip" xml:space="preserve">
+    <value>PiP</value>
+  </data>
+  <data name="PopupTheme_neutral" xml:space="preserve">
+    <value>Neutral</value>
+  </data>
+  <data name="VideoCover" xml:space="preserve">
+    <value>Show cover</value>
+  </data>
+  <data name="VideoMoveSubs" xml:space="preserve">
+    <value>Drag to move subtitles</value>
+  </data>
+  <data name="St_VideoControlsInside" xml:space="preserve">
+    <value>Controls over the video</value>
+  </data>
+  <data name="Sub_General" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="Sub_PerView" xml:space="preserve">
+    <value>Per view</value>
+  </data>
+  <data name="Sub_Custom" xml:space="preserve">
+    <value>Custom settings</value>
+  </data>
+  <data name="Sub_CustomHelp" xml:space="preserve">
+    <value>Off: this view follows the general style</value>
+  </data>
+  <data name="PopupControls" xml:space="preserve">
+    <value>Controls</value>
+  </data>
+  <data name="PopupControls_always" xml:space="preserve">
+    <value>Always visible</value>
+  </data>
+  <data name="PopupControls_hover" xml:space="preserve">
+    <value>On hover</value>
+  </data>
+  <data name="PopupControls_hidden" xml:space="preserve">
+    <value>Hidden</value>
+  </data>
+  <data name="CultureTag" xml:space="preserve">
+    <value>en-US</value>
+  </data>
+  <data name="NavActivity" xml:space="preserve">
+    <value>Activity</value>
+  </data>
+  <data name="Act_Show" xml:space="preserve">
+    <value>Show the Activity section</value>
+  </data>
+  <data name="Act_ShowHelp" xml:space="preserve">
+    <value>Adds its icon to the sidebar</value>
+  </data>
+  <data name="Act_Color" xml:space="preserve">
+    <value>Grid color</value>
+  </data>
+  <data name="Act_CurrentStreak" xml:space="preserve">
+    <value>Current streak</value>
+  </data>
+  <data name="Act_LongestStreak" xml:space="preserve">
+    <value>Longest streak</value>
+  </data>
+  <data name="Act_Today" xml:space="preserve">
+    <value>Today</value>
+  </data>
+  <data name="Act_Total" xml:space="preserve">
+    <value>Total listened</value>
+  </data>
+  <data name="Act_Listening" xml:space="preserve">
+    <value>Listening</value>
+  </data>
+  <data name="Act_Week" xml:space="preserve">
+    <value>Last 7 days</value>
+  </data>
+  <data name="Act_Month" xml:space="preserve">
+    <value>Last 30 days</value>
+  </data>
+  <data name="Act_Year" xml:space="preserve">
+    <value>Last 365 days</value>
+  </data>
+  <data name="Act_ActiveDays" xml:space="preserve">
+    <value>Days with listening</value>
+  </data>
+  <data name="Act_Average" xml:space="preserve">
+    <value>Average per active day</value>
+  </data>
+  <data name="Act_BestDay" xml:space="preserve">
+    <value>Best day</value>
+  </data>
+  <data name="Act_Shows" xml:space="preserve">
+    <value>Followed shows</value>
+  </data>
+  <data name="Act_Started" xml:space="preserve">
+    <value>Episodes in history</value>
+  </data>
+  <data name="Act_Finished" xml:space="preserve">
+    <value>Finished episodes</value>
+  </data>
+  <data name="Act_Saved" xml:space="preserve">
+    <value>Saved episodes</value>
+  </data>
+  <data name="Act_Downloads" xml:space="preserve">
+    <value>Downloads</value>
+  </data>
+  <data name="Act_Days" xml:space="preserve">
+    <value>{0} days</value>
+  </data>
+  <data name="Act_Minutes" xml:space="preserve">
+    <value>{0} min</value>
+  </data>
+  <data name="Act_Hours" xml:space="preserve">
+    <value>{0} h {1} min</value>
+  </data>
+  <data name="Act_Empty" xml:space="preserve">
+    <value>Play an episode and today's square fills in.</value>
+  </data>
+  <data name="PanelNothingPlaying" xml:space="preserve">
+    <value>Nothing is playing.</value>
+  </data>
+  <data name="PopupMediaPosition" xml:space="preserve">
+    <value>Artwork and video</value>
+  </data>
+  <data name="PopupTitlePosition" xml:space="preserve">
+    <value>Episode title</value>
+  </data>
+  <data name="PopupPos_off" xml:space="preserve">
+    <value>Hidden</value>
+  </data>
+  <data name="PopupPos_top" xml:space="preserve">
+    <value>Top</value>
+  </data>
+  <data name="PopupPos_bottom" xml:space="preserve">
+    <value>Bottom</value>
+  </data>
+  <data name="PopupPos_left" xml:space="preserve">
+    <value>Left</value>
+  </data>
+  <data name="PopupPos_right" xml:space="preserve">
+    <value>Right</value>
+  </data>
+  <data name="PopupViz" xml:space="preserve">
+    <value>Visualizer in the floating window</value>
+  </data>
+  <data name="PopupVizHelp" xml:space="preserve">
+    <value>Shows a visualizer inside the floating window</value>
+  </data>
+  <data name="PopupPos_side" xml:space="preserve">
+    <value>Beside</value>
+  </data>
+  <data name="PopupTitleSize" xml:space="preserve">
+    <value>Title size</value>
+  </data>
+  <data name="PopupTitleColor" xml:space="preserve">
+    <value>Title color</value>
+  </data>
+  <data name="PopupTitleOpacity" xml:space="preserve">
+    <value>Title opacity</value>
+  </data>
+  <data name="PopupShowName" xml:space="preserve">
+    <value>Show the show name</value>
+  </data>
+  <data name="PopupTitleScroll" xml:space="preserve">
+    <value>Scroll the title</value>
+  </data>
+  <data name="PopupVizPos" xml:space="preserve">
+    <value>Visualizer position</value>
+  </data>
+  <data name="PopupTitleFont" xml:space="preserve">
+    <value>Title font</value>
+  </data>
+  <data name="PopupTitleBold" xml:space="preserve">
+    <value>Bold title</value>
+  </data>
+  <data name="PopupTitleItalic" xml:space="preserve">
+    <value>Italic title</value>
+  </data>
+  <data name="PopupTitleAlign" xml:space="preserve">
+    <value>Title alignment</value>
+  </data>
+  <data name="PopupAlign_left" xml:space="preserve">
+    <value>Left</value>
+  </data>
+  <data name="PopupAlign_center" xml:space="preserve">
+    <value>Center</value>
+  </data>
+  <data name="PopupAlign_right" xml:space="preserve">
+    <value>Right</value>
+  </data>
+  <data name="CloseToTray" xml:space="preserve">
+    <value>Keep running in the tray when closed</value>
+  </data>
+  <data name="CloseToTrayHelp" xml:space="preserve">
+    <value>Closing the window keeps Tobira playing from the system tray.</value>
+  </data>
+  <data name="TrayOpen" xml:space="preserve">
+    <value>Open Tobira</value>
+  </data>
+  <data name="TrayQuit" xml:space="preserve">
+    <value>Quit</value>
+  </data>
+  <data name="PopupToggleCompact" xml:space="preserve">
+    <value>Compact or full window</value>
+  </data>
+  <data name="PopupVolumeHint" xml:space="preserve">
+    <value>Volume: click to mute, scroll to adjust, right-click for the slider</value>
+  </data>
+  <data name="PopupShowSize" xml:space="preserve">
+    <value>Show name size</value>
+  </data>
+  <data name="PopupShowFont" xml:space="preserve">
+    <value>Show name font</value>
+  </data>
+  <data name="PopupShowBold" xml:space="preserve">
+    <value>Bold show name</value>
+  </data>
+  <data name="PopupShowItalic" xml:space="preserve">
+    <value>Italic show name</value>
+  </data>
+  <data name="PopupShowColor" xml:space="preserve">
+    <value>Show name color</value>
+  </data>
+  <data name="PopupShowOpacity" xml:space="preserve">
+    <value>Show name opacity</value>
+  </data>
+  <data name="PopupVizRotation" xml:space="preserve">
+    <value>Visualizer direction</value>
+  </data>
+  <data name="VizRot_up" xml:space="preserve">
+    <value>Up</value>
+  </data>
+  <data name="VizRot_down" xml:space="preserve">
+    <value>Down</value>
+  </data>
+  <data name="VizRot_left" xml:space="preserve">
+    <value>Left</value>
+  </data>
+  <data name="VizRot_right" xml:space="preserve">
+    <value>Right</value>
+  </data>
+  <data name="PopupControls_below" xml:space="preserve">
+    <value>Below the artwork</value>
+  </data>
+  <data name="PopupFit" xml:space="preserve">
+    <value>Fit title and controls to the artwork</value>
+  </data>
+  <data name="PopupFitHelp" xml:space="preserve">
+    <value>Makes them as wide as the artwork instead of the whole window</value>
+  </data>
+  <data name="St_GroupSelection" xml:space="preserve">
+    <value>Text selection</value>
+  </data>
+  <data name="SelColor" xml:space="preserve">
+    <value>Selection color</value>
+  </data>
+  <data name="SelOpacity" xml:space="preserve">
+    <value>Selection opacity</value>
+  </data>
+  <data name="PopupSubsOnly" xml:space="preserve">
+    <value>Subtitles only</value>
+  </data>
+  <data name="St_Transfer" xml:space="preserve">
+    <value>Export and import settings</value>
+  </data>
+  <data name="St_ExportSettings" xml:space="preserve">
+    <value>Export settings</value>
+  </data>
+  <data name="St_ExportSettingsNote" xml:space="preserve">
+    <value>Saves your appearance, subtitle and window preferences to a file. The download folder and your Gemini key are not included.</value>
+  </data>
+  <data name="St_ImportSettings" xml:space="preserve">
+    <value>Import settings</value>
+  </data>
+  <data name="St_ImportSettingsNote" xml:space="preserve">
+    <value>Applies the settings from a file exported before, for example from another PC.</value>
+  </data>
+  <data name="St_ExportBtn" xml:space="preserve">
+    <value>Export…</value>
+  </data>
+  <data name="St_ImportBtn" xml:space="preserve">
+    <value>Import…</value>
+  </data>
+  <data name="St_SettingsFileType" xml:space="preserve">
+    <value>Tobira settings</value>
+  </data>
+  <data name="St_ExportDone" xml:space="preserve">
+    <value>Settings exported.</value>
+  </data>
+  <data name="St_FileFailed" xml:space="preserve">
+    <value>Could not read or write the file.</value>
+  </data>
+  <data name="St_ImportConfirm" xml:space="preserve">
+    <value>Your current settings will be replaced by the ones in the file (the download folder stays as it is). This cannot be undone.</value>
+  </data>
+  <data name="St_ImportDone" xml:space="preserve">
+    <value>{0} settings applied. Language and some options may need a restart of the app.</value>
+  </data>
+  <data name="St_ImportInvalid" xml:space="preserve">
+    <value>That file is not a Tobira settings export.</value>
+  </data>
+  <data name="VideoMinimize" xml:space="preserve">
+    <value>Minimize</value>
+  </data>
+  <data name="VideoTimeHint" xml:space="preserve">
+    <value>Switch between total and remaining time</value>
+  </data>
+  <data name="St_VideoSubSize" xml:space="preserve">
+    <value>Subtitle size</value>
+  </data>
+  <data name="St_VideoSubSize_small" xml:space="preserve">
+    <value>Small</value>
+  </data>
+  <data name="St_VideoSubSize_medium" xml:space="preserve">
+    <value>Medium</value>
+  </data>
+  <data name="St_VideoSubSize_large" xml:space="preserve">
+    <value>Large</value>
+  </data>
+  <data name="St_VideoSubSize_custom" xml:space="preserve">
+    <value>Custom</value>
+  </data>
+  <data name="St_VideoSubScale" xml:space="preserve">
+    <value>Custom size (%)</value>
+  </data>
+  <data name="St_VideoSubMore" xml:space="preserve">
+    <value>Colors, fonts and more…</value>
+  </data>
+  <data name="TranscriptionTooLarge" xml:space="preserve">
+    <value>This audio file is too large for the service. Choose a Gemini model.</value>
+  </data>
+  <data name="TranscriptionService" xml:space="preserve">
+    <value>Transcription service</value>
+  </data>
+  <data name="TranslateService" xml:space="preserve">
+    <value>Translation service</value>
+  </data>
+  <data name="TranslationNoKey" xml:space="preserve">
+    <value>Add the API key of the translation service in Settings.</value>
+  </data>
+  <data name="TranslationBadKey" xml:space="preserve">
+    <value>The translation service rejected the API key.</value>
+  </data>
+  <data name="TranslationRateLimited" xml:space="preserve">
+    <value>The translation service reached its limit. Try later or choose another one in Settings.</value>
+  </data>
+  <data name="ModelFast" xml:space="preserve">
+    <value>fast</value>
+  </data>
+  <data name="ModelAccurate" xml:space="preserve">
+    <value>most accurate</value>
+  </data>
+  <data name="KeyName_gemini" xml:space="preserve">
+    <value>Google AI Studio API key</value>
+  </data>
+  <data name="KeyName_groq" xml:space="preserve">
+    <value>Groq API key</value>
+  </data>
+  <data name="KeyName_deepl" xml:space="preserve">
+    <value>DeepL API key</value>
+  </data>
+  <data name="KeyHelp_gemini" xml:space="preserve">
+    <value>Gemini runs with your Google AI Studio key. What you transcribe or translate is sent to Google.</value>
+  </data>
+  <data name="KeyHelp_groq" xml:space="preserve">
+    <value>Groq has a free plan with limits per minute and per hour. Audio or text is sent to Groq. Ads are only filtered when a Gemini key is saved too.</value>
+  </data>
+  <data name="KeyHelp_deepl" xml:space="preserve">
+    <value>The free API allowance is limited. The text is sent to DeepL.</value>
+  </data>
+  <data name="KeyGet" xml:space="preserve">
+    <value>Get a key</value>
+  </data>
+  <data name="KeyChecking" xml:space="preserve">
+    <value>Checking the key…</value>
+  </data>
+  <data name="KeyUnchecked" xml:space="preserve">
+    <value>Key saved, but it could not be checked (no connection).</value>
+  </data>
+</root>
