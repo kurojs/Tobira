@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<UserControl
+    x:Class="Tobira.Views.LibraryTabs"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:l="using:Tobira">
+
+    <SelectorBar x:Name="Bar" SelectionChanged="Bar_SelectionChanged">
+        <SelectorBarItem Tag="shows" Text="{l:Loc Key=Shows}" />
+        <SelectorBarItem Tag="updates" Text="{l:Loc Key=Updates}" />
+        <SelectorBarItem Tag="latest" Text="{l:Loc Key=LatestEpisodes}" /><SelectorBarItem Tag="saved" Text="{l:Loc Key=Saved}" />
+        <SelectorBarItem Tag="downloads" Text="{l:Loc Key=Downloads}" />
+        <SelectorBarItem Tag="history" Text="{l:Loc Key=History}" />
+    </SelectorBar>
+</UserControl>

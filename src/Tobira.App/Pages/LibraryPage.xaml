@@ -1,0 +1,188 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Page
+    x:Class="Tobira.Pages.LibraryPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:l="using:Tobira"
+    xmlns:converters="using:Tobira.Converters"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:views="using:Tobira.Views"
+    xmlns:vm="using:Tobira.ViewModels"
+    mc:Ignorable="d">
+
+    <Page.Resources>
+        <converters:BoolToVisibilityConverter x:Key="BoolToVisibility" />
+
+        <DataTemplate x:Key="ShowTemplate" x:DataType="vm:LibraryShowItem">
+            <Viewbox>
+            <Grid
+                Width="150"
+                Height="238"
+                Padding="0,0,0,8"
+                RowSpacing="6">
+                <Grid.ContextFlyout>
+                    <MenuFlyout>
+                        <MenuFlyoutItem Click="ShowRename_Click" Tag="{x:Bind}" Text="{l:Loc Key=ShowRename}" />
+                        <MenuFlyoutItem Click="ShowClearData_Click" Tag="{x:Bind}" Text="{l:Loc Key=ShowClearData}" />
+                        <MenuFlyoutItem Click="ShowUnfollow_Click" Tag="{x:Bind}" Text="{l:Loc Key=ShowUnfollow}" />
+                    </MenuFlyout>
+                </Grid.ContextFlyout>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="150" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <Border
+                    Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    CornerRadius="12">
+                    <Image x:Name="CoverImage" AutomationProperties.AccessibilityView="Raw" Source="{x:Bind Artwork}" Stretch="UniformToFill" />
+                </Border>
+
+                <TextBlock
+                    Grid.Row="1"
+                    MaxLines="2"
+                    Style="{StaticResource BodyStrongTextBlockStyle}"
+                    Text="{x:Bind Title}"
+                    TextTrimming="CharacterEllipsis"
+                    TextWrapping="Wrap" />
+
+                <TextBlock
+                    Grid.Row="2" MaxLines="1" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"
+                    Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                    Style="{StaticResource CaptionTextBlockStyle}"
+                    Text="{x:Bind ArtistName}" />
+            </Grid></Viewbox>
+        </DataTemplate>
+
+        <DataTemplate x:Key="EpisodeTemplate" x:DataType="vm:EpisodeItem">
+            <Grid Height="64" ColumnSpacing="12" Background="Transparent" PointerEntered="Row_Enter" PointerExited="Row_Leave" GotFocus="Row_Focus" LostFocus="Row_Blur" BorderThickness="0,0,0,1" BorderBrush="{ThemeResource DividerStrokeColorDefaultBrush}">
+                <Grid.ColumnDefinitions><ColumnDefinition Width="32" /><ColumnDefinition Width="48" /><ColumnDefinition Width="*" /><ColumnDefinition Width="0.6*" /><ColumnDefinition Width="150" /><ColumnDefinition Width="40" /><ColumnDefinition Width="72" /><ColumnDefinition Width="40" /></Grid.ColumnDefinitions>
+                <views:RowIndex Number="{x:Bind Number, Mode=OneWay}" EpisodeId="{x:Bind EpisodeId}" Opacity="{x:Bind NumberOpacity, Mode=OneWay}" />
+                <Button Width="32" Height="32" Padding="0" Background="Transparent" BorderThickness="0" Click="Play_Click" Opacity="{x:Bind PlayOpacity, Mode=OneWay}" ToolTipService.ToolTip="{l:Loc Key=Play}" AutomationProperties.Name="{l:Loc Key=Play}"><FontIcon FontSize="14" Glyph="&#xF5B0;" /></Button>
+                <Border Grid.Column="1" Width="48" Height="48" CornerRadius="6" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+                    <Image AutomationProperties.AccessibilityView="Raw" Source="{x:Bind Artwork}" Stretch="UniformToFill" />
+                </Border>
+                <TextBlock Grid.Column="2" VerticalAlignment="Center" MaxLines="2" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" Style="{StaticResource BodyStrongTextBlockStyle}" Text="{x:Bind Title}" />
+                <TextBlock Grid.Column="3" Foreground="{ThemeResource TextFillColorSecondaryBrush}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Text="{x:Bind ShowTitleText}" />
+                <TextBlock Grid.Column="4" Foreground="{ThemeResource TextFillColorSecondaryBrush}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Text="{x:Bind WhenText}" />
+                <TextBlock Grid.Column="6" Foreground="{ThemeResource TextFillColorSecondaryBrush}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" HorizontalAlignment="Right" Text="{x:Bind LengthText, Mode=OneWay}" />
+                <Button Grid.Column="5" Width="36" Height="32" Padding="0" Background="Transparent" BorderThickness="0" Click="Favorite_Click" Opacity="{x:Bind HeartOpacity, Mode=OneWay}" ToolTipService.ToolTip="{l:Loc Key=Saved}" AutomationProperties.Name="{l:Loc Key=Saved}"><Grid><FontIcon FontSize="16" Glyph="&#xEB51;" Visibility="{x:Bind IsFavorite, Mode=OneWay, Converter={StaticResource BoolToVisibility}, ConverterParameter=invert}" /><FontIcon FontSize="16" Glyph="&#xEB52;" Foreground="{StaticResource LoveBrush}" Visibility="{x:Bind IsFavorite, Mode=OneWay, Converter={StaticResource BoolToVisibility}}" /></Grid></Button>
+                <Button Grid.Column="7" Width="40" Height="32" Padding="0" Background="Transparent" BorderThickness="0" Click="RowMore_Click" Tag="{x:Bind}"
+                        ToolTipService.ToolTip="{l:Loc Key=MoreActions}" AutomationProperties.Name="{l:Loc Key=MoreActions}">
+                    <FontIcon FontSize="16" Glyph="&#xE712;" />
+                </Button>
+                <ProgressRing Grid.Column="7" Width="18" Height="18" IsHitTestVisible="False" IsActive="{x:Bind IsGenerating, Mode=OneWay}" />
+            </Grid>
+        </DataTemplate>
+    </Page.Resources>
+
+    <Grid Padding="24,16,24,0" RowSpacing="8">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Grid ColumnSpacing="4">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <StackPanel Orientation="Horizontal" Spacing="12">
+                <TextBlock VerticalAlignment="Center" Style="{StaticResource TitleLargeTextBlockStyle}" Text="{l:Loc Key=Library}" />
+                <ProgressRing Width="20" Height="20" IsActive="{x:Bind ViewModel.IsBusy, Mode=OneWay}" />
+            </StackPanel>
+            <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="4">
+                <Button x:Name="CheckButton" Padding="10,8" Background="Transparent" BorderThickness="0" Click="Refresh_Click"
+                        ToolTipService.ToolTip="{l:Loc Key=Refresh}" AutomationProperties.Name="{l:Loc Key=Refresh}">
+                    <FontIcon FontSize="16" Glyph="&#xE72C;" />
+                </Button>
+                <Button x:Name="MoreButton" Padding="10,8" Background="Transparent" BorderThickness="0"
+                        ToolTipService.ToolTip="{l:Loc Key=MoreActions}" AutomationProperties.Name="{l:Loc Key=MoreActions}">
+                    <FontIcon FontSize="16" Glyph="&#xE712;" />
+                </Button>
+            </StackPanel>
+        </Grid>
+
+        <views:LibraryTabs x:Name="Tabs" Grid.Row="1" />
+
+        <Grid Grid.Row="2" ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <TextBox x:Name="FilterBox" Width="260" PlaceholderText="{l:Loc Key=Filter}" TextChanged="Filter_TextChanged" />
+            <ComboBox x:Name="SortBox" Grid.Column="1" MinWidth="160" SelectionChanged="Sort_SelectionChanged" />
+            <TextBlock x:Name="CountText" Grid.Column="2" HorizontalAlignment="Right" VerticalAlignment="Center"
+                       Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}" />
+        </Grid>
+
+        <ScrollViewer Grid.Row="3" VerticalScrollBarVisibility="Auto">
+            <StackPanel Padding="0,0,0,130">
+                <InfoBar Margin="0,0,0,12" IsClosable="True" IsOpen="{x:Bind ViewModel.HasError, Mode=OneWay}"
+                         Message="{x:Bind ViewModel.ErrorMessage, Mode=OneWay}" Severity="Warning" />
+
+                <InfoBar x:Name="OpmlBar" Margin="0,0,0,12" IsClosable="True" IsOpen="False" />
+
+                <ItemsControl ItemsSource="{x:Bind Queue}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate x:DataType="vm:DownloadRow">
+                            <Grid Padding="0,6" ColumnSpacing="12">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <StackPanel Spacing="4">
+                                    <TextBlock MaxLines="1" Text="{x:Bind Title}" TextTrimming="CharacterEllipsis" />
+                                    <ProgressBar Maximum="100" Value="{x:Bind Percent, Mode=OneWay}" />
+                                    <TextBlock Style="{StaticResource CaptionTextBlockStyle}" Text="{x:Bind Status, Mode=OneWay}" />
+                                </StackPanel>
+                                <Button Grid.Column="1" Click="QueueAction_Click" Content="{x:Bind ActionText, Mode=OneWay}" Tag="{x:Bind EpisodeId}" />
+                                <Button Grid.Column="2" Click="QueueRemove_Click" Content="{l:Loc Key=Remove}" Tag="{x:Bind EpisodeId}" />
+                            </Grid>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+
+                <StackPanel HorizontalAlignment="Center" Margin="0,48,0,0" Spacing="20">
+                    <TextBlock HorizontalAlignment="Center" TextAlignment="Center" TextWrapping="Wrap"
+                               Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                               Text="{x:Bind ViewModel.EmptyMessage, Mode=OneWay}"
+                               Visibility="{x:Bind ViewModel.HasEmptyMessage, Mode=OneWay, Converter={StaticResource BoolToVisibility}}" />
+                </StackPanel>
+
+                <GridView x:Name="ShowGrid" ItemClick="Subscriptions_ItemClick" ItemTemplate="{StaticResource ShowTemplate}"
+                          ItemsSource="{x:Bind ViewModel.Subscriptions}" IsItemClickEnabled="True" SelectionMode="None" />
+
+                <Grid x:Name="EpisodeHeader" Visibility="Collapsed" Padding="16,0" Height="32" ColumnSpacing="12" BorderThickness="0,0,0,1" BorderBrush="{ThemeResource DividerStrokeColorDefaultBrush}">
+                    <Grid.ColumnDefinitions><ColumnDefinition Width="32" /><ColumnDefinition Width="48" /><ColumnDefinition Width="*" /><ColumnDefinition Width="0.6*" /><ColumnDefinition Width="150" /><ColumnDefinition Width="40" /><ColumnDefinition Width="72" /><ColumnDefinition Width="40" /></Grid.ColumnDefinitions>
+                    <TextBlock Foreground="{ThemeResource TextFillColorSecondaryBrush}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" HorizontalAlignment="Center" Text="#" />
+                    <TextBlock Grid.Column="2" Foreground="{ThemeResource TextFillColorSecondaryBrush}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Text="{l:Loc Key=ColTitle}" />
+                    <TextBlock Grid.Column="3" Foreground="{ThemeResource TextFillColorSecondaryBrush}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Text="{l:Loc Key=ColShow}" />
+                    <TextBlock Grid.Column="4" Foreground="{ThemeResource TextFillColorSecondaryBrush}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Text="{l:Loc Key=ColDate}" />
+                    <FontIcon Grid.Column="6" HorizontalAlignment="Right" FontSize="14" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Glyph="&#xE823;" />
+                </Grid>
+                <ListView ItemTemplate="{StaticResource EpisodeTemplate}" ItemsSource="{x:Bind ViewModel.Episodes}" SelectionMode="None" ContainerContentChanging="Row_Changing"><ListView.ItemContainerStyle><Style TargetType="ListViewItem" BasedOn="{StaticResource DefaultListViewItemStyle}"><Setter Property="HorizontalContentAlignment" Value="Stretch" /></Style></ListView.ItemContainerStyle></ListView>
+
+                <ItemsControl ItemsSource="{x:Bind ViewModel.Days}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate x:DataType="vm:DayGroup">
+                            <StackPanel Margin="0,0,0,12" Spacing="4">
+                                <TextBlock Style="{StaticResource SubtitleTextBlockStyle}" Text="{x:Bind Label}" />
+                                <TextBlock Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                                           Text="{l:Loc Key=NothingToday}" Visibility="{x:Bind EmptyVisibility}" />
+                                <ListView ItemTemplate="{StaticResource EpisodeTemplate}" ItemsSource="{x:Bind Items}"
+                                          SelectionMode="None" Visibility="{x:Bind ListVisibility}"><ListView.ItemContainerStyle><Style TargetType="ListViewItem" BasedOn="{StaticResource DefaultListViewItemStyle}"><Setter Property="HorizontalContentAlignment" Value="Stretch" /></Style></ListView.ItemContainerStyle></ListView>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>
