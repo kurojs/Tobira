@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<UserControl
+    x:Class="Tobira.Views.CardShelf"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:vm="using:Tobira.ViewModels">
+
+    <UserControl.Resources>
+        <DataTemplate x:Key="CardTemplate" x:DataType="vm:CardItem">
+            <Viewbox>
+            <Grid Width="168" Height="256" Margin="0,0,14,14" RowSpacing="6" AutomationProperties.Name="{x:Bind AccessibleName}">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="168" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+                <Border CornerRadius="10" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+                    <Image AutomationProperties.AccessibilityView="Raw" Source="{x:Bind Artwork}" Stretch="UniformToFill" />
+                </Border>
+                <ProgressBar VerticalAlignment="Bottom" Margin="8,0,8,6" Maximum="100" Value="{x:Bind Progress}" Visibility="{x:Bind ProgressVisibility}" />
+                <TextBlock Grid.Row="1" MaxLines="2" Style="{StaticResource BodyStrongTextBlockStyle}" Text="{x:Bind Title}"
+                           TextTrimming="CharacterEllipsis" TextWrapping="Wrap" ToolTipService.ToolTip="{x:Bind Title}" />
+                <TextBlock Grid.Row="2" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}"
+                           Text="{x:Bind Subtitle}" MaxLines="1" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" ToolTipService.ToolTip="{x:Bind Subtitle}" />
+            </Grid></Viewbox>
+        </DataTemplate>
+    <DataTemplate x:Key="HeroTemplate" x:DataType="vm:CardItem">
+            <StackPanel Width="220" Height="360" Margin="0,0,16,8" Spacing="3" AutomationProperties.Name="{x:Bind AccessibleName}">
+                <Border Width="220" Height="220" Margin="0,0,0,5" CornerRadius="12" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+                    <Image AutomationProperties.AccessibilityView="Raw" Source="{x:Bind Artwork}" Stretch="UniformToFill" />
+                </Border>
+                <TextBlock Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Text="{x:Bind Eyebrow}" Visibility="{x:Bind EyebrowVisibility}" />
+                <TextBlock Style="{StaticResource BodyStrongTextBlockStyle}" MaxLines="2" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" Text="{x:Bind Title}" ToolTipService.ToolTip="{x:Bind Title}" />
+                <TextBlock Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" MaxLines="1" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" Text="{x:Bind Subtitle}" />
+                <TextBlock Style="{StaticResource CaptionTextBlockStyle}" Text="{x:Bind Length}" />
+            </StackPanel>
+        </DataTemplate>
+        <DataTemplate x:Key="LockupTemplate" x:DataType="vm:CardItem">
+            <Grid Width="344" Margin="0,0,20,8" ColumnSpacing="14" AutomationProperties.Name="{x:Bind AccessibleName}">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="112" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Border Width="112" Height="112" CornerRadius="10" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+                    <Image AutomationProperties.AccessibilityView="Raw" Source="{x:Bind Artwork}" Stretch="UniformToFill" />
+                </Border>
+                <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="4">
+                    <TextBlock Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Text="{x:Bind Eyebrow}" Visibility="{x:Bind EyebrowVisibility}" />
+                    <TextBlock Style="{StaticResource BodyStrongTextBlockStyle}" MaxLines="2" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" Text="{x:Bind Title}" />
+                    <TextBlock Style="{StaticResource CaptionTextBlockStyle}" MaxLines="1" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" Text="{x:Bind Subtitle}" />
+                    <ProgressBar Maximum="100" Value="{x:Bind Progress}" Visibility="{x:Bind ProgressVisibility}" />
+                    <TextBlock Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Text="{x:Bind Length}" />
+                </StackPanel>
+            </Grid>
+        </DataTemplate>
+        <DataTemplate x:Key="RowTemplate" x:DataType="vm:CardItem">
+            <Grid Margin="0,0,20,8" ColumnSpacing="14" AutomationProperties.Name="{x:Bind AccessibleName}">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="112" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Border Width="112" Height="112" CornerRadius="10" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+                    <Image AutomationProperties.AccessibilityView="Raw" Source="{x:Bind Artwork}" Stretch="UniformToFill" />
+                </Border>
+                <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="4">
+                    <TextBlock Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Text="{x:Bind Eyebrow}" Visibility="{x:Bind EyebrowVisibility}" />
+                    <TextBlock Style="{StaticResource BodyStrongTextBlockStyle}" MaxLines="2" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" Text="{x:Bind Title}" />
+                    <TextBlock Style="{StaticResource CaptionTextBlockStyle}" MaxLines="1" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" Text="{x:Bind Subtitle}" />
+                    <ProgressBar Maximum="100" Value="{x:Bind Progress}" Visibility="{x:Bind ProgressVisibility}" />
+                    <TextBlock Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Text="{x:Bind Length}" />
+                </StackPanel>
+            </Grid>
+        </DataTemplate>
+    </UserControl.Resources>
+
+    <StackPanel Spacing="10">
+        <Grid ColumnSpacing="12">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <TextBlock x:Name="Heading" Style="{StaticResource SubtitleTextBlockStyle}" TextTrimming="CharacterEllipsis"
+                       AutomationProperties.HeadingLevel="Level2" />
+            <HyperlinkButton x:Name="More" Grid.Column="1" Click="More_Click" Visibility="Collapsed" />
+            <StackPanel x:Name="Arrows" Grid.Column="2" Orientation="Horizontal" Spacing="4">
+                <Button Tag="-1" Click="Arrow_Click" Width="32" Height="32" Padding="0" CornerRadius="16" AutomationProperties.Name="&lt;"><FontIcon Glyph="&#xE76B;" FontSize="12" /></Button>
+                <Button Tag="1" Click="Arrow_Click" Width="32" Height="32" Padding="0" CornerRadius="16" AutomationProperties.Name="&gt;"><FontIcon Glyph="&#xE76C;" FontSize="12" /></Button>
+            </StackPanel>
+        </Grid>
+        <GridView x:Name="Cards" IsItemClickEnabled="True" SelectionMode="None" ItemClick="Cards_ItemClick"
+                  ItemTemplate="{StaticResource CardTemplate}" />
+    </StackPanel>
+</UserControl>
