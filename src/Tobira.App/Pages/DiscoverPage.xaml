@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Page
+    x:Class="Tobira.Pages.DiscoverPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:l="using:Tobira"
+    xmlns:converters="using:Tobira.Converters"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="using:Tobira.Pages"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:vm="using:Tobira.ViewModels"
+    mc:Ignorable="d">
+
+    <Page.Resources>
+        <converters:BoolToVisibilityConverter x:Key="BoolToVisibility" />
+
+        <DataTemplate x:Key="ShowTemplate" x:DataType="vm:ShowItem">
+            <Grid Padding="8" RowSpacing="8" VerticalAlignment="Top" AutomationProperties.Name="{x:Bind Name}" ToolTipService.ToolTip="{x:Bind Name}">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="68" />
+                </Grid.RowDefinitions>
+                <Border CornerRadius="12" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+                    <Image x:Name="CoverImage" AutomationProperties.AccessibilityView="Raw" Source="{x:Bind Artwork}" Stretch="UniformToFill" />
+                </Border>
+                <StackPanel Grid.Row="1" Spacing="1">
+                    <TextBlock MaxLines="1" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" FontSize="15" FontWeight="SemiBold" Text="{x:Bind Name}" />
+                    <TextBlock MaxLines="1" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" Text="{x:Bind ArtistName}" />
+                    <TextBlock MaxLines="1" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Text="{x:Bind Meta}" />
+                </StackPanel>
+            </Grid>
+        </DataTemplate>
+    </Page.Resources>
+
+    <Grid Padding="24,16,24,0" RowSpacing="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Spacing="12">
+            <TextBlock Style="{StaticResource TitleTextBlockStyle}" Text="{l:Loc Key=NavSearch}" />
+
+            <AutoSuggestBox
+                x:Name="SearchBox"
+                MaxWidth="760"
+                MinHeight="44"
+                HorizontalAlignment="Stretch"
+                FontSize="16"
+                PlaceholderText="{l:Loc Key=SearchPlaceholder}"
+                QueryIcon="Find"
+                QuerySubmitted="SearchBox_QuerySubmitted"
+                SuggestionChosen="SearchBox_SuggestionChosen"
+                TextChanged="SearchBox_TextChanged" />
+        </StackPanel>
+
+        <InfoBar
+            Grid.Row="1"
+            IsClosable="True"
+            IsOpen="{x:Bind ViewModel.HasError, Mode=OneWay}"
+            Message="{x:Bind ViewModel.ErrorMessage, Mode=OneWay}"
+            Severity="Informational" />
+
+        <Grid Grid.Row="2">
+            <ScrollViewer Padding="0,0,0,8" VerticalScrollBarVisibility="Auto">
+                <StackPanel Spacing="24">
+
+                    <StackPanel
+                        Spacing="8"
+                        Visibility="{x:Bind ViewModel.HasResults, Mode=OneWay, Converter={StaticResource BoolToVisibility}}">
+                        <TextBlock Style="{StaticResource SubtitleTextBlockStyle}" Text="{l:Loc Key=SearchResults}" />
+                        <GridView
+                            x:Name="ResultGrid" ItemClick="Results_ItemClick"
+                            ItemTemplate="{StaticResource ShowTemplate}"
+                            ItemsSource="{x:Bind ViewModel.Results, Mode=OneWay}"
+                            IsItemClickEnabled="True"
+                            SelectionMode="None">
+                            <GridView.ItemContainerStyle>
+                                <Style TargetType="GridViewItem" BasedOn="{StaticResource DefaultGridViewItemStyle}">
+                                    <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                                    <Setter Property="VerticalContentAlignment" Value="Stretch" />
+                                    <Setter Property="Margin" Value="0" />
+                                    <Setter Property="CornerRadius" Value="16" />
+                                </Style>
+                            </GridView.ItemContainerStyle>
+                            <GridView.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <ItemsWrapGrid Orientation="Horizontal" />
+                                </ItemsPanelTemplate>
+                            </GridView.ItemsPanel>
+                        </GridView>
+                    </StackPanel>
+
+                    <TextBlock Style="{StaticResource SubtitleTextBlockStyle}" Text="{l:Loc Key=Categories}"
+                               Visibility="{x:Bind ViewModel.HasResults, Mode=OneWay, Converter={StaticResource BoolToVisibility}, ConverterParameter=invert}" />
+                    <GridView Visibility="{x:Bind ViewModel.HasResults, Mode=OneWay, Converter={StaticResource BoolToVisibility}, ConverterParameter=invert}" x:Name="Tiles" IsItemClickEnabled="True" SelectionMode="None" ItemClick="Tile_ItemClick">
+                        <GridView.ItemTemplate>
+                            <DataTemplate x:DataType="local:CategoryTile">
+                                <Viewbox>
+                                <Grid Width="220" Height="120" Margin="0,0,12,12" CornerRadius="12" Background="{x:Bind Brush}"
+                                      AutomationProperties.Name="{x:Bind Name}">
+                                    <FontIcon Margin="14" HorizontalAlignment="Right" VerticalAlignment="Top"
+                                              FontSize="34" Foreground="White" Glyph="{x:Bind Glyph}" />
+                                    <TextBlock Margin="14" VerticalAlignment="Bottom" Foreground="White" TextWrapping="Wrap"
+                                               Style="{StaticResource BodyStrongTextBlockStyle}" Text="{x:Bind Name}" />
+                                </Grid></Viewbox>
+                            </DataTemplate>
+                        </GridView.ItemTemplate>
+                    </GridView>
+                </StackPanel>
+            </ScrollViewer>
+            <ProgressRing
+                Width="48"
+                Height="48"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                IsActive="{x:Bind ViewModel.IsBusy, Mode=OneWay}" />
+        </Grid>
+    </Grid>
+</Page>
