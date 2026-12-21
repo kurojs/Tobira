@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<UserControl
+    x:Class="Tobira.Views.SidePanel"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:l="using:Tobira"
+    xmlns:views="using:Tobira.Views"
+    xmlns:video="using:Tobira.Views.Video"
+    xmlns:converters="using:Tobira.Converters"
+    xmlns:playback="using:Tobira.Core.Playback"
+    xmlns:vm="using:Tobira.ViewModels">
+
+    <UserControl.Resources>
+        <converters:BoolToVisibilityConverter x:Key="BoolToVisibility" />
+
+        <DataTemplate x:Key="QueueRowTemplate" x:DataType="vm:QueueRow">
+            <Grid Padding="0,4" ColumnSpacing="12" Background="Transparent">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <Border Width="48" Height="48" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" CornerRadius="6">
+                    <Image AutomationProperties.AccessibilityView="Raw" Source="{x:Bind Cover}" Stretch="UniformToFill" />
+                </Border>
+                <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="2">
+                    <TextBlock MaxLines="2" Text="{x:Bind Title}" TextTrimming="CharacterEllipsis" TextWrapping="Wrap" />
+                    <TextBlock Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}"
+                               Text="{x:Bind Subtitle}" TextTrimming="CharacterEllipsis" />
+                </StackPanel>
+                <Button Grid.Column="2" Padding="8" Background="Transparent" BorderThickness="0"
+                        AutomationProperties.Name="{l:Loc Key=MoreActions}">
+                    <FontIcon FontSize="14" Glyph="&#xE712;" />
+                    <Button.Flyout>
+                        <MenuFlyout>
+                            <MenuFlyoutItem Click="QueueUp_Click" Tag="{x:Bind}" Text="{l:Loc Key=MoveUp}" />
+                            <MenuFlyoutItem Click="QueueDown_Click" Tag="{x:Bind}" Text="{l:Loc Key=MoveDown}" />
+                            <MenuFlyoutItem Click="QueueRemove_Click" Tag="{x:Bind}" Text="{l:Loc Key=RemoveFromQueue}" />
+                        </MenuFlyout>
+                    </Button.Flyout>
+                </Button>
+            </Grid>
+        </DataTemplate>
+    </UserControl.Resources>
+
+    <Grid x:Name="PanelRoot" Background="{ThemeResource LayerFillColorDefaultBrush}"
+          BorderBrush="{ThemeResource DividerStrokeColorDefaultBrush}" BorderThickness="1,0,0,0">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="8" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <views:ResizeGrip Background="Transparent" ManipulationMode="TranslateX"
+                          ManipulationDelta="Grip_ManipulationDelta" ManipulationCompleted="Grip_ManipulationCompleted" />
+
+        <Grid Grid.Column="1" Padding="0,8,8,0" RowSpacing="8">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <Grid ColumnSpacing="4">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <SelectorBar x:Name="Tabs" SelectionChanged="Tabs_SelectionChanged">
+                    <SelectorBarItem Text="{l:Loc Key=PanelListening}" />
+                    <SelectorBarItem Text="{l:Loc Key=Queue}" />
+                    <SelectorBarItem Text="{l:Loc Key=Details}" />
+                </SelectorBar>
+                <Button Grid.Column="1" Width="32" Height="32" Padding="0" Background="Transparent" BorderThickness="0"
+                        Click="Close_Click" ToolTipService.ToolTip="{l:Loc Key=Close}" AutomationProperties.Name="{l:Loc Key=Close}">
+                    <FontIcon FontSize="12" Glyph="&#xE711;" />
+                </Button>
+            </Grid>
+
+            <!-- What is playing: one page that scrolls, made of cards. The transcript card scrolls on its own and follows. -->
+            <ScrollViewer x:Name="CueHost" Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                <StackPanel x:Name="CueContent" Padding="8,4,12,24" Spacing="16">
+                    <video:VideoSurface x:Name="BigCover" Cover="{x:Bind ViewModel.Artwork, Mode=OneWay}" CoverWidth="300" CoverHeight="300" HorizontalAlignment="Center" />
+                    <StackPanel Spacing="2">
+                        <TextBlock Style="{StaticResource SubtitleTextBlockStyle}" Text="{x:Bind ViewModel.Title, Mode=OneWay}" TextWrapping="Wrap" MaxLines="3" TextTrimming="CharacterEllipsis" />
+                        <HyperlinkButton Padding="0" Click="ViewShow_Click"><TextBlock Text="{x:Bind ViewModel.Subtitle, Mode=OneWay}" TextWrapping="Wrap" MaxLines="2" TextTrimming="CharacterEllipsis" /></HyperlinkButton>
+                        <TextBlock Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap" Foreground="{ThemeResource SystemFillColorCriticalBrush}"
+                                   Text="{x:Bind ViewModel.TranslationError, Mode=OneWay}"
+                                   Visibility="{x:Bind ViewModel.HasTranslationError, Mode=OneWay, Converter={StaticResource BoolToVisibility}}" />
+                    </StackPanel>
+
+                    <Border x:Name="TranscriptCard" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}" CornerRadius="12" Padding="0,12,0,8">
+                        <StackPanel Spacing="8">
+                            <TextBlock Margin="16,0" Style="{StaticResource BodyStrongTextBlockStyle}" Text="{l:Loc Key=Transcript}" />
+                <ListView x:Name="CueList" Padding="4,0,4,8" SelectionMode="None" IsItemClickEnabled="True" ItemClick="Item_Click"
+                          ItemsSource="{x:Bind ViewModel.Cues}">
+                    <ListView.Footer>
+                        <StackPanel Margin="12,12,12,0" Spacing="12"
+                                    Visibility="{x:Bind ViewModel.HasSubtitles, Mode=OneWay, Converter={StaticResource BoolToVisibility}, ConverterParameter=invert}">
+                            <TextBlock TextAlignment="Center" TextWrapping="Wrap" Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                                       Text="{l:Loc Key=NoSubtitlesHere}" />
+                            <Button HorizontalAlignment="Center" Click="Generate_Click" Content="{l:Loc Key=GenerateSubtitles}"
+                                    Style="{StaticResource AccentButtonStyle}"
+                                    Visibility="{x:Bind ViewModel.IsGenerating, Mode=OneWay, Converter={StaticResource BoolToVisibility}, ConverterParameter=invert}" />
+                            <StackPanel Spacing="6" Visibility="{x:Bind ViewModel.IsGenerating, Mode=OneWay, Converter={StaticResource BoolToVisibility}}">
+                                <ProgressBar Maximum="100" Value="{x:Bind ViewModel.GenerateProgress, Mode=OneWay}" IsIndeterminate="{x:Bind ViewModel.IsWaitingService, Mode=OneWay}" />
+                                <TextBlock HorizontalAlignment="Center" Style="{StaticResource CaptionTextBlockStyle}" Text="{x:Bind ViewModel.GenerateStatus, Mode=OneWay}" />
+                                <Button HorizontalAlignment="Center" Click="CancelGenerate_Click" Content="{l:Loc Key=Cancel}" />
+                            </StackPanel>
+                            <TextBlock TextAlignment="Center" TextWrapping="Wrap" Foreground="{ThemeResource SystemFillColorCriticalBrush}"
+                                       Text="{x:Bind ViewModel.GenerateError, Mode=OneWay}"
+                                       Visibility="{x:Bind ViewModel.HasGenerateError, Mode=OneWay, Converter={StaticResource BoolToVisibility}}" />
+                        </StackPanel>
+                    </ListView.Footer>
+                    <ListView.ItemTemplate>
+                        <DataTemplate x:DataType="vm:CueItem">
+                            <Grid Padding="4,8" Opacity="{x:Bind views:SidePanel.CueOpacity(IsActive), Mode=OneWay}">
+                                <views:FuriganaText Scope="side" Margin="4,0" LineFontSize="20" PlainText="{x:Bind Text}"
+                                                    Segments="{x:Bind Segments, Mode=OneWay}" Translation="{x:Bind Translation, Mode=OneWay}" IsActive="{x:Bind IsActive, Mode=OneWay}" />
+                            </Grid>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+            </ScrollViewer>
+
+            <Grid x:Name="QueueHost" Grid.Row="1" Visibility="Collapsed">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel Padding="4,0,4,24">
+                        <TextBlock Margin="4,12,0,4" Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                                   Style="{StaticResource BodyStrongTextBlockStyle}" Text="{l:Loc Key=QueuePrevious}"
+                                   Visibility="{x:Bind Player.HasPrevious, Mode=OneWay, Converter={StaticResource BoolToVisibility}}" />
+                        <ListView IsItemClickEnabled="True" ItemClick="Queue_ItemClick" ItemTemplate="{StaticResource QueueRowTemplate}"
+                                  ItemsSource="{x:Bind Player.Previous}" Opacity="0.65" SelectionMode="None"
+                                  Visibility="{x:Bind Player.HasPrevious, Mode=OneWay, Converter={StaticResource BoolToVisibility}}" />
+
+                        <TextBlock Margin="4,16,0,4" Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                                   Style="{StaticResource BodyStrongTextBlockStyle}" Text="{l:Loc Key=QueueNowPlaying}"
+                                   Visibility="{x:Bind Player.HasCurrentRow, Mode=OneWay, Converter={StaticResource BoolToVisibility}}" />
+                        <Grid Padding="12,4" ColumnSpacing="12"
+                              Visibility="{x:Bind Player.HasCurrentRow, Mode=OneWay, Converter={StaticResource BoolToVisibility}}">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Border Width="48" Height="48" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                                    BorderBrush="{ThemeResource AccentFillColorDefaultBrush}" BorderThickness="2" CornerRadius="6">
+                                <Image AutomationProperties.AccessibilityView="Raw" Source="{x:Bind Player.CurrentRow.Cover, Mode=OneWay}" Stretch="UniformToFill" />
+                            </Border>
+                            <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="2">
+                                <TextBlock MaxLines="2" Style="{StaticResource BodyStrongTextBlockStyle}"
+                                           Text="{x:Bind Player.CurrentRow.Title, Mode=OneWay}" TextTrimming="CharacterEllipsis" TextWrapping="Wrap" />
+                                <TextBlock Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}"
+                                           Text="{x:Bind Player.CurrentRow.Subtitle, Mode=OneWay}" TextTrimming="CharacterEllipsis" />
+                            </StackPanel>
+                        </Grid>
+
+                        <Grid Margin="4,16,0,4" Visibility="{x:Bind Player.HasUpcoming, Mode=OneWay, Converter={StaticResource BoolToVisibility}}">
+                            <TextBlock VerticalAlignment="Center" Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                                       Style="{StaticResource BodyStrongTextBlockStyle}" Text="{l:Loc Key=UpNext}" />
+                            <HyperlinkButton HorizontalAlignment="Right" Padding="8,2" Click="ClearQueue_Click" Content="{l:Loc Key=QueueClear}" />
+                        </Grid>
+                        <ListView IsItemClickEnabled="True" ItemClick="Queue_ItemClick" ItemTemplate="{StaticResource QueueRowTemplate}"
+                                  ItemsSource="{x:Bind Player.Upcoming}" SelectionMode="None"
+                                  Visibility="{x:Bind Player.HasUpcoming, Mode=OneWay, Converter={StaticResource BoolToVisibility}}" />
+
+                        <TextBlock Margin="12,32" HorizontalAlignment="Center" Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                                   Text="{l:Loc Key=QueueEmpty}" TextAlignment="Center" TextWrapping="Wrap"
+                                   Visibility="{x:Bind Player.QueueIsEmpty, Mode=OneWay, Converter={StaticResource BoolToVisibility}}" />
+                    </StackPanel>
+                </ScrollViewer>
+            </Grid>
+
+            <ScrollViewer x:Name="DetailsHost" Grid.Row="1" Visibility="Collapsed" Padding="4,0,8,0">
+                <StackPanel x:Name="DetailsContent" Padding="0,8,0,32" Spacing="16">
+                    <Grid ColumnSpacing="14">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Border Width="88" Height="88" VerticalAlignment="Top" CornerRadius="10" Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+                            <Image AutomationProperties.AccessibilityView="Raw" Source="{x:Bind ViewModel.Artwork, Mode=OneWay}" Stretch="UniformToFill" />
+                        </Border>
+                        <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="4">
+                            <TextBlock Style="{StaticResource BodyStrongTextBlockStyle}" Text="{x:Bind ViewModel.Title, Mode=OneWay}" TextWrapping="Wrap" />
+                            <HyperlinkButton Padding="0" Click="ViewShow_Click" Content="{x:Bind ViewModel.Subtitle, Mode=OneWay}" />
+                            <TextBlock Foreground="{ThemeResource TextFillColorSecondaryBrush}" Style="{StaticResource CaptionTextBlockStyle}"
+                                       Text="{x:Bind ViewModel.EpisodeInfo, Mode=OneWay}" TextWrapping="Wrap" />
+                        </StackPanel>
+                    </Grid>
+                    <Border Height="1" Background="{ThemeResource DividerStrokeColorDefaultBrush}" />
+                    <views:DescriptionView Text="{x:Bind ViewModel.Description, Mode=OneWay}" TimeRequested="Description_TimeRequested" />
+                </StackPanel>
+            </ScrollViewer>
+
+            <TextBlock x:Name="NothingPlaying" Grid.Row="1" Margin="12,32" HorizontalAlignment="Center" VerticalAlignment="Top"
+                       Foreground="{ThemeResource TextFillColorSecondaryBrush}" Text="{l:Loc Key=PanelNothingPlaying}"
+                       TextAlignment="Center" TextWrapping="Wrap" Visibility="Collapsed" />
+        </Grid>
+    </Grid>
+</UserControl>
