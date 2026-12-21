@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Window
+    x:Class="Tobira.Views.TranscriptPopup"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:l="using:Tobira"
+    xmlns:views="using:Tobira.Views"
+    xmlns:vm="using:Tobira.ViewModels">
+
+    <Grid x:Name="Root" RequestedTheme="Dark" Background="#FF0E1118">
+        <Grid.Resources>
+            <!-- A plain translucent fill, not a border or acrylic: rounded borders render with jagged edges. -->
+            <SolidColorBrush x:Key="GlassFill" Color="#66101418" />
+            <!-- In-app acrylic: blurs the transcript behind the hover controls instead of just tinting it. -->
+            <AcrylicBrush x:Key="GlassBlur" TintColor="#101014" TintOpacity="0.35" TintLuminosityOpacity="0.3" FallbackColor="#B3101418" />
+            <Style x:Key="Glass" TargetType="Button" BasedOn="{StaticResource DefaultButtonStyle}">
+                <Setter Property="Background" Value="#B3101418" />
+                <Setter Property="Foreground" Value="White" />
+                <Setter Property="BorderThickness" Value="0" />
+                <Setter Property="Width" Value="32" />
+                <Setter Property="Height" Value="32" />
+                <Setter Property="CornerRadius" Value="16" />
+                <Setter Property="Padding" Value="0" />
+            </Style>
+            <Style x:Key="Flat" TargetType="Button" BasedOn="{StaticResource DefaultButtonStyle}">
+                <Setter Property="Background" Value="Transparent" />
+                <Setter Property="BorderThickness" Value="0" />
+                <Setter Property="Width" Value="38" />
+                <Setter Property="Height" Value="38" />
+                <Setter Property="CornerRadius" Value="19" />
+                <Setter Property="Padding" Value="0" />
+                <Setter Property="FontSize" Value="16" />
+                <Setter Property="FontFamily" Value="{ThemeResource SymbolThemeFontFamily}" />
+            </Style>
+            <Style x:Key="FlatToggle" TargetType="ToggleButton" BasedOn="{StaticResource DefaultToggleButtonStyle}">
+                <Setter Property="BorderThickness" Value="0" />
+                <Setter Property="Width" Value="38" />
+                <Setter Property="Height" Value="38" />
+                <Setter Property="CornerRadius" Value="19" />
+                <Setter Property="Padding" Value="0" />
+                <Setter Property="FontSize" Value="16" />
+            </Style>
+        </Grid.Resources>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Border x:Name="Wash" Opacity="0.4" IsHitTestVisible="False" />
+
+        <views:Visualizer x:Name="Viz" Visibility="Collapsed" />
+
+        <!-- Each block is placed by Arrange() from the arrangement chosen in Settings.
+             A Grid (not a Canvas) so children are measured with the window size and the list virtualizes. -->
+        <Grid x:Name="Stage">
+            <Grid x:Name="LinesBlock">
+                <ListView x:Name="CueList" Padding="12,4" SelectionMode="None" IsItemClickEnabled="True" ItemClick="Cue_Click"
+                          ItemsSource="{x:Bind ViewModel.Cues}">
+                    <ListView.ItemTemplate>
+                        <DataTemplate x:DataType="vm:CueItem">
+                            <StackPanel Padding="0,12" Spacing="6" Opacity="{x:Bind views:SidePanel.CueOpacity(IsActive), Mode=OneWay}">
+                                <views:FuriganaText Scope="popup" LineFontSize="24" PlainText="{x:Bind Text}" Segments="{x:Bind Segments, Mode=OneWay}" Translation="{x:Bind Translation, Mode=OneWay}" IsActive="{x:Bind IsActive, Mode=OneWay}" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+                <TextBlock x:Name="EmptyText" Margin="24" VerticalAlignment="Center" TextAlignment="Center" TextWrapping="Wrap"
+                           Foreground="{ThemeResource TextFillColorSecondaryBrush}" Text="{l:Loc Key=NoSubtitlesHere}" />
+                <TextBlock x:Name="ErrorText" Margin="14,0,14,4" VerticalAlignment="Bottom" TextWrapping="Wrap" FontSize="12"
+                           Foreground="{ThemeResource SystemFillColorCriticalBrush}" Visibility="Collapsed" />
+            </Grid>
+
+            <Grid x:Name="MediaBlock">
+                <Border x:Name="MediaHost" CornerRadius="12" HorizontalAlignment="Center" VerticalAlignment="Center" />
+            </Grid>
+
+            <Grid x:Name="TitleBlock">
+                <StackPanel VerticalAlignment="Center" Spacing="2">
+                    <Grid x:Name="TitleClip">
+                        <StackPanel x:Name="TitleTrack" HorizontalAlignment="Center" Orientation="Horizontal">
+                            <StackPanel.RenderTransform>
+                                <TranslateTransform x:Name="TitleShift" />
+                            </StackPanel.RenderTransform>
+                            <TextBlock x:Name="TitleText" MaxLines="1" TextAlignment="Center" TextTrimming="CharacterEllipsis" FontWeight="SemiBold" Text="{x:Bind Player.Title, Mode=OneWay}" />
+                            <TextBlock x:Name="TitleCopy" MaxLines="1" Margin="48,0,0,0" FontWeight="SemiBold" Text="{x:Bind Player.Title, Mode=OneWay}" Visibility="Collapsed" />
+                        </StackPanel>
+                    </Grid>
+                    <TextBlock x:Name="ShowText" MaxLines="1" TextAlignment="Center" TextTrimming="CharacterEllipsis" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Text="{x:Bind Player.Subtitle, Mode=OneWay}" />
+                </StackPanel>
+            </Grid>
+
+            <!-- Compact mode moves the slider and the times here, across the bottom of the card. -->
+            <Border x:Name="SeekBlock" Visibility="Collapsed">
+                <Grid x:Name="SeekRow" VerticalAlignment="Center" ColumnSpacing="10">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                </Grid>
+            </Border>
+
+            <Border x:Name="ControlsBlock" CornerRadius="18">
+                <Viewbox x:Name="ControlsView" Stretch="Uniform">
+                    <StackPanel x:Name="ControlsStack" Width="400" Padding="14,6,14,8" Spacing="2">
+                        <Slider x:Name="SeekSlider" Maximum="{x:Bind Player.DurationSeconds, Mode=OneWay}" StepFrequency="1"
+                                PointerPressed="Seek_Pressed" PointerReleased="Seek_Released"
+                                Value="{x:Bind Player.PositionSeconds, Mode=TwoWay}" />
+                        <Grid x:Name="TimesGrid" Margin="0,-6,0,0">
+                            <TextBlock x:Name="PosText" FontSize="11" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Text="{x:Bind Player.PositionText, Mode=OneWay}" />
+                            <TextBlock x:Name="DurText" HorizontalAlignment="Right" FontSize="11" Foreground="{ThemeResource TextFillColorSecondaryBrush}" Text="{x:Bind Player.DurationText, Mode=OneWay}" />
+                        </Grid>
+                        <Grid>
+                            <StackPanel HorizontalAlignment="Center" Orientation="Horizontal" Spacing="2">
+                                <ToggleButton x:Name="ShuffleToggle" Style="{StaticResource FlatToggle}" Click="Shuffle_Click" ToolTipService.ToolTip="{l:Loc Key=BtnShuffle}" AutomationProperties.Name="{l:Loc Key=BtnShuffle}">
+                                    <FontIcon FontSize="15" Glyph="&#xE8B1;" />
+                                </ToggleButton>
+                                <Button Style="{StaticResource Flat}" Click="Previous_Click" Content="&#xE892;" ToolTipService.ToolTip="{l:Loc Key=PreviousEpisode}" AutomationProperties.Name="{l:Loc Key=PreviousEpisode}" />
+                                <Button Style="{StaticResource Flat}" FontSize="22" Click="PlayPause_Click" Content="{x:Bind Player.PlayGlyph, Mode=OneWay}" AutomationProperties.Name="{l:Loc Key=PlayPause}" />
+                                <Button Style="{StaticResource Flat}" Click="Next_Click" Content="&#xE893;" ToolTipService.ToolTip="{l:Loc Key=NextEpisode}" AutomationProperties.Name="{l:Loc Key=NextEpisode}" />
+                                <ToggleButton x:Name="RepeatToggle" Style="{StaticResource FlatToggle}" Click="Repeat_Click" ToolTipService.ToolTip="{l:Loc Key=BtnRepeat}" AutomationProperties.Name="{l:Loc Key=BtnRepeat}">
+                                    <FontIcon FontSize="15" Glyph="&#xE8EE;" />
+                                </ToggleButton>
+                            </StackPanel>
+                            <Button x:Name="VolumeButton" HorizontalAlignment="Right" Style="{StaticResource Flat}" Click="Mute_Click" PointerWheelChanged="Volume_Wheel" ToolTipService.ToolTip="{l:Loc Key=PopupVolumeHint}" AutomationProperties.Name="{l:Loc Key=BtnVolume}">
+                                <FontIcon x:Name="VolumeIcon" FontSize="16" Glyph="&#xE767;" />
+                                <Button.ContextFlyout>
+                                    <Flyout x:Name="VolumeFlyout" Placement="Top">
+                                        <Slider x:Name="Volume" Width="140" Maximum="100" AutomationProperties.Name="{l:Loc Key=BtnVolume}" />
+                                    </Flyout>
+                                </Button.ContextFlyout>
+                            </Button>
+                        </Grid>
+                    </StackPanel>
+                </Viewbox>
+            </Border>
+        </Grid>
+
+        <Grid x:Name="TopBar" VerticalAlignment="Top">
+            <!-- Empty space next to the buttons moves the window. -->
+            <Border x:Name="DragArea" Height="48" VerticalAlignment="Top" Background="Transparent" />
+            <!-- A soft pill behind the hover buttons so they never look pasted over the text. -->
+            <Border x:Name="ButtonsPill" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="6,6,0,0" Width="120" Height="44"
+                    CornerRadius="22" Background="{StaticResource GlassBlur}" Visibility="Collapsed" IsHitTestVisible="False" />
+            <StackPanel x:Name="Buttons" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10,10,0,0" Orientation="Horizontal" Spacing="6" Visibility="Collapsed" IsHitTestVisible="False">
+                <Button Style="{StaticResource Glass}" Click="Close_Click" ToolTipService.ToolTip="{l:Loc Key=Close}" AutomationProperties.Name="{l:Loc Key=Close}">
+                    <FontIcon FontSize="12" Glyph="&#xE711;" />
+                </Button>
+                <Button x:Name="CopyButton" Style="{StaticResource Glass}" Click="Copy_Click" ToolTipService.ToolTip="{l:Loc Key=PopupCopyLine}" AutomationProperties.Name="{l:Loc Key=PopupCopyLine}">
+                    <FontIcon FontSize="14" Glyph="&#xE8C8;" />
+                </Button>
+                <Button x:Name="TranslateButton" Style="{StaticResource Glass}" ToolTipService.ToolTip="{l:Loc Key=PopupTranslate}" AutomationProperties.Name="{l:Loc Key=PopupTranslate}">
+                    <FontIcon x:Name="TranslateIcon" FontSize="14" Glyph="&#xE8C1;" />
+                    <Button.Flyout>
+                        <MenuFlyout x:Name="TranslateMenu" Placement="BottomEdgeAlignedLeft" />
+                    </Button.Flyout>
+                </Button>
+                <Button x:Name="SubsOnlyButton" Style="{StaticResource Glass}" Click="SubsOnly_Click" ToolTipService.ToolTip="{l:Loc Key=PopupSubsOnly}" AutomationProperties.Name="{l:Loc Key=PopupSubsOnly}">
+                    <FontIcon FontSize="14" Glyph="&#xE7F0;" />
+                </Button>
+                <Button x:Name="ModeButton" Style="{StaticResource Glass}" Click="Mode_Click" ToolTipService.ToolTip="{l:Loc Key=PopupToggleCompact}" AutomationProperties.Name="{l:Loc Key=PopupToggleCompact}">
+                    <FontIcon FontSize="14" Glyph="&#xE73F;" />
+                </Button>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>
