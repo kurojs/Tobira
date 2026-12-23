@@ -1,101 +1,146 @@
-<img src="assets/icon/tobira.svg" alt="" width="96">
+<div align="center">
+
+<img src="assets/icon/tobira.svg" alt="Tobira Podcasts icon" width="112">
 
 # Tobira Podcasts
 
-A native podcast player for Windows 11, built for language learners. It browses the Apple Podcasts catalog, plays any RSS feed, and adds optional Japanese study tools on top: synced transcripts, furigana and Yomitan word lookups.
+**A podcast player built for learning Japanese that works great in any language.**
 
-Local-first: your library, downloads and settings stay on your PC. No ads, no telemetry, no account.
+![Platform](https://img.shields.io/badge/platform-Windows%2011-0078D4)
+![UI](https://img.shields.io/badge/UI-WinUI%203-005FB8)
+![License](https://img.shields.io/badge/license-MIT-green)
+
+[Download](https://github.com/kurojs/Tobira/releases) · [Features](#features) · [Customization](#customization) · [AI providers](#ai-providers) · [Privacy](#privacy) · [Development](#development) · [Architecture](docs/architecture.md)
+
+</div>
+
+---
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://i.imgur.com/qyeYVi1.png"><img src="https://i.imgur.com/qyeYVi1.png" alt="Library"></a>
+      <p align="center"><b>Library</b><br><sub>Shows, new episodes, downloads and history, with the live transcript in the side panel.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://i.imgur.com/tW7zNlR.png"><img src="https://i.imgur.com/tW7zNlR.png" alt="Player"></a>
+      <p align="center"><b>Player</b><br><sub>Synced transcript with furigana and translation. Look up any word without leaving the episode.</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://i.imgur.com/aSUfOPl.png"><img src="https://i.imgur.com/aSUfOPl.png" alt="Floating player"></a>
+      <p align="center"><b>Floating player</b><br><sub>Keep the transcript and word lookups on your desktop while you do something else.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://i.imgur.com/2GnPUim.png"><img src="https://i.imgur.com/2GnPUim.png" alt="Video podcasts"></a>
+      <p align="center"><b>Video podcasts</b><br><sub>Watch with Japanese captions and look up words right on top of the video.</sub></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>Click any image to view it full size.</sub></p>
+
+## Overview
+
+Tobira turns podcasts into a language-learning environment. Listen, follow the transcript and look up words in one native Windows app, without switching tools or losing your place.
+
+It is designed around Japanese, with furigana and integrated dictionary lookups, and remains a full-featured podcast player for content in any language.
 
 ## Features
 
-**Podcasts**
-- Search, home shelves by category, new releases and regional charts from the Apple Podcasts catalog
-- Library with subscriptions, saved episodes, history and offline downloads (manual or automatic)
-- OPML import and export, settings import and export
-- Player with queue, speed control, skip buttons, sleep timer, chapters and Windows media controls
-- Video podcasts, with picture-in-picture and configurable captions
-- System tray and floating mini player
-- Light, dark or system theme, accent color and fonts
+### Listen
 
-**Transcripts and subtitles**
-- Synced transcripts from SRT, VTT and LRC files or the Podcasting 2.0 transcript tag
-- Optional transcript generation with Gemini or Groq Whisper (bring your own key)
-- Optional subtitle translation with Google, DeepL, Gemini or Groq
-- Floating subtitle popup with a configurable look, and an audio visualizer
+| Area | What you get |
+| --- | --- |
+| Discovery | Search, category shelves, new releases and regional charts from the Apple Podcasts catalog |
+| Library | Subscriptions, saved episodes, history, manual or automatic offline downloads |
+| Player | Queue, speed control, skip buttons, sleep timer, chapters, Windows media controls |
+| Video | Video podcasts with picture-in-picture and configurable captions |
+| Desktop | System tray, floating mini player, audio visualizer |
+| Personalization | Light, dark or system theme, accent color and fonts |
+| Portability | OPML and settings import and export |
 
-**Japanese study** (only shown for Japanese content)
+### Read along
+
+- Synced transcripts from SRT, VTT and LRC files, or the Podcasting 2.0 transcript tag
+- Transcript generation with Gemini or Groq Whisper *(optional, bring your own key)*
+- Subtitle translation with Google, DeepL, Gemini or Groq *(optional)*
+- Floating subtitle popup with a configurable look
+
+### Study Japanese
+
+These tools appear only for Japanese content.
+
 - Furigana over kanji
-- Word lookups with [Yomitan](https://github.com/yomidevs/yomitan)
-- A-B loop, shadowing practice, listening time and streak
+- Word lookups with [Yomitan](https://github.com/yomidevs/yomitan), right on the transcript and on video captions
+- A-B loop and shadowing practice
+- Listening time, streaks and an activity grid
 
-The interface is available in English, Spanish and Japanese.
+#### Set up word lookups
 
-## Requirements
+1. In Tobira's settings, choose **Install Yomitan**. The app downloads the official extension for you.
+2. Open the Yomitan settings from Tobira and import the dictionaries you want, such as [Jitendex](https://jitendex.org).
 
-- Windows 11
-- [.NET SDK 10](https://dotnet.microsoft.com/download): `winget install Microsoft.DotNet.SDK.10`
+## Customization
 
-## Build and run
+Tobira adapts to the way you listen and study.
+
+- **Appearance:** themes, accent colors, window materials, fonts and interface scale.
+- **Subtitles:** typography, colors, furigana and placement, with separate styles for each view.
+- **Floating player and video:** layout, controls, visualizer and captions.
+- **Playback and library:** speed, skip intervals, downloads and background behavior.
+
+## AI providers
+
+Transcripts and translation are optional and **off by default**. Turn them on in Settings and pick a provider.
+
+| Task | Providers | API key |
+| --- | --- | --- |
+| Transcription | Gemini, Groq (Whisper) | Your own |
+| Translation | Google (default) | Not needed |
+| Translation | DeepL, Gemini, Groq | Your own |
+
+Tobira can also create transcripts automatically and, with a Gemini key, remove ads from them.
+
+## Installation
+
+1. Download the latest installer from the [releases page](https://github.com/kurojs/Tobira/releases).
+2. Run it and follow the wizard. No administrator rights are needed.
+3. Open **Tobira** from the Start menu.
+
+Requires Windows 11 (x64). Everything else is included.
+
+> [!NOTE]
+> Windows SmartScreen may warn you the first time. Choose **More info → Run anyway**.
+
+Tobira lets you know when a new version is available.
+
+## Privacy
+
+Your library, downloads and settings are stored locally on your PC, and API keys are kept in Windows Credential Manager. Tobira collects no telemetry.
+
+If you use transcription or translation, audio or text is sent to the provider you choose. With a Gemini key saved, generated transcripts are also sent to Gemini to filter ads.
+
+## Development
+
+With Windows 11 and a current [.NET SDK](https://dotnet.microsoft.com/download):
 
 ```powershell
-# Build
-dotnet build Tobira.slnx -p:Platform=x64
-
-# Run
+git clone https://github.com/kurojs/Tobira.git
+cd Tobira
 dotnet run --project src/Tobira.App -p:Platform=x64
-
-# Test
-dotnet test tests/Tobira.Core.Tests -p:Platform=x64
-
-# Build and test in one step
-powershell scripts/check.ps1
 ```
 
-## Install
-
-Download `Tobira-Setup-<version>.exe` from the [releases page](https://github.com/kurojs/Tobira/releases) and run it. The wizard installs the app, replaces an older version in place (your library and settings are kept) and adds Tobira to the Start menu and Settings > Apps, with an optional desktop shortcut. No administrator rights are needed.
-
-The installer is not signed with a certificate from a trusted authority, so SmartScreen may warn about it the first time.
-
-**Updates.** Tobira checks GitHub for a newer release when it starts (at most every 12 hours; Settings > About turns it off). When one is found, a dialog offers *Update*: the app downloads the installer, checks it against the published SHA-256 and runs it. Only installers published under this repository, with a matching `.sha256` file, are accepted.
-
-**Uninstall** from Settings > Apps. You are asked whether to delete your data (library, subscriptions, history, settings and downloads in the default folder). Keeping it is the default; a reinstall picks it up again. For scripts: `unins000.exe /VERYSILENT /DELETEDATA=yes`.
-
-## Build a package and publish a release
-
-The installer is built with [Inno Setup 6](https://jrsoftware.org/isinfo.php): `winget install JRSoftware.InnoSetup --scope user`.
-
-```powershell
-powershell scripts/bump-version.ps1 0.2.0       # sets the version in Directory.Build.props; commit it
-powershell scripts/build-installer.ps1          # artifacts\Tobira-Setup-0.2.0.exe and its .sha256
-powershell scripts/release.ps1 -Notes "..."     # tests, installer, tag v0.2.0 and a GitHub release
-```
-
-## Repository layout
-
-```
-src/Tobira.App/            WinUI 3 app: pages, views, view models, platform services
-src/Tobira.Core/           UI-independent logic: catalog, feeds, library, playback, study, transcripts
-tests/Tobira.Core.Tests/   xUnit tests for Tobira.Core
-assets/icon/               Source SVG for the app icon
-scripts/                   Version bump, installer, release and icon generation
-docs/                      Architecture notes
-```
-
-See [docs/architecture.md](docs/architecture.md) for how the pieces fit together.
-
-## Data and privacy
-
-Everything lives in `%LOCALAPPDATA%\Tobira`: the SQLite library, settings, downloaded audio, the catalog cache and subtitles. The app itself lives in `%LOCALAPPDATA%\Programs\Tobira`, so the data survives updates, and uninstalling keeps it unless you ask otherwise.
-The only network calls are the ones you trigger and the update check: Apple's public catalog, each podcast's own feed and audio, GitHub's releases API (nothing but the request itself is sent), and the optional transcription and translation features. Those send the episode's audio or its subtitle text to the service you choose; translation uses Google's keyless web endpoint unless you pick another one.
-API keys are kept in Windows Credential Manager.
+See [docs/architecture.md](docs/architecture.md) for the project structure.
 
 ## Credits
 
 - Podcast data comes from Apple's public catalog and each show's RSS feed. Tobira is not affiliated with Apple.
-- Furigana readings use Kawazu with the IPADIC dictionary.
 - Word lookups use [Yomitan](https://github.com/yomidevs/yomitan).
 
 ## License
 
-[MIT](LICENSE)
+Released under the [MIT License](LICENSE).
